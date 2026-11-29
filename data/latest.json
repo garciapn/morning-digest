@@ -1,179 +1,179 @@
 {
-  "date": "2026-11-28T21:12:28.586179+00:00",
-  "edition": "#296",
-  "totalStories": 28,
+  "date": "2026-11-29T21:25:35.974830+00:00",
+  "edition": "#297",
+  "totalStories": 30,
   "podcast": {
     "show": "The Daily",
     "description": "The New York Times' daily news podcast — today's top story in 20 minutes."
   },
   "stories": [
     {
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "description": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "title": "Is the newsletter business slowing down?",
+      "description": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "description": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area an…",
-      "source": "Hacker News",
-      "url": "https://tinysfo.com/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Gmail \"Send as\" ends January 2027",
-      "description": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 84 # Comments: 44",
-      "source": "Hacker News",
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
       "category": "🤖 TECH & AI",
       "timeAgo": "1h ago"
     },
     {
-      "title": "Language Modeling Is Compression [pdf]",
-      "description": "Article URL: https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf Comments URL: https://news.ycombinator.com/item?id=50681474 Points: 13 # Comments: 1",
+      "title": "How the US Economy Works – an interactive map",
+      "description": "Article URL: https://economy.fogpier.com/ Comments URL: https://news.ycombinator.com/item?id=50691676 Points: 23 # Comments: 9",
       "source": "Hacker News",
-      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+      "url": "https://economy.fogpier.com/",
       "category": "🤖 TECH & AI",
       "timeAgo": "1h ago"
     },
     {
-      "title": "\"This message has been on the screen for almost two hours now.\"",
-      "description": "Article URL: https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/ Comments URL: https://news.ycombinator.com/item?id=50680841 Points: 9 # Comments: 3",
+      "title": "Russia's War Transforms Ukraine into a World-Leading Military Producer",
+      "description": "Article URL: https://jamestown.org/russias-war-transforms-ukraine-into-a-world-leading-military-producer/ Comments URL: https://news.ycombinator.com/item?id=50691630 Points: 42 # Comments: 2",
       "source": "Hacker News",
-      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+      "url": "https://jamestown.org/russias-war-transforms-ukraine-into-a-world-leading-military-producer/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "description": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Trump-backed crypto token takes another dive",
+      "description": "The WLFI token has fallen more than 90% from its all-time high.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
       "category": "🤖 TECH & AI",
       "timeAgo": "2h ago"
     },
     {
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "description": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "title": "A curated selection of Arc-inspired browsers",
+      "description": "Article URL: https://arclikes.com Comments URL: https://news.ycombinator.com/item?id=50690694 Points: 27 # Comments: 16",
+      "source": "Hacker News",
+      "url": "https://arclikes.com",
       "category": "🤖 TECH & AI",
-      "timeAgo": "3h ago"
+      "timeAgo": "2h ago"
     },
     {
-      "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
-      "description": "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel.",
+      "title": "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
+      "description": "The BBC's media editor Katie Razzall questions the public interest in the documentary about the disgraced former presenter.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
-      "description": "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss",
       "category": "🌎 TOP NEWS",
       "timeAgo": "1h ago"
     },
     {
-      "title": "Argentina's bid to stop Falklands oil drilling rejected",
-      "description": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+      "title": "DWP deploys extra staff with services still offline after cyber attack",
+      "description": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "2h ago"
+    },
+    {
+      "title": "Man charged with 16-year-old girl's murder",
+      "description": "Milon Matubber is due before magistrates over the death of the teenager at a house in east London.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "5h ago"
+    },
+    {
+      "title": "Storms expected to affect travel for some as millions head home after Thanksgiving",
+      "description": "Stormy weather is forecast for one of the busiest periods of the year for travel, with the TSA saying it will screen three million people at U.S. airports on Sunday alone.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
       "category": "🌎 TOP NEWS",
       "timeAgo": "3h ago"
     },
     {
-      "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
-      "description": "Prime ministers have always chased audiences - but does the backlash over Max Balegde’s video show Burnham’s strategy has gone too far?",
+      "title": "Catherine wipes away tears listening to her children's messages during mountain challenge",
+      "description": "\"Hello, Mummy. I love you so much\", Princess Charlotte tells her mother in a motivational voice note featured in a new BBC documentary.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "8h ago"
+    },
+    {
+      "title": "College Board says hackers likely used AI to access student accounts",
+      "description": "The SAT administrator said hackers likely used AI tools to get into systems students use to open accounts and apply for financial aid, accessing names and emails of some users.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
       "category": "🌎 TOP NEWS",
       "timeAgo": "4h ago"
     },
     {
-      "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
-      "description": "U.S. Army officials called the controlled detonation of roughly five tons of explosive lead azide on Wednesday a success. But some have criticized the Army for a lack of transparency.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "3h ago"
+      "title": "Can new champion Kimi Antonelli overtake F1 legend Lewis Hamilton?",
+      "description": "Formula One’s youngest world champion, Kimi Antonelli, won Sunday’s Qatar Grand Prix.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/can-new-champion-kimi-antonelli-overtake-f1-legend-lewis-hamilton?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "just now"
     },
     {
-      "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
-      "description": "U.N. climate talks collapsed over whether to mention fossil fuels that cause global warning. Several countries and the E.U. would not accept a final proposal without this.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
-      "category": "🌎 TOP NEWS",
+      "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
+      "description": "The killings in Balochistan province come amid a wave of violence against workers in the resource-rich region.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+      "description": "Two hold a 'businesslike' meeting after Netanyahu offers to temporarily relinquish power in a unity Israeli government.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Is AIPAC losing power in the US?",
+      "description": "Marc Lamont Hill speaks to Eli Clifton about AIPAC's diminishing power in US elections.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/upfront/2026/11/29/is-aipac-losing-power-in-the-us?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "description": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "category": "🌍 WORLD",
       "timeAgo": "6h ago"
     },
     {
-      "title": "Will Spain vote in the right wing for the first time in 50 years?",
-      "description": "Snap elections held in one of the last bastions of left-wing politics in Europe.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
+      "title": "Switzerland votes to ease strict arms export rules",
+      "description": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
       "category": "🌍 WORLD",
-      "timeAgo": "just now"
+      "timeAgo": "7h ago"
     },
     {
-      "title": "Afghan school rocked by deadly blast",
-      "description": "At least 10 students killed and 110 injured in blast beside school in Afghanistan’s Kunar.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Former minister arrested in Paraguay’s latest Ueno Bank failure fallout",
-      "description": "A former economy minister has been detained, accused of financial crimes linked to Paraguay's collapsed Ueno Bank.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss",
-      "category": "🌍 WORLD",
+      "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+      "description": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+      "category": "📈 MARKETS",
       "timeAgo": "1h ago"
     },
     {
-      "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
-      "description": "Prime Ministerial hopeful Eisenkot and caretaker leader Netanyahu agree to meet for coalition talks on Sunday.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "2h ago"
-    },
-    {
-      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-      "description": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "4h ago"
-    },
-    {
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "description": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "9h ago"
-    },
-    {
-      "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
-      "description": "“We have $2.9 million in retirement accounts. That includes some money that we inherited about 10 years ago.”",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
+      "title": "Polls close in Spain’s election that could pull Madrid closer to Trump’s Washington",
+      "description": "Polls closed on Sunday for a snap election in Spain that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
       "category": "📈 MARKETS",
-      "timeAgo": "2h ago"
+      "timeAgo": "1h ago"
     },
     {
-      "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
-      "description": "“Retirement is a financial status, not an age.”",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
+      "title": "'Hunger Games' feasts at lackluster Thanksgiving box office",
+      "description": "The Thanksgiving holiday generated an estimated $217 million in ticket sales, one of the lowest hauls in modern cinematic history, according to Rentrak.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html",
       "category": "📈 MARKETS",
-      "timeAgo": "3h ago"
-    },
-    {
-      "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
-      "description": "Why did a futurist with Huang’s prescient vision build a company where all roads lead to him?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
-      "timeAgo": "5h ago"
+      "timeAgo": "1h ago"
     },
     {
       "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
@@ -181,53 +181,69 @@
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
       "category": "📈 MARKETS",
+      "timeAgo": "2h ago"
+    },
+    {
+      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
+      "description": "Doing nothing and maintaining an even temperament is often the work of gods.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "2h ago"
+    },
+    {
+      "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
+      "description": "“Given my age, I never make a major new purchase without thinking about the future.”",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
       "timeAgo": "5h ago"
     },
     {
-      "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
-      "description": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
-      "category": "📈 MARKETS",
-      "timeAgo": "6h ago"
-    },
-    {
-      "title": "AI data center boom strains construction labor across the U.S.",
-      "description": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-      "category": "📈 MARKETS",
-      "timeAgo": "7h ago"
-    },
-    {
-      "title": "MLB rumors: Yankees prioritizing Adrian Morejon, plus latest on White Sox, Cardinals, D-backs, Orioles",
-      "description": "Here are your hot stove rumors for Saturday, Nov. 28",
+      "title": "Week 12 NFL betting promos: Get nearly $4,000 in bonuses from betting apps, sportsbooks for today's games",
+      "description": "Top Week 12 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/mlb/news/mlb-rumors-yankees-adrian-morejon-cardinals-diamondbacks-orioles-kona-takahashi/",
+      "url": "https://www.cbssports.com/betting/news/week-12-nfl-betting-promos-get-nearly-4000-in-bonuses-from-betting-apps-sportsbooks-for-todays-games/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     },
     {
-      "title": "Big Ten Championship Game scenarios: Breaking down the four-team race with UCLA, Oregon, Indiana, Iowa alive",
-      "description": "The Hawkeyes remained in position for a berth in the Big Ten title game with Friday's win over Nebraska",
+      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for 49ers-Seahawks, Browns-Raiders, NFL betting",
+      "description": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NFL betting on Sunday",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-football/news/big-ten-championship-game-2026-scenarios-tiebreakers-rivalry-week/",
+      "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-49ers-seahawks-browns-raiders-nfl-betting/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     },
     {
-      "title": "2026-27 MLB free agent tracker: Pre-Thanksgiving frenzy finds new homes for Skubal, Rogers, Peralta, more",
-      "description": "Where will the best players in free agency wind up? Follow along as we keep track of all the moves from an unusual offseason",
+      "title": "Use FanDuel promo code to get $250 bonus bets for NFL Week 12, 49ers-Seahawks, Browns-Raiders, NFL betting",
+      "description": "Sign up to wager on Sunday NFL Week 12 games with the latest FanDuel promo code to get your bonus bets",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/mlb/news/mlb-free-agent-tracker-2026-27/",
+      "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-250-bonus-bets-nfl-week-12-49ers-seahawks-browns-raiders-nfl-betting/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     },
     {
-      "title": "Oregon vs. Washington prediction, odds, time: Rivalry Week college football picks from proven model",
-      "description": "SportsLine's model has locked in its best bets for the 2026 Rivalry Week matchup featuring the Washington Huskies and the Oregon Ducks on Saturday",
+      "title": "Use DraftKings promo code to get $200 bonus bets, free NBA League Pass on 49ers-Seahawks, Browns-Raiders, NFL",
+      "description": "DraftKings offers $200 in bonus bets and three free months of NBA League Pass after your first $5 wager for NFL betting on Sunday",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/betting/news/oregon-washington-prediction-odds-time-2026-rivalry-week-college-football-picks-bets/",
+      "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-200-bonus-bets-free-nba-league-pass-49ers-seahawks-browns-raiders-nfl/",
+      "category": "🏀 SPORTS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Follow live: Jones leads 49ers in NFC West showdown with Seahawks",
+      "description": "Follow live: Jones leads 49ers in NFC West showdown with Seahawks",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/game/_/gameId/401873091/seahawks-49ers",
+      "category": "🏀 SPORTS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Alabama drops to No. 13 in AP poll after costly loss; BYU, Indiana rejoin top 10",
+      "description": "BYU and Indiana moved back into the top 10 of the AP Top 25, Wake Forest earned its highest ranking in program history at No. 7, and Alabama plunged seven spots to No. 13 following its loss to Auburn.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50635506/alabama-drops-no-13-ap-poll-costly-loss",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     }
