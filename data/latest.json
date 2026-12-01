@@ -1,251 +1,235 @@
 {
-  "date": "2026-11-29T21:25:35.974830+00:00",
-  "edition": "#297",
-  "totalStories": 30,
+  "date": "2026-12-01T04:04:38.321107+00:00",
+  "edition": "#298",
+  "totalStories": 28,
   "podcast": {
     "show": "The Daily",
     "description": "The New York Times' daily news podcast — today's top story in 20 minutes."
   },
   "stories": [
     {
-      "title": "Is the newsletter business slowing down?",
-      "description": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "How the US Economy Works – an interactive map",
-      "description": "Article URL: https://economy.fogpier.com/ Comments URL: https://news.ycombinator.com/item?id=50691676 Points: 23 # Comments: 9",
+      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+      "description": "Article URL: https://blog.cloudflare.com/open-clairic/ Comments URL: https://news.ycombinator.com/item?id=50710269 Points: 3 # Comments: 0",
       "source": "Hacker News",
-      "url": "https://economy.fogpier.com/",
+      "url": "https://blog.cloudflare.com/open-clairic/",
       "category": "🤖 TECH & AI",
-      "timeAgo": "1h ago"
+      "timeAgo": "just now"
     },
     {
-      "title": "Russia's War Transforms Ukraine into a World-Leading Military Producer",
-      "description": "Article URL: https://jamestown.org/russias-war-transforms-ukraine-into-a-world-leading-military-producer/ Comments URL: https://news.ycombinator.com/item?id=50691630 Points: 42 # Comments: 2",
+      "title": "Post-quantum cryptography is still safe",
+      "description": "Article URL: https://blog.cloudflare.com/pq-is-still-safe/ Comments URL: https://news.ycombinator.com/item?id=50709585 Points: 31 # Comments: 1",
       "source": "Hacker News",
-      "url": "https://jamestown.org/russias-war-transforms-ukraine-into-a-world-leading-military-producer/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
-      "description": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "Trump-backed crypto token takes another dive",
-      "description": "The WLFI token has fallen more than 90% from its all-time high.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
       "category": "🤖 TECH & AI",
       "timeAgo": "2h ago"
     },
     {
-      "title": "A curated selection of Arc-inspired browsers",
-      "description": "Article URL: https://arclikes.com Comments URL: https://news.ycombinator.com/item?id=50690694 Points: 27 # Comments: 16",
+      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+      "description": "Article URL: https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia Comments URL: https://news.ycombinator.com/item?id=50709211 Points: 47 # Comments: 22",
       "source": "Hacker News",
-      "url": "https://arclikes.com",
+      "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
       "category": "🤖 TECH & AI",
-      "timeAgo": "2h ago"
-    },
-    {
-      "title": "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
-      "description": "The BBC's media editor Katie Razzall questions the public interest in the documentary about the disgraced former presenter.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "DWP deploys extra staff with services still offline after cyber attack",
-      "description": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "2h ago"
-    },
-    {
-      "title": "Man charged with 16-year-old girl's murder",
-      "description": "Milon Matubber is due before magistrates over the death of the teenager at a house in east London.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "5h ago"
-    },
-    {
-      "title": "Storms expected to affect travel for some as millions head home after Thanksgiving",
-      "description": "Stormy weather is forecast for one of the busiest periods of the year for travel, with the TSA saying it will screen three million people at U.S. airports on Sunday alone.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
-      "category": "🌎 TOP NEWS",
       "timeAgo": "3h ago"
     },
     {
-      "title": "Catherine wipes away tears listening to her children's messages during mountain challenge",
-      "description": "\"Hello, Mummy. I love you so much\", Princess Charlotte tells her mother in a motivational voice note featured in a new BBC documentary.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "8h ago"
+      "title": "Why is the keyboard and telephone numbers in a different order? (2020)",
+      "description": "Article URL: https://retrocomputing.stackexchange.com/questions/15611 Comments URL: https://news.ycombinator.com/item?id=50708988 Points: 30 # Comments: 4",
+      "source": "Hacker News",
+      "url": "https://retrocomputing.stackexchange.com/questions/15611",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "3h ago"
     },
     {
-      "title": "College Board says hackers likely used AI to access student accounts",
-      "description": "The SAT administrator said hackers likely used AI tools to get into systems students use to open accounts and apply for financial aid, accessing names and emails of some users.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
-      "category": "🌎 TOP NEWS",
+      "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+      "description": "\"We made our accounting folks extremely ecstatic.\"",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+      "category": "🤖 TECH & AI",
       "timeAgo": "4h ago"
     },
     {
-      "title": "Can new champion Kimi Antonelli overtake F1 legend Lewis Hamilton?",
-      "description": "Formula One’s youngest world champion, Kimi Antonelli, won Sunday’s Qatar Grand Prix.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/can-new-champion-kimi-antonelli-overtake-f1-legend-lewis-hamilton?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
+      "title": "Allstate’s tech outage enters second week as some systems come back online",
+      "description": "Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "4h ago"
     },
     {
-      "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
-      "description": "The killings in Balochistan province come amid a wave of violence against workers in the resource-rich region.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
-      "description": "Two hold a 'businesslike' meeting after Netanyahu offers to temporarily relinquish power in a unity Israeli government.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "Is AIPAC losing power in the US?",
-      "description": "Marc Lamont Hill speaks to Eli Clifton about AIPAC's diminishing power in US elections.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/upfront/2026/11/29/is-aipac-losing-power-in-the-us?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-      "description": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+      "title": "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards",
+      "description": "The prime minister's remarks came as he said AI tools were likely used to carry out a cyber attack on the DWP.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-      "category": "🌍 WORLD",
+      "url": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "2h ago"
+    },
+    {
+      "title": "Estonia's border shutdown with Russia poses dilemma for families",
+      "description": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
       "timeAgo": "6h ago"
     },
     {
-      "title": "Switzerland votes to ease strict arms export rules",
-      "description": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+      "title": "North Korea's Kim Jong Un heads to China for first state visit",
+      "description": "It's Kim's second visit to China in a month. Observers say Kim's train was expected to arrive in Beijing on Tuesday.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "2h ago"
+    },
+    {
+      "title": "New GCSEs and reduced exam time - key takeaways from England's curriculum changes",
+      "description": "The government is overhauling what is taught in England's schools and how it is assessed.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cqz0kxx24zrro?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "10h ago"
+    },
+    {
+      "title": "School buses, hazmats wouldn't have to stop at many rail crossings under DOT plan",
+      "description": "The U.S. Department of Transportation is considering removing a requirement that school buses and trucks hauling hazardous materials stop at more than 70,000 railroad crossings nationwide.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6051020-e1/school-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "5h ago"
+    },
+    {
+      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+      "description": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "12h ago"
+    },
+    {
+      "title": "Estonia shuts its border with Russia",
+      "description": "Estonia has closed all five border crossings with Russia, cutting off one of the few remaining land routes for Russians",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-sv-estonia-russia-border-closures?traffic_source=rss",
       "category": "🌍 WORLD",
-      "timeAgo": "7h ago"
+      "timeAgo": "1h ago"
     },
     {
-      "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
-      "description": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
+      "title": "First Palestinian to face death penalty under new law",
+      "description": "Israel is seeking the death penalty for Palestinian Qadri Samara, accused of killing an Israeli settler.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/first-palestinian-to-face-death-penalty-under-new-law?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "French athletes face charges for trespassing on Chilean geoglyph site",
+      "description": "Video posted online shows the group atop a hill near the 600-year-old Giant of Tarapaca geoglyph.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/1/french-athletes-face-charges-over-trespassing-on-chilean-geoglyph-site?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "2h ago"
+    },
+    {
+      "title": "Lawmakers in Chile vote down impeachment bid against justice minister",
+      "description": "Minister Fernando Rabat has been accused of violating a 2022 law that bars sentence reductions for child sexual abuse.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/1/lawmakers-in-chile-vote-down-impeachment-bid-against-justice-minister?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "3h ago"
+    },
+    {
+      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+      "description": "Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of others.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "3h ago"
+    },
+    {
+      "title": "What Spain's election means for Europe",
+      "description": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "8h ago"
+    },
+    {
+      "title": "Nvidia names new compliance chief role reporting to Jensen Huang",
+      "description": "Nvidia said its new chief compliance officer will report directly to CEO Jensen Huang as the chipmaker strengthens oversight of export control.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html",
       "category": "📈 MARKETS",
       "timeAgo": "1h ago"
     },
     {
-      "title": "Polls close in Spain’s election that could pull Madrid closer to Trump’s Washington",
-      "description": "Polls closed on Sunday for a snap election in Spain that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
+      "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+      "description": "China has begun enforcing tougher outbound investment rules, giving Beijing broader oversight of the capital, technology and talent leaving the country.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
-      "category": "📈 MARKETS",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "'Hunger Games' feasts at lackluster Thanksgiving box office",
-      "description": "The Thanksgiving holiday generated an estimated $217 million in ticket sales, one of the lowest hauls in modern cinematic history, according to Rentrak.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html",
-      "category": "📈 MARKETS",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
-      "description": "“My wife stopped working outside the home in 1970.”",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+      "url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
       "category": "📈 MARKETS",
       "timeAgo": "2h ago"
     },
     {
-      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-      "description": "Doing nothing and maintaining an even temperament is often the work of gods.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
-      "timeAgo": "2h ago"
-    },
-    {
-      "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
-      "description": "“Given my age, I never make a major new purchase without thinking about the future.”",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
+      "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+      "description": "Nvidia CEO Jensen Huang and company general counsel Tim Teter are due for transcribed interviews before House panels this week.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
       "category": "📈 MARKETS",
       "timeAgo": "5h ago"
     },
     {
-      "title": "Week 12 NFL betting promos: Get nearly $4,000 in bonuses from betting apps, sportsbooks for today's games",
-      "description": "Top Week 12 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+      "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+      "description": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "5h ago"
+    },
+    {
+      "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
+      "description": "December is typically a good month for stocks, but the S&P 500 has declined that last two Decembers — it has never fallen for the month in three straight years.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "5h ago"
+    },
+    {
+      "title": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda",
+      "description": "Summit Therapeutics said its experimental drug did better than Keytruda at helping patients live longer without their cancer advancing.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "5h ago"
+    },
+    {
+      "title": "Haloti Ngata dies at 42: Former Ravens star DT won Super Bowl XLVII with Baltimore",
+      "description": "Ngata entered the NFL in 2006 and helped Baltimore to the Super Bowl XLVII title",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/betting/news/week-12-nfl-betting-promos-get-nearly-4000-in-bonuses-from-betting-apps-sportsbooks-for-todays-games/",
+      "url": "https://www.cbssports.com/nfl/news/haloti-ngata-former-ravens-star-defensive-tackle-super-bowl-champion-dies-at-42/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     },
     {
-      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for 49ers-Seahawks, Browns-Raiders, NFL betting",
-      "description": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NFL betting on Sunday",
+      "title": "Rafael Devers landing spots: Five possible destinations with slugger reportedly on the trading block",
+      "description": "Less than 18 months after acquiring him in a blockbuster trade, the Giants are reportedly open to discussing a Devers deal",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-49ers-seahawks-browns-raiders-nfl-betting/",
+      "url": "https://www.cbssports.com/mlb/news/rafael-devers-landing-spots-trade-giants/",
       "category": "🏀 SPORTS",
-      "timeAgo": "just now"
+      "timeAgo": "1h ago"
     },
     {
-      "title": "Use FanDuel promo code to get $250 bonus bets for NFL Week 12, 49ers-Seahawks, Browns-Raiders, NFL betting",
-      "description": "Sign up to wager on Sunday NFL Week 12 games with the latest FanDuel promo code to get your bonus bets",
+      "title": "Colorado State places Jim Mora, AD on leave amid investigation; players rally behind coach",
+      "description": "Mora just completed his first season with the Rams, posting a 3-9 record",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-250-bonus-bets-nfl-week-12-49ers-seahawks-browns-raiders-nfl-betting/",
+      "url": "https://www.cbssports.com/college-football/news/jim-mora-colorado-state-ad-administrative-leave-investigation/",
       "category": "🏀 SPORTS",
-      "timeAgo": "just now"
+      "timeAgo": "2h ago"
     },
     {
-      "title": "Use DraftKings promo code to get $200 bonus bets, free NBA League Pass on 49ers-Seahawks, Browns-Raiders, NFL",
-      "description": "DraftKings offers $200 in bonus bets and three free months of NBA League Pass after your first $5 wager for NFL betting on Sunday",
+      "title": "2026 SEC/ACC Challenge picks, schedule: Predictions for Duke vs. Florida, Arkansas vs. UNC, more games Tuesday",
+      "description": "Our experts have picks for all 11 games on the opening night of the SEC/ACC Challenge",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-200-bonus-bets-free-nba-league-pass-49ers-seahawks-browns-raiders-nfl/",
+      "url": "https://www.cbssports.com/college-basketball/news/2026-sec-acc-challenge-picks-schedule-predictions-duke-florida-arkansas-unc-tuesday/",
       "category": "🏀 SPORTS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Follow live: Jones leads 49ers in NFC West showdown with Seahawks",
-      "description": "Follow live: Jones leads 49ers in NFC West showdown with Seahawks",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nfl/game/_/gameId/401873091/seahawks-49ers",
-      "category": "🏀 SPORTS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Alabama drops to No. 13 in AP poll after costly loss; BYU, Indiana rejoin top 10",
-      "description": "BYU and Indiana moved back into the top 10 of the AP Top 25, Wake Forest earned its highest ranking in program history at No. 7, and Alabama plunged seven spots to No. 13 following its loss to Auburn.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/story/_/id/50635506/alabama-drops-no-13-ap-poll-costly-loss",
-      "category": "🏀 SPORTS",
-      "timeAgo": "just now"
+      "timeAgo": "2h ago"
     }
   ]
 }
