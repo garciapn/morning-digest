@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-03T16:00:47.284568+00:00",
-  "edition": "#300",
+  "date": "2026-12-04T21:34:12.537631+00:00",
+  "edition": "#301",
   "totalStories": 28,
   "podcast": {
     "show": "The Daily",
@@ -8,226 +8,226 @@
   },
   "stories": [
     {
-      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-      "description": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Apple’s iPhone App of the Year is a playful camera app that shuns AI",
-      "description": "The 2026 App Store Awards highlight Not Boring's camera app that embraces the foldable iPhone Duo, film-like photography, and playful design -- but not AI.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Dew’s new web browser is an Arc alternative with AI agents",
-      "description": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Ford issues massive recall after exhaust leaks kill two",
-      "description": "Cracks in the catalyst’s intake cone can allow carbon monoxide into the cabin.",
+      "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+      "description": "Jensen Huang wants to believe Nvidia did nothing wrong.",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/",
+      "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
       "category": "🤖 TECH & AI",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "1 in 3 Americans skip medical care in recent months due to cost, per Gallup poll",
-      "description": "Article URL: https://apnews.com/article/healthcare-access-costs-inflation-insurance-f81241a9fa36bfc0710d5c97c1c9908a Comments URL: https://news.ycombinator.com/item?id=50746592 Points: 70 # Comments: 53",
-      "source": "Hacker News",
-      "url": "https://apnews.com/article/healthcare-access-costs-inflation-insurance-f81241a9fa36bfc0710d5c97c1c9908a",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "Flock's cameras are everywhere. Its customers are starting to disappear",
-      "description": "Flock is realizing that mass surveillance has a PR problem.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "description": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "Electricity grid operator boss resigns as government backs fresh leadership",
-      "description": "The government says it supports the decision by Neso's board that fresh leadership was needed",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "There's a better way to FaceTime with your grandkids",
-      "description": "Video chatting with little kids can be chaotic for everyone involved. Here's how to make it a more pleasant and meaningful experience.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/03/g-s1-156611/theres-a-better-way-to-facetime-with-your-grandkids",
-      "category": "🌎 TOP NEWS",
       "timeAgo": "just now"
     },
     {
-      "title": "'It's completely off the charts': El Niño phenomenon is strongest since records began, UN declares",
-      "description": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "6h ago"
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "description": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "just now"
     },
     {
-      "title": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
-      "description": "The expansion ties to delimitation, potentially affecting representation between northern and southern states. Critics fear it could advantage Modi's strongholds, despite government assurances of fairness.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
-      "category": "🌎 TOP NEWS",
+      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "description": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "description": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Chrome will stop trusting popular HTTPS certificates in March",
+      "description": "Google is suddenly hitting the gas on post-quantum HTTPS.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+      "category": "🤖 TECH & AI",
       "timeAgo": "1h ago"
     },
     {
-      "title": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
-      "description": "The conservative Supreme Court majority appears inclined to bar state and local governments from adopting bans on semi-automatic weapons. And, Nolan Wells' parents sit down for an interview with NPR.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
+      "title": "Ars Live: How to make sure AI benefits society",
+      "description": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "description": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
       "category": "🌎 TOP NEWS",
       "timeAgo": "3h ago"
     },
     {
-      "title": "Trump denies planning to fire ‘smart’ and ‘tough’ defence secretary Hegseth",
-      "description": "US president says report is ‘false and completely without merit’ as Pentagon chief faces mounting scrutiny.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/3/trump-denies-planning-to-fire-smart-and-tough-defence-secretary-hegseth?traffic_source=rss",
-      "category": "🌍 WORLD",
+      "title": "Federal court allows Kennedy Center's main building to close for renovations",
+      "description": "The judge wrote that the center's main facilities and its finances are in such \"a deeply regrettable state\" that anything short of a full closure \"would be detrimental to the public interest.\"",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
+      "category": "🌎 TOP NEWS",
       "timeAgo": "just now"
     },
     {
-      "title": "Flydubai resumes flights to Israel after ‘terrorist’ axe attack on board",
-      "description": "Israel's transport minister approved flydubai’s operations after two-month halt following talks with officials in Dubai.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/3/flydubai-resumes-flights-to-israel-after-terrorist-axe-attack-on-board?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Amid Trump attacks, Nobel Prize panel shake-up puts Israel critic in charge",
-      "description": "Experts say shuffle reflects Norwegian domestic political dynamics more than a shift within the Nobel Committee itself.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/3/amid-trump-attacks-norway-nobel-panel-shakeup-puts-israel-critic-in-charge?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "description": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+      "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
+      "description": "Benjamin Day is handed a life sentence for the \"horrific, premeditated\" murder of Maria Saceanu.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
+      "url": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "6h ago"
     },
     {
-      "title": "US oil reserve hits lowest level in more than four decades",
-      "description": "US oil reserves reach 270.5 million barrels, the lowest in more than 40 years.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/3/us-oil-reserve-hits-lowest-level-in-more-than-four-decades?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
-      "description": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "8h ago"
-    },
-    {
-      "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-      "description": "“The paucity of her personal details makes it impossible to stand in judgment.”",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "They lined up at 3:45 a.m. for the  Jensen Huang hearing. ‘We’re here to watch Jensen get raked over the coals.’",
-      "description": "The Nvidia CEO’s public hearing on Thursday attracted high school and college students, stock-market investors, artificial-intelligence researchers and safety activists.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/they-lined-up-at-3-45-a-m-for-the-jensen-huang-hearing-were-here-to-watch-jensen-get-raked-over-the-coals-291e7211?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Is it rude to ask people to give me cash — and only cash — this Christmas?",
-      "description": "‘No one knows what I want more than me, and what I want depends on so many variables.’",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Warren Buffett wanted the richest Americans to pay more in taxes. ‘He changed the conversation, but he didn’t change the tax code.’",
-      "description": "Buffett’s name is still attached to a proposal to increase taxes on millionaires. It hasn’t happened yet.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/warren-buffett-wanted-the-richest-americans-to-pay-more-in-taxes-he-changed-the-conversation-but-he-didnt-change-the-tax-code-2315447e?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
-      "description": "Tech giants issued a call on Thursday for firms to adopt stronger encryption to resist quantum computers after a breakthrough in cryptographic discoveries.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
-      "category": "📈 MARKETS",
+      "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+      "description": "Hasan and his legal team had filed an emergency request to halt the execution late Wednesday night.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+      "category": "🌎 TOP NEWS",
       "timeAgo": "1h ago"
     },
     {
-      "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-      "description": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-      "category": "📈 MARKETS",
+      "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+      "description": "Bolton was a former national security adviser to President Trump who later became a staunch critic of the president.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "2h ago"
+    },
+    {
+      "title": "Watch: What we know about deadly accident at nuclear research centre in Sarov",
+      "description": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "7h ago"
+    },
+    {
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "description": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
+      "description": "War-damaged infrastructure and inadequate sanitation fuel the spread of mosquito-borne diseases in Khartoum.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/4/mosquitoes-swarm-khartoum-as-authorities-step-up-control-campaigns?traffic_source=rss",
+      "category": "🌍 WORLD",
       "timeAgo": "1h ago"
     },
     {
-      "title": "Chiefs vs. Rams prediction, odds, betting preview, start time: Thursday Night Football picks, best bets",
-      "description": "Best bets and betting preview for Chiefs vs. Rams on Thursday Night Football",
+      "title": "Nidal Hasan execution to proceed after US Supreme Court denies appeal",
+      "description": "Hasan is scheduled to be executed by firing squad after lawyers argued he still had the right to seek a review of case.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/4/nidal-hasan-execution-to-proceed-after-us-supreme-court-denies-appeal?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Can Gadi Eisenkot replace Netanyahu as Israel’s leader?",
+      "description": "Intense negotiations to form a coalition government continue.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Outgoing ECB President Lagarde picked to head World Economic Forum",
+      "description": "Christine Lagarde is set to accept the offer to chair the WEF and will likely assume her new role in March 2027.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "description": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances",
+      "description": "A report from the Wall Street Journal says that the ChatGPT creator has fallen behind internal projections on a closely watched financial metric.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Bitcoin faces a race against time to prepare for quantum threat",
+      "description": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+      "category": "📈 MARKETS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "The winners and losers of November’s job market, in 3 charts",
+      "description": "The Bureau of Labor Statistics’ jobs report released Friday estimates 6,000 job losses",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/the-winners-and-losers-of-novembers-job-market-in-3-charts-e8d929e5?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+      "description": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+      "category": "📈 MARKETS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
+      "description": "The recent selloff in the stock market “does some of the Fed’s tightening for it,” one portfolio manager said. “A soft payroll number does not.”",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
+      "description": "Brockman's memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+      "category": "📈 MARKETS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "76ers vs. Hawks prediction, odds, time: 2026 NBA Cup picks for Friday, December 4",
+      "description": "SportsLine's model reveals its Philadelphia 76ers vs. Atlanta Hawks 2026 NBA Cup quarterfinal picks for Friday",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/betting/news/chiefs-vs-rams-prediction-odds-betting-preview-start-time-thursday-night-football-picks-best-bets/",
+      "url": "https://www.cbssports.com/betting/news/76ers-hawks-prediction-odds-time-2026-nba-cup-picks-best-bets-friday-december-4/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     },
     {
-      "title": "Six college football programs that arrived a year too early for the CFP's 24-team expansion",
-      "description": "As the 24-team playoff era approaches, several late-season surges and overlooked resumes highlight how timing can be everything in college football",
+      "title": "Utah vs. Texas Tech prediction, odds, time: 2026 Big 12 Championship Game picks from proven model",
+      "description": "SportsLine's model has locked in its best bets for 2026 Big 12 title game featuring the Utah Utes vs. the Texas Tech Red Raiders",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-football/news/college-football-programs-too-early-cfp-24-team-expansion/",
+      "url": "https://www.cbssports.com/betting/news/utah-texas-tech-prediction-odds-spread-start-time-2026-big-12-championship-game-picks-best-bets/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     },
     {
-      "title": "When will MLB owners lift the lockout? Predicting the date of Opening Day 2027",
-      "description": "Opening Day is currently set for March 25, with a special Opening Night game on March 24, but the lockout has put that all in jeopardy",
+      "title": "Liberty vs. Jacksonville State prediction, odds: 2026 Conference USA Championship Game picks by proven model",
+      "description": "SportsLine's model has locked in its best bets for 2026 Conference USA Championship Game featuring the Jacksonville State Gamecocks and Liberty Flames",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/mlb/news/mlb-lockout-opening-day-2027-predictions/",
+      "url": "https://www.cbssports.com/betting/news/liberty-jacksonville-state-predictions-odds-start-time-2026-conference-usa-championship-game-picks-best-bets/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     },
     {
-      "title": "Week 13 NFL betting guide, props, spreads: Model, expert, parlay, DFS and season-long fantasy picks revealed",
-      "description": "SportsLine's team of Vegas experts and its proven model and experts to get you ready for Week 13 NFL betting",
+      "title": "Shame on Ohio State: Buckeyes ditching Bowl Season helps accelerate traditional postseason's slow death",
+      "description": "The Buckeyes cited roster concerns and the transfer portal for passing on a postseason opportunity Friday",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/betting/news/week-13-nfl-betting-guide-props-spreads-parlay-dfs-fantasy-picks-advice/",
+      "url": "https://www.cbssports.com/college-football/news/ohio-state-opts-out-bowl-game-2026-postseason-death/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     }
