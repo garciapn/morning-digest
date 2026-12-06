@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-05T21:25:54.606007+00:00",
-  "edition": "#302",
+  "date": "2026-12-06T21:26:10.910056+00:00",
+  "edition": "#303",
   "totalStories": 28,
   "podcast": {
     "show": "The Daily",
@@ -8,172 +8,156 @@
   },
   "stories": [
     {
-      "title": "Anthropic is not living up to its ideals",
-      "description": "Article URL: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals Comments URL: https://news.ycombinator.com/item?id=50777628 Points: 49 # Comments: 15",
-      "source": "Hacker News",
-      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "description": "This was probably inevitable.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
       "category": "🤖 TECH & AI",
       "timeAgo": "just now"
     },
     {
-      "title": "US official: China tested a new kind of space weapon nobody else has",
-      "description": "\"China appears to have done something the United States has not done.\"",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
+      "description": "Article URL: https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html Comments URL: https://news.ycombinator.com/item?id=50787563 Points: 38 # Comments: 2",
+      "source": "Hacker News",
+      "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
       "category": "🤖 TECH & AI",
-      "timeAgo": "1h ago"
+      "timeAgo": "just now"
     },
     {
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "description": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "description": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "description": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 21 # Comments: 7",
+      "source": "Hacker News",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "description": "Article URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi Comments URL: https://news.ycombinator.com/item?id=50787332 Points: 89 # Comments: 27",
+      "source": "Hacker News",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
       "category": "🤖 TECH & AI",
       "timeAgo": "1h ago"
     },
     {
-      "title": "The need for at least a third mobile OS option",
-      "description": "Article URL: https://blog.ovalerio.net/archives/3359 Comments URL: https://news.ycombinator.com/item?id=50776982 Points: 5 # Comments: 0",
+      "title": "Learnings from running an LLM honeypot network",
+      "description": "Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 18 # Comments: 2",
       "source": "Hacker News",
-      "url": "https://blog.ovalerio.net/archives/3359",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
       "category": "🤖 TECH & AI",
       "timeAgo": "1h ago"
     },
     {
-      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-      "description": "Article URL: https://dreamstation.systems/personal/dkimdebian.html Comments URL: https://news.ycombinator.com/item?id=50776787 Points: 86 # Comments: 17",
-      "source": "Hacker News",
-      "url": "https://dreamstation.systems/personal/dkimdebian.html",
-      "category": "🤖 TECH & AI",
+      "title": "'No doubt' Man City chairman knew of disguised funding, says new 958-page document",
+      "description": "A document released by the Premier League details how Man City were found guilty of all charges related to serious breaches of financial rules.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
       "timeAgo": "2h ago"
     },
     {
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "description": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "2h ago"
-    },
-    {
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-      "description": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
-      "description": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years.",
+      "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+      "description": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
       "category": "🌎 TOP NEWS",
-      "timeAgo": "1h ago"
+      "timeAgo": "just now"
     },
     {
-      "title": "After the Burnham bounce, is this week the government's first wobble?",
-      "description": "After the delay to the decision on Rosebank oil field, some are wondering if Burnham has the appetite for the tough stuff, writes Laura Kuenssberg",
+      "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+      "description": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "6h ago"
+    },
+    {
+      "title": "Business secretary warns against laws to slow AI development",
+      "description": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "6h ago"
+    },
+    {
+      "title": "Police probe part of Lucy Letby investigation",
+      "description": "The Met Police are asked to look at one \"specific aspect\" of the original Lucy Letby investigation.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss",
       "category": "🌎 TOP NEWS",
       "timeAgo": "7h ago"
     },
     {
-      "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
-      "description": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.",
+      "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+      "description": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
       "category": "🌎 TOP NEWS",
-      "timeAgo": "3h ago"
+      "timeAgo": "4h ago"
     },
     {
-      "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
-      "description": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\".",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "8h ago"
-    },
-    {
-      "title": "Iran’s national identity in the face of the US-Israeli War",
-      "description": "Marc Lamont Hill speaks with professor Hamid Dabashi about Iranian national unity during the US-Israeli war.",
+      "title": "Qatar’s PM praises Trump’s willingness to engage with adversaries",
+      "description": "Qatar’s Prime Minister praised US President Donald Trump’s willingness to engage with adversaries.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-praises-trumps-willingness-to-engage-with-adversaries?traffic_source=rss",
       "category": "🌍 WORLD",
       "timeAgo": "just now"
     },
     {
-      "title": "Man United fans block team bus, delaying Coventry match",
-      "description": "Man United fans blocked the team’s bus from leaving the training ground, delaying their match against Coventry City.",
+      "title": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
+      "description": "The Dosimetry Law could reduce add-on sentences for crimes against Brazil's democracy, despite Lula's opposition.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/man-united-fans-block-team-bus-delaying-coventry-match?traffic_source=rss",
+      "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss",
       "category": "🌍 WORLD",
       "timeAgo": "just now"
     },
     {
-      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
-      "description": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
-      "description": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+      "title": "Eisenkot announces new government in Israel",
+      "description": "Israeli opposition leader and Yashar party chief Gadi Eisenkot has announced the formation of a new emergency government",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss",
       "category": "🌍 WORLD",
       "timeAgo": "just now"
     },
     {
-      "title": "Protesters carry ‘coffins’ in march against UK immigration reforms",
-      "description": "Protesters marched in London against UK immigration reforms due to take effect in January.",
+      "title": "How Myanmar was finally held accountable for genocide",
+      "description": "Arsalan Suleman, counsel for The Gambia in the ICJ case against Myanmar, explains how the historic verdict came to be.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/protesters-carry-coffins-in-march-against-uk-immigration-reforms?traffic_source=rss",
+      "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/6/how-myanmar-was-finally-held-accountable-for-genocide?traffic_source=rss",
       "category": "🌍 WORLD",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
-      "description": "Investors are anxious to see whether Nvidia CEO Jensen Huang's congressional testimony lines up with the official accounting.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
-      "category": "📈 MARKETS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-      "description": "“I’ve read that this strategy is not always as successful as it sounds.”",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
       "timeAgo": "1h ago"
     },
     {
-      "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-      "description": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "description": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "3h ago"
+    },
+    {
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "description": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "4h ago"
+    },
+    {
+      "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+      "description": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
       "category": "📈 MARKETS",
-      "timeAgo": "2h ago"
+      "timeAgo": "1h ago"
     },
     {
       "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
@@ -181,53 +165,69 @@
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
       "category": "📈 MARKETS",
-      "timeAgo": "3h ago"
+      "timeAgo": "2h ago"
     },
     {
-      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-      "description": "“She had unmonitored access to their entire estate but denied taking anything.”",
+      "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
+      "description": "A new study that found moderate drinkers have a lower risk of death hasn’t ended the debate over alcohol’s purported health benefits.",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
       "category": "📈 MARKETS",
-      "timeAgo": "3h ago"
+      "timeAgo": "2h ago"
     },
     {
-      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-      "description": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+      "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
+      "description": "Knowing what foods are highly processed could help Americans make healthier choices, but the proposed policy falls short",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "2h ago"
+    },
+    {
+      "title": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
+      "description": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "2h ago"
+    },
+    {
+      "title": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
+      "description": "Schumer's retirement will set off a rare open primary to replace him in New York.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+      "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
       "category": "📈 MARKETS",
       "timeAgo": "4h ago"
     },
     {
-      "title": "Seahawks RB Jadarian Price suffers season-ending injury in practice, per report",
-      "description": "Price was drafted No. 32 overall in April's draft",
+      "title": "2026-27 college football bowl schedule, games, dates, locations, kickoff times, TV channels",
+      "description": "The full schedule is being released for the 2026-27 college football bowl season on Sunday",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/nfl/news/seahawks-rb-jadarian-price-suffers-season-ending-injury-update/",
+      "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     },
     {
-      "title": "Fantasy football rankings Week 13: Dave Richard's toughest lineup calls feature a shift in the Rams backfield",
-      "description": "Break down every key matchup with target distribution trends, coverage analysis and workload splits to help lock in winning lineups as the fantasy playoffs approach",
+      "title": "NFL DFS, Steelers vs. Texans: Top daily Fantasy picks, lineups for 'Sunday Night Football'",
+      "description": "DFS millionaire Mike McClure shares his top daily Fantasy picks and advice for Houston vs. Pittsburgh on 'SNF'",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-week-13-dave-richards-toughest-lineup-calls-feature-a-shift-in-the-rams-backfield/",
+      "url": "https://www.cbssports.com/betting/news/nfl-dfs-steelers-texans-daily-fantasy-football-fanduel-draftkings-lineup-picks-sunday-night-football-strategy/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     },
     {
-      "title": "Fantasy football Week 13 PPR cheat sheet: Jordan Love should bounce back, Jalen Coker loses his luster",
-      "description": "Dave Richard breaks down every viable starting option across every game using a 1-10 confidence scale to help managers navigate injuries, byes and tricky lineup decisions",
+      "title": "Lions' Jahmyr Gibbs carted off with ankle injury during Week 13 matchup vs. Falcons",
+      "description": "The NFL's scrimmage yards leader got his leg trapped awkwardly in the fourth quarter",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-13-ppr-cheat-sheet/",
+      "url": "https://www.cbssports.com/nfl/news/lions-jahmyr-gibbs-carted-off-ankle-injury-week-13-vs-falcons/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     },
     {
-      "title": "Georgia vs. Texas prediction, pick, odds, spread: Bulldogs, Longhorns meet in final SEC Championship Game",
-      "description": "No. 1 Georgia and third-ranked Texas clash in the SEC title game for the second time in three seasons",
+      "title": "Arsenal are losing themselves in the search for marginal gains",
+      "description": "The Gunners remain firmly in the title race, but Mikel Arteta's increasingly complex midfield and attacking setups are raising questions about whether Arsenal have drifted away from what made them so effective",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-football/news/georgia-texas-prediction-pick-odds-spread-where-to-watch-live-sec-championship-game-2026/",
+      "url": "https://www.cbssports.com/soccer/news/arsenal-are-losing-themselves-in-the-search-for-marginal-gains/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     }
