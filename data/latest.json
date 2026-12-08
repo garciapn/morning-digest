@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-06T21:26:10.910056+00:00",
-  "edition": "#303",
+  "date": "2026-12-08T03:06:57.170570+00:00",
+  "edition": "#304",
   "totalStories": 28,
   "podcast": {
     "show": "The Daily",
@@ -8,228 +8,228 @@
   },
   "stories": [
     {
-      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-      "description": "This was probably inevitable.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+      "description": "\"I think you'll just be left in a state of wonder at what is out there.\"",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
       "category": "🤖 TECH & AI",
       "timeAgo": "just now"
     },
     {
-      "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
-      "description": "Article URL: https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html Comments URL: https://news.ycombinator.com/item?id=50787563 Points: 38 # Comments: 2",
+      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "description": "Article URL: https://zhoujingyu.com/nedo/ Comments URL: https://news.ycombinator.com/item?id=50803387 Points: 23 # Comments: 0",
       "source": "Hacker News",
-      "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "description": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "description": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 21 # Comments: 7",
-      "source": "Hacker News",
-      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-      "description": "Article URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi Comments URL: https://news.ycombinator.com/item?id=50787332 Points: 89 # Comments: 27",
-      "source": "Hacker News",
-      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "url": "https://zhoujingyu.com/nedo/",
       "category": "🤖 TECH & AI",
       "timeAgo": "1h ago"
     },
     {
-      "title": "Learnings from running an LLM honeypot network",
-      "description": "Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 18 # Comments: 2",
+      "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+      "description": "Article URL: https://postbirdapp.com/ Comments URL: https://news.ycombinator.com/item?id=50803342 Points: 7 # Comments: 2",
       "source": "Hacker News",
-      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "url": "https://postbirdapp.com/",
       "category": "🤖 TECH & AI",
       "timeAgo": "1h ago"
     },
     {
-      "title": "'No doubt' Man City chairman knew of disguised funding, says new 958-page document",
-      "description": "A document released by the Premier League details how Man City were found guilty of all charges related to serious breaches of financial rules.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
+      "title": "Sidewalk Archive: How has ordinary life changed since the earliest films?",
+      "description": "Article URL: https://www.sidewalkarchive.com Comments URL: https://news.ycombinator.com/item?id=50802780 Points: 13 # Comments: 3",
+      "source": "Hacker News",
+      "url": "https://www.sidewalkarchive.com",
+      "category": "🤖 TECH & AI",
       "timeAgo": "2h ago"
     },
     {
-      "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
-      "description": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
-      "description": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "6h ago"
-    },
-    {
-      "title": "Business secretary warns against laws to slow AI development",
-      "description": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "6h ago"
-    },
-    {
-      "title": "Police probe part of Lucy Letby investigation",
-      "description": "The Met Police are asked to look at one \"specific aspect\" of the original Lucy Letby investigation.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "7h ago"
-    },
-    {
-      "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-      "description": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "4h ago"
-    },
-    {
-      "title": "Qatar’s PM praises Trump’s willingness to engage with adversaries",
-      "description": "Qatar’s Prime Minister praised US President Donald Trump’s willingness to engage with adversaries.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-praises-trumps-willingness-to-engage-with-adversaries?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
-      "description": "The Dosimetry Law could reduce add-on sentences for crimes against Brazil's democracy, despite Lula's opposition.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Eisenkot announces new government in Israel",
-      "description": "Israeli opposition leader and Yashar party chief Gadi Eisenkot has announced the formation of a new emergency government",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "How Myanmar was finally held accountable for genocide",
-      "description": "Arsalan Suleman, counsel for The Gambia in the ICJ case against Myanmar, explains how the historic verdict came to be.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/6/how-myanmar-was-finally-held-accountable-for-genocide?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "description": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "category": "🌍 WORLD",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "description": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "category": "🤖 TECH & AI",
       "timeAgo": "3h ago"
     },
     {
-      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-      "description": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-      "category": "🌍 WORLD",
+      "title": "Recovered files expose years of bar exam tampering in Arkansas",
+      "description": "Alleged tampering went on for 5 years.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
+      "category": "🤖 TECH & AI",
       "timeAgo": "4h ago"
     },
     {
-      "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
-      "description": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
-      "category": "📈 MARKETS",
+      "title": "Has Burnham's pledge to end homelessness by Christmas hit a rough patch?",
+      "description": "With just over a fortnight to go before Andy Burnham's self-imposed deadline, councils and charities tell the BBC about the challenges they face.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmz6q7e2g7y8o?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
       "timeAgo": "1h ago"
     },
     {
-      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-      "description": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
+      "title": "Girl awarded George Cross for heroism during Southport attack",
+      "description": "The girl will become only the second child to be awarded the UK's highest peacetime bravery award.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck7v2qy6d2l1o?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
       "timeAgo": "2h ago"
     },
     {
-      "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
-      "description": "A new study that found moderate drinkers have a lower risk of death hasn’t ended the debate over alcohol’s purported health benefits.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
-      "timeAgo": "2h ago"
-    },
-    {
-      "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
-      "description": "Knowing what foods are highly processed could help Americans make healthier choices, but the proposed policy falls short",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
-      "timeAgo": "2h ago"
-    },
-    {
-      "title": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
-      "description": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
-      "timeAgo": "2h ago"
-    },
-    {
-      "title": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
-      "description": "Schumer's retirement will set off a rare open primary to replace him in New York.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
-      "category": "📈 MARKETS",
+      "title": "UK social media ban for under-16s to start on 26 May",
+      "description": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
       "timeAgo": "4h ago"
     },
     {
-      "title": "2026-27 college football bowl schedule, games, dates, locations, kickoff times, TV channels",
-      "description": "The full schedule is being released for the 2026-27 college football bowl season on Sunday",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
-      "category": "🏀 SPORTS",
+      "title": "Watch: What we know about UK's under-16s social media ban",
+      "description": "The BBC's technology editor Zoe Kleinman explains how the ban will work when enforced in May 2027.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cmwy9v0927g7o?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "4h ago"
+    },
+    {
+      "title": "Federal court blocks Trump administration's posting of unredacted 'USAID files'",
+      "description": "That's how the Trump administration refers to unredacted emails and other USAID communications posted, including the names of agency employees and partners. The court ruling came on Monday.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "4h ago"
+    },
+    {
+      "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
+      "description": "NASA has released the first images from its Nancy Grace Roman Space Telescope during the American Geophysical Union annual meeting on Monday.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "5h ago"
+    },
+    {
+      "title": "Australian police arrest citizen accused of spying for China",
+      "description": "Police allege a Sydney man collected details on a pro-Hong Kong democracy activist for China's state security.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
+      "category": "🌍 WORLD",
       "timeAgo": "just now"
     },
     {
-      "title": "NFL DFS, Steelers vs. Texans: Top daily Fantasy picks, lineups for 'Sunday Night Football'",
-      "description": "DFS millionaire Mike McClure shares his top daily Fantasy picks and advice for Houston vs. Pittsburgh on 'SNF'",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/betting/news/nfl-dfs-steelers-texans-daily-fantasy-football-fanduel-draftkings-lineup-picks-sunday-night-football-strategy/",
-      "category": "🏀 SPORTS",
+      "title": "Reports of up to 100 killed in southern Somalia",
+      "description": "Fighting has intensified in southwestern Somalia between the central government and an ousted state leader",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
+      "category": "🌍 WORLD",
       "timeAgo": "just now"
     },
     {
-      "title": "Lions' Jahmyr Gibbs carted off with ankle injury during Week 13 matchup vs. Falcons",
-      "description": "The NFL's scrimmage yards leader got his leg trapped awkwardly in the fourth quarter",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/nfl/news/lions-jahmyr-gibbs-carted-off-ankle-injury-week-13-vs-falcons/",
-      "category": "🏀 SPORTS",
+      "title": "The Nigerian girls filming their way back to school",
+      "description": "Teenage filmmakers in northern Nigeria challenge child marriage and advocate for education of girls.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/8/the-nigerian-girls-filming-their-way-back-to-school?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter",
+      "description": "Teter's testimony to members of the US House included information about how Nvidia vetted the computing firm Megaspeed.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "description": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "5h ago"
+    },
+    {
+      "title": "Belgian murderer swaps clothes with daughter to escape prison",
+      "description": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "9h ago"
+    },
+    {
+      "title": "China’s November imports grow at fastest pace in over five years, outpacing exports for second month",
+      "description": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
+      "category": "📈 MARKETS",
       "timeAgo": "just now"
     },
     {
-      "title": "Arsenal are losing themselves in the search for marginal gains",
-      "description": "The Gunners remain firmly in the title race, but Mikel Arteta's increasingly complex midfield and attacking setups are raising questions about whether Arsenal have drifted away from what made them so effective",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/soccer/news/arsenal-are-losing-themselves-in-the-search-for-marginal-gains/",
-      "category": "🏀 SPORTS",
+      "title": "U.S. State Department payment system hacked, shut down: NBC",
+      "description": "A State Department system used to process overseas payments for U.S. diplomats was shut down after a cyberattack, NBC reported.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
+      "category": "📈 MARKETS",
       "timeAgo": "just now"
+    },
+    {
+      "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
+      "description": "Binance moved $15 billion in bitcoin to fresh wallets to quantum-computing concerns put older bitcoin addresses under scrutiny.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
+      "category": "📈 MARKETS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
+      "description": "Apple is winning over investors with its steady upgrade cycle and share buybacks while the rest of Big Tech spends on AI.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "2h ago"
+    },
+    {
+      "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+      "description": "It’s been a tough start to December for investors. U.S. stocks fell again on Monday.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "2h ago"
+    },
+    {
+      "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+      "description": "Two House committees released the transcript of their interview with Nvidia general counsel Tim Teter, who spoke with them Tuesday about CEO Jensen Huang.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
+      "category": "📈 MARKETS",
+      "timeAgo": "3h ago"
+    },
+    {
+      "title": "Michigan coaching candidates: 7 names Wolverines could pursue after Kalen DeBoer doubles down with Alabama",
+      "description": "Here's where the Michigan coaching search could go next after DeBoer released a statement saying he has 'no interest' in jobs outside of Alabama",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/college-football/news/michigan-coaching-candidates-7-kalen-deboer-alabama/",
+      "category": "🏀 SPORTS",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Alabama's Kalen DeBoer, reported top target in Michigan search, says 'no interest' in other jobs",
+      "description": "A statement released through the program's NIL entity marks the second straight season the coach has pushed back on interest from Ann Arbor after a disappointing campaign",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/college-football/news/alabamas-kalen-deboer-reported-top-target-in-michigan-search-says-no-interest-in-other-jobs/",
+      "category": "🏀 SPORTS",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Cowboys vs. Seahawks odds, picks, player props: Expert's NFL Week 13 best bets for Monday Night Football",
+      "description": "CBS Sports NFL expert Will Brinson shares his top picks and props for Monday Night Football in NFL Week 13",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/betting/news/cowboys-vs-seahawks-odds-picks-player-props-experts-nfl-week-13-best-bets-for-monday-night-football/",
+      "category": "🏀 SPORTS",
+      "timeAgo": "2h ago"
+    },
+    {
+      "title": "Big Ten final grades for 2026 season: Indiana earns 'A'; Oregon, Ohio State both get an 'F'",
+      "description": "The Hoosiers stood out with a positive mark in a year when most of the league's preseason contenders fell flat on their faces",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/college-football/news/big-ten-final-grades-every-team-2026-season/",
+      "category": "🏀 SPORTS",
+      "timeAgo": "2h ago"
     }
   ]
 }
