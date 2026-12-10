@@ -1,219 +1,235 @@
 {
-  "date": "2026-12-09T00:15:37.100198+00:00",
-  "edition": "#305",
-  "totalStories": 26,
+  "date": "2026-12-10T04:26:17.875675+00:00",
+  "edition": "#306",
+  "totalStories": 28,
   "podcast": {
     "show": "The Daily",
     "description": "The New York Times' daily news podcast — today's top story in 20 minutes."
   },
   "stories": [
     {
-      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-      "description": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
-      "description": "In a bear vs. human vs. worms matchup, the worms have a sinister edge.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Outlook classic users will dodge a 2027 forced migration bullet",
-      "description": "Microsoft hands migration control to IT administrators.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "description": "Article URL: https://github.com/facebookresearch/universal-brain Comments URL: https://news.ycombinator.com/item?id=50832741 Points: 43 # Comments: 17",
+      "source": "Hacker News",
+      "url": "https://github.com/facebookresearch/universal-brain",
       "category": "🤖 TECH & AI",
       "timeAgo": "1h ago"
     },
     {
-      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-      "description": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building…",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "description": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-      "description": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "Vevo is shutting down in 2027",
-      "description": "Artists’ music videos will continue to be accessible through their official YouTube channels.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
       "category": "🤖 TECH & AI",
       "timeAgo": "2h ago"
     },
     {
-      "title": "I was 14. How could the man accused of raping me argue successfully I consented to sex?",
-      "description": "Sadie says the law failed her when a man in his 30s was allowed to argue she had agreed to sexual activity. The government now says the law is about to change.",
+      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "description": "Article URL: https://www.fortiguard.com/psirt/FG-IR-26-290 Comments URL: https://news.ycombinator.com/item?id=50831882 Points: 85 # Comments: 15",
+      "source": "Hacker News",
+      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "3h ago"
+    },
+    {
+      "title": "Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease",
+      "description": "Article URL: https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds Comments URL: https://news.ycombinator.com/item?id=50831834 Points: 76 # Comments: 36",
+      "source": "Hacker News",
+      "url": "https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "3h ago"
+    },
+    {
+      "title": "Show HN: Canaryfile. Post-quantum E2EE file sending",
+      "description": "For the curious and the paranoid. Encrypted on your device with AES-256-GCM. Hybrid ML-KEM + X25519 protects the file key. Comments URL: https://news.ycombinator.com/item?id=50831784 Points: 17 # Comments: 4",
+      "source": "Hacker News",
+      "url": "https://canaryfile.com",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "3h ago"
+    },
+    {
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "description": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "3h ago"
+    },
+    {
+      "title": "Every pregnant woman in England to have named midwife in maternity overhaul",
+      "description": "After a series of scandals, a £70m investment in maternity care has been announced but campaigners say nothing in the proposals will make maternity care safer.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyex4p7v3lo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss",
       "category": "🌎 TOP NEWS",
-      "timeAgo": "4h ago"
+      "timeAgo": "1h ago"
     },
     {
-      "title": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
-      "description": "After numerous studies projected the possible impact of aid cuts, these researchers gathered actual numbers. Here's what they found.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "description": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "title": "Next year 'virtually certain' to be world's hottest on record, says Met Office",
+      "description": "The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "6h ago"
-    },
-    {
-      "title": "Thousands involved in online drug rape networks, says National Crime Agency",
-      "description": "The operation has led to hundreds of global online networks being identified and 55 arrests in the UK and overseas.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cr782q6jv0w0o?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "6h ago"
-    },
-    {
-      "title": "How AfD made history in Germany after election win",
-      "description": "The former air freshener salesman became the first state premier from a far-right party in the country's post-war era.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "7h ago"
-    },
-    {
-      "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
-      "description": "\"NAZA\" is an acronym for the Hebrew term for collateral damage. Israeli filmmakers Yuval Abraham and Rachel Szor say the concept has helped \"normalize\" the killing of civilians in Gaza.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
+      "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
       "category": "🌎 TOP NEWS",
       "timeAgo": "3h ago"
     },
     {
-      "title": "Slavia Prague stun Bayern Munich in 5-3 Champions League win in Germany",
-      "description": "Slavia inflicted a first league or group stage defeat on the Bavarian giants' home soil since 2013.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/sports/2026/12/8/slavia-prague-stun-bayern-munich-in-5-3-champions-league-win-in-germany?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "What happens next as Senate votes not to block US-Saudi nuclear deal?",
-      "description": "Experts say questions about the US-Saudi nuclear agreement remain unanswered, leading to proliferation fears.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Raphinha hands Barcelona 2-1 Champions League win over Manchester City",
-      "description": "Barcelona beat Manchester City 2-1 in the league phase of the Champions League as Raphinha nets winner.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/sports/2026/12/8/raphinha-hands-barcelona-champions-league-win-over-man-city?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "National Guard patrols added to NYC subway after Chinese man fatally beaten",
-      "description": "Two teens face murder charges in killing of Liang Jie Cai as National Guard patrols expand across the transit system.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/8/national-guard-patrols-added-to-nyc-subway-after-chinese-man-fatally-beaten?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
-      "description": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+      "title": "Why this super El Niño is raising new questions about our changing climate",
+      "description": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
-      "category": "🌍 WORLD",
+      "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "3h ago"
+    },
+    {
+      "title": "Inside the BBC funding crisis: Could it still clinch the deal it wants?",
+      "description": "The last week has marked a real existential threat for the BBC, writes Katie Razzall, but some insiders hope it could still pull off a coup.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqj3kpkxyp08o?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "6h ago"
+    },
+    {
+      "title": "House passes bill that would ban lawmakers from buying stocks",
+      "description": "The bill would bar lawmakers from stock purchases, but also apply to the president, vice president and members of the Supreme Court.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "2h ago"
+    },
+    {
+      "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+      "description": "In a regulatory filing, the company said Huang also forfeited $189 million in shares and that multiple federal and state investigations are underway as a national security scandal grows.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
+      "category": "🌎 TOP NEWS",
       "timeAgo": "4h ago"
     },
     {
-      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-      "description": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "title": "Colombia’s president says drone missed him but killed a woman",
+      "description": "Colombia’s president says a ‘terrorist’ drone attack missed his helicopter, but killed one woman.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
       "category": "🌍 WORLD",
-      "timeAgo": "5h ago"
-    },
-    {
-      "title": "Congress scrambles to avoid government shutdown looming days away",
-      "description": "The House and Senate are on different pages with the U.S. government just days away from shutting down.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
-      "category": "📈 MARKETS",
       "timeAgo": "just now"
     },
     {
-      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-      "description": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
+      "title": "WHO calls for six-month truce to contain DR Congo Ebola outbreak",
+      "description": "Violence in eastern DR Congo is impacting efforts to contain the country's deadliest Ebola outbreak on record.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
+      "description": "Government forces said 133 air strikes had been carried out against the Houthis in Sanaa over a 24-hour period.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Iraq bans Grand Theft Auto VI over ‘harmful’ content",
+      "description": "Iraq’s media regulator says the ban aims to protect children, with retailers facing fines of up to $20,000.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/10/iraq-bans-grand-theft-auto-vi?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "description": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "6h ago"
+    },
+    {
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "description": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "7h ago"
+    },
+    {
+      "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
+      "description": "Trump said \"the Democrats are demanding that we bring home the troops, and quit. But we can't do that because Iran can never have a Nuclear Weapon, and they won't!\"",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+      "url": "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html",
       "category": "📈 MARKETS",
       "timeAgo": "1h ago"
     },
     {
-      "title": "Peterson: Why this could be the last boring Fed meeting",
-      "description": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
+      "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+      "description": "Nvidia CEO Jensen Huang forfeited up to $189 million in unvested stock awards when he resigned. He agreed to a $1 annual salary after returning.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
       "category": "📈 MARKETS",
-      "timeAgo": "8h ago"
-    },
-    {
-      "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-      "description": "Raising rates might be the easiest decision the Fed will have to make for a while.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
-      "category": "📈 MARKETS",
-      "timeAgo": "1d ago"
-    },
-    {
-      "title": "Mason Mount shines as Manchester United hold on for Champions League draw vs. RB Leipzig",
-      "description": "Mount proved to be effective in Mauricio Pochettino's starting lineup and scored the Red Devils' lone goal of the game",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/soccer/news/mason-mount-shines-manchester-united-hold-on-champions-league-draw-vs-rb-leipzig/",
-      "category": "🏀 SPORTS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Slavia Prague stun Bayern Munich 5-3 in Champions League as woes mount for German giants",
-      "description": "Bayern's injury crisis contributed to a dismal home showing and one of the Champions League's biggest upsets of the season",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/soccer/news/slavia-prague-stun-bayern-munich-5-3-in-champions-league-as-woes-mount-for-german-giants/",
-      "category": "🏀 SPORTS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Jake Dickert emerging among top options for Michigan as Wolverines' continue search for new head coach",
-      "description": "Michigan's search remains active as the Wolverines evaluate multiple candidates, with a fast-moving process expected to gain clarity soon",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-football/news/jake-dickert-michigan-coaching-search-wake-forest-cfp/",
-      "category": "🏀 SPORTS",
       "timeAgo": "1h ago"
     },
     {
-      "title": "Use FanDuel promo code to get $200 bonus bets by targeting Georgia vs. Duke, Spurs vs. Grizzlies, NBA Cup",
-      "description": "Sign up and bet on on Tuesday's top games with the latest FanDuel promo code to get your bonus bets",
+      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+      "description": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "2h ago"
+    },
+    {
+      "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+      "description": "“I haven’t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.”",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "2h ago"
+    },
+    {
+      "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+      "description": "Nvidia was able to get the much-anticipated filing out by its extended deadline.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "3h ago"
+    },
+    {
+      "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
+      "description": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "3h ago"
+    },
+    {
+      "title": "Mike Boynton's unusual contract: No buyout, but benchmarks the Michigan coach must hit to get a second season",
+      "description": "The Wolverines are now 6-5. Boynton needs to meet certain requirements in order to return for a second season in Ann Arbor",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-georgia-vs-duke-spurs-vs-grizzlies-nba-cup/",
+      "url": "https://www.cbssports.com/college-basketball/news/mike-boynton-michigan-coach-contract-no-buyout-benchmarks-second-season/",
       "category": "🏀 SPORTS",
-      "timeAgo": "1h ago"
+      "timeAgo": "2h ago"
+    },
+    {
+      "title": "Fantasy football Week 14 Start 'Em & Sit 'Em: Jordan Love keeps it rolling vs. Bills",
+      "description": "Plus, lock in playoff berths with crucial lineup calls across every position, including why Chicago's surging defense is a must-start and why you should bench Los Angeles against San Francisco",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-week-14-start-em-sit-em-jordan-love-keeps-it-rolling-vs-bills/",
+      "category": "🏀 SPORTS",
+      "timeAgo": "2h ago"
+    },
+    {
+      "title": "Borgata Sportsbook promo code 2026: Bet $20, get $100 instantly in bonus bets",
+      "description": "Borgata Sportsbook promo code for new users: CBS100 to bet $20, get $100 instantly in bonus bets",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/betting/news/borgata-promo-code/",
+      "category": "🏀 SPORTS",
+      "timeAgo": "3h ago"
+    },
+    {
+      "title": "NFL banishes former fourth-round draft pick Perrion Winfrey for at least one year",
+      "description": "The suspension occurred back in October",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/nfl/news/nfl-banishes-former-fourth-round-draft-pick-perrion-winfrey-for-one-year/",
+      "category": "🏀 SPORTS",
+      "timeAgo": "3h ago"
     }
   ]
 }
