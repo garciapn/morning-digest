@@ -1,235 +1,219 @@
 {
-  "date": "2026-12-10T04:26:17.875675+00:00",
-  "edition": "#306",
-  "totalStories": 28,
+  "date": "2026-12-11T06:44:07.799352+00:00",
+  "edition": "#307",
+  "totalStories": 26,
   "podcast": {
     "show": "The Daily",
     "description": "The New York Times' daily news podcast — today's top story in 20 minutes."
   },
   "stories": [
     {
-      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-      "description": "Article URL: https://github.com/facebookresearch/universal-brain Comments URL: https://news.ycombinator.com/item?id=50832741 Points: 43 # Comments: 17",
+      "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+      "description": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Is your son an open source AI hacker?",
+      "description": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 130 # Comments: 21",
       "source": "Hacker News",
-      "url": "https://github.com/facebookresearch/universal-brain",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
       "category": "🤖 TECH & AI",
       "timeAgo": "1h ago"
     },
     {
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "description": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "title": "Show HN: Underlay, Arch Linux full screen on a Mac without dual booting",
+      "description": "Article URL: https://seg6.space/underlay/ Comments URL: https://news.ycombinator.com/item?id=50848651 Points: 19 # Comments: 5",
+      "source": "Hacker News",
+      "url": "https://seg6.space/underlay/",
       "category": "🤖 TECH & AI",
       "timeAgo": "2h ago"
     },
     {
-      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
-      "description": "Article URL: https://www.fortiguard.com/psirt/FG-IR-26-290 Comments URL: https://news.ycombinator.com/item?id=50831882 Points: 85 # Comments: 15",
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "description": "Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241 Comments URL: https://news.ycombinator.com/item?id=50847856 Points: 379 # Comments: 182",
       "source": "Hacker News",
-      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
       "category": "🤖 TECH & AI",
-      "timeAgo": "3h ago"
-    },
-    {
-      "title": "Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease",
-      "description": "Article URL: https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds Comments URL: https://news.ycombinator.com/item?id=50831834 Points: 76 # Comments: 36",
-      "source": "Hacker News",
-      "url": "https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "3h ago"
-    },
-    {
-      "title": "Show HN: Canaryfile. Post-quantum E2EE file sending",
-      "description": "For the curious and the paranoid. Encrypted on your device with AES-256-GCM. Hybrid ML-KEM + X25519 protects the file key. Comments URL: https://news.ycombinator.com/item?id=50831784 Points: 17 # Comments: 4",
-      "source": "Hacker News",
-      "url": "https://canaryfile.com",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "3h ago"
-    },
-    {
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "description": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "3h ago"
-    },
-    {
-      "title": "Every pregnant woman in England to have named midwife in maternity overhaul",
-      "description": "After a series of scandals, a £70m investment in maternity care has been announced but campaigners say nothing in the proposals will make maternity care safer.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "Next year 'virtually certain' to be world's hottest on record, says Met Office",
-      "description": "The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "3h ago"
-    },
-    {
-      "title": "Why this super El Niño is raising new questions about our changing climate",
-      "description": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "3h ago"
-    },
-    {
-      "title": "Inside the BBC funding crisis: Could it still clinch the deal it wants?",
-      "description": "The last week has marked a real existential threat for the BBC, writes Katie Razzall, but some insiders hope it could still pull off a coup.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqj3kpkxyp08o?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "6h ago"
-    },
-    {
-      "title": "House passes bill that would ban lawmakers from buying stocks",
-      "description": "The bill would bar lawmakers from stock purchases, but also apply to the president, vice president and members of the Supreme Court.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "2h ago"
-    },
-    {
-      "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
-      "description": "In a regulatory filing, the company said Huang also forfeited $189 million in shares and that multiple federal and state investigations are underway as a national security scandal grows.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
-      "category": "🌎 TOP NEWS",
       "timeAgo": "4h ago"
     },
     {
-      "title": "Colombia’s president says drone missed him but killed a woman",
-      "description": "Colombia’s president says a ‘terrorist’ drone attack missed his helicopter, but killed one woman.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "description": "https://applescoop.org/story/anthropic-model-4-gaberil-secre... Comments URL: https://news.ycombinator.com/item?id=50847550 Points: 78 # Comments: 59",
+      "source": "Hacker News",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "4h ago"
     },
     {
-      "title": "WHO calls for six-month truce to contain DR Congo Ebola outbreak",
-      "description": "Violence in eastern DR Congo is impacting efforts to contain the country's deadliest Ebola outbreak on record.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "description": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "5h ago"
     },
     {
-      "title": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
-      "description": "Government forces said 133 air strikes had been carried out against the Houthis in Sanaa over a 24-hour period.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Iraq bans Grand Theft Auto VI over ‘harmful’ content",
-      "description": "Iraq’s media regulator says the ban aims to protect children, with retailers facing fines of up to $20,000.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/10/iraq-bans-grand-theft-auto-vi?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-      "description": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+      "title": "Royals and ex-PMs' passports appear to have been accessed in data breach",
+      "description": "The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-      "category": "🌍 WORLD",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+      "description": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "2h ago"
+    },
+    {
+      "title": "Worst A&Es for corridor care revealed - is your local hospital one of them?",
+      "description": "Half of the corridor cases last month were seen at just 26 of the 120 hospital trusts in England.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "5h ago"
+    },
+    {
+      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+      "description": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
       "timeAgo": "6h ago"
     },
     {
-      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-      "description": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+      "title": "A Birmingham exhibit highlights the 'sacred' U.S. history that exists beyond museums",
+      "description": "The creator of an outdoor art exhibit in Birmingham, Ala., wants the public to think about what historical sites — even those that seem ordinary — are worth preserving.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6028767/grassroots-movement-historic-preservation-civil-rights-birmingham",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "8h ago"
+    },
+    {
+      "title": "'I think I will know exactly how much I'm ready': Diane Rehm on choosing physician-assisted death",
+      "description": "Legendary journalist Diane Rehm has been an advocate for physician-assisted death for years. Now, she is choosing it for herself.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6065742/diane-rehm-cancer-diagnosis-npr-interview-assisted-death-conversation-advocacy",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "8h ago"
+    },
+    {
+      "title": "Cubans' mental health at breaking point as US blockade bites",
+      "description": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
       "category": "🌍 WORLD",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Modi’s Canada visit signals sharp break from Trudeau-era tensions",
+      "description": "India-Canada relations in swift repair as PM Carney prioritises trade over New Delhi's alleged transnational crimes.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Lebanese army launch flares as pro-Hezbollah protests enter 10th day",
+      "description": "Pro-Hezbollah protests entered their 10th day in Beirut, with roadblocks forcing a cabinet meeting postponement.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Can a government-backed telecoms company weaken Yemen’s Houthis?",
+      "description": "Yemen's government aims to challenge Houthi control of telecoms with a new $810m Saudi-backed company.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Jerusalem bakers struggle to keep traditional bread heritage alive",
+      "description": "Despite new UNESCO status for traditional sesame bread, many challenges remain for ka'ak al-Quds bakers.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/features/2026/12/11/jerusalem-bakers-struggle-to-keep-traditional-bread-heritage-alive?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
+      "description": "The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "3h ago"
+    },
+    {
+      "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+      "description": "The White House has opposed the resolution, claiming \"immediate, material risks to U.S. forces and missions.\"",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
+      "category": "📈 MARKETS",
+      "timeAgo": "2h ago"
+    },
+    {
+      "title": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+      "description": "Oil prices declined as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+      "category": "📈 MARKETS",
+      "timeAgo": "2h ago"
+    },
+    {
+      "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+      "description": "Lawmakers on the House Intelligence Committee said they didn't like what they hard from Nvidia's Jensen Huang in his closed-door testimony.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+      "category": "📈 MARKETS",
       "timeAgo": "7h ago"
     },
     {
-      "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
-      "description": "Trump said \"the Democrats are demanding that we bring home the troops, and quit. But we can't do that because Iran can never have a Nuclear Weapon, and they won't!\"",
+      "title": "Nvidia’s China problem: A map through the indictments",
+      "description": "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwa…",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html",
+      "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
       "category": "📈 MARKETS",
+      "timeAgo": "13h ago"
+    },
+    {
+      "title": "Prisco's Week 14 NFL picks: Packers upset Bills, Chiefs over Bengals and more",
+      "description": "Pete Prisco reveals all of his Week 14 picks, including the Seahawks to roll over the Giants",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/nfl/news/pete-priscos-week-14-nfl-picks-packers-bills-jaguars-steelers/",
+      "category": "🏀 SPORTS",
       "timeAgo": "1h ago"
     },
     {
-      "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
-      "description": "Nvidia CEO Jensen Huang forfeited up to $189 million in unvested stock awards when he resigned. He agreed to a $1 annual salary after returning.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
-      "category": "📈 MARKETS",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-      "description": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
-      "timeAgo": "2h ago"
-    },
-    {
-      "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
-      "description": "“I haven’t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.”",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
-      "timeAgo": "2h ago"
-    },
-    {
-      "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
-      "description": "Nvidia was able to get the much-anticipated filing out by its extended deadline.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
-      "timeAgo": "3h ago"
-    },
-    {
-      "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
-      "description": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
-      "timeAgo": "3h ago"
-    },
-    {
-      "title": "Mike Boynton's unusual contract: No buyout, but benchmarks the Michigan coach must hit to get a second season",
-      "description": "The Wolverines are now 6-5. Boynton needs to meet certain requirements in order to return for a second season in Ann Arbor",
+      "title": "UFC 335 predictions, best bets: Charles Oliveira, Sergei Pavlovich among top picks to consider on loaded card",
+      "description": "The action heats up on Saturday night in Las Vegas and there's plenty of ways to get in on it",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-basketball/news/mike-boynton-michigan-coach-contract-no-buyout-benchmarks-second-season/",
+      "url": "https://www.cbssports.com/ufc/news/ufc-335-best-bets-predictions-charles-oliveira-diego-lopes-alex-pereira/",
       "category": "🏀 SPORTS",
-      "timeAgo": "2h ago"
+      "timeAgo": "4h ago"
     },
     {
-      "title": "Fantasy football Week 14 Start 'Em & Sit 'Em: Jordan Love keeps it rolling vs. Bills",
-      "description": "Plus, lock in playoff berths with crucial lineup calls across every position, including why Chicago's surging defense is a must-start and why you should bench Los Angeles against San Francisco",
+      "title": "UFC 335: Fight card, date, complete guide as Charles Oliveira takes on Diego Lopes in Las Vegas",
+      "description": "The BMF title is once again up for grabs this weekend in Las Vegas",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-week-14-start-em-sit-em-jordan-love-keeps-it-rolling-vs-bills/",
+      "url": "https://www.cbssports.com/ufc/news/ufc-335-fight-card-date-odds-news-location-charles-oliveira-diego-lopes/",
       "category": "🏀 SPORTS",
-      "timeAgo": "2h ago"
+      "timeAgo": "5h ago"
     },
     {
-      "title": "Borgata Sportsbook promo code 2026: Bet $20, get $100 instantly in bonus bets",
-      "description": "Borgata Sportsbook promo code for new users: CBS100 to bet $20, get $100 instantly in bonus bets",
+      "title": "Paul George explains why it'd be 'special' for Celtics to win NBA Cup for Brad Stevens",
+      "description": "The Celtics will take on the Spurs on Friday in a building that holds major significance for Stevens",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/betting/news/borgata-promo-code/",
+      "url": "https://www.cbssports.com/nba/news/paul-george-brad-stevens-celtics-spurs-nba-cup/",
       "category": "🏀 SPORTS",
-      "timeAgo": "3h ago"
-    },
-    {
-      "title": "NFL banishes former fourth-round draft pick Perrion Winfrey for at least one year",
-      "description": "The suspension occurred back in October",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/nfl/news/nfl-banishes-former-fourth-round-draft-pick-perrion-winfrey-for-one-year/",
-      "category": "🏀 SPORTS",
-      "timeAgo": "3h ago"
+      "timeAgo": "5h ago"
     }
   ]
 }
