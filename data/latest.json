@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12T06:41:12.764491+00:00",
-  "edition": "#308",
+  "date": "2026-12-13T05:19:40.613112+00:00",
+  "edition": "#309",
   "totalStories": 28,
   "podcast": {
     "show": "The Daily",
@@ -8,164 +8,148 @@
   },
   "stories": [
     {
-      "title": "Notes on the TRACE Act",
-      "description": "Article URL: https://neilmacintyre.com/posts/trace-act/ Comments URL: https://news.ycombinator.com/item?id=50862859 Points: 3 # Comments: 0",
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "description": "Article URL: https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md Comments URL: https://news.ycombinator.com/item?id=50872883 Points: 10 # Comments: 0",
       "source": "Hacker News",
-      "url": "https://neilmacintyre.com/posts/trace-act/",
+      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
       "category": "🤖 TECH & AI",
-      "timeAgo": "1h ago"
+      "timeAgo": "just now"
     },
     {
-      "title": "Interoperable Context",
-      "description": "Article URL: https://interoperable-context.org/en/letter Comments URL: https://news.ycombinator.com/item?id=50862783 Points: 3 # Comments: 0",
+      "title": "SSH-only operating system for the Macintosh SE",
+      "description": "Article URL: https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/ Comments URL: https://news.ycombinator.com/item?id=50872481 Points: 11 # Comments: 1",
       "source": "Hacker News",
-      "url": "https://interoperable-context.org/en/letter",
+      "url": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
       "category": "🤖 TECH & AI",
-      "timeAgo": "1h ago"
+      "timeAgo": "2h ago"
     },
     {
-      "title": "Raymond Roussel's 1914 novel anticipated the age of digital resurrection",
-      "description": "Article URL: https://blue-continuum.com/the-invention-of-immortality Comments URL: https://news.ycombinator.com/item?id=50861843 Points: 19 # Comments: 1",
+      "title": "Unblockable Communication with Gravity [pdf]",
+      "description": "Article URL: https://arxiv.org/abs/2511.16710 Comments URL: https://news.ycombinator.com/item?id=50872467 Points: 9 # Comments: 4",
       "source": "Hacker News",
-      "url": "https://blue-continuum.com/the-invention-of-immortality",
+      "url": "https://arxiv.org/abs/2511.16710",
       "category": "🤖 TECH & AI",
-      "timeAgo": "4h ago"
+      "timeAgo": "2h ago"
     },
     {
-      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-      "description": "Article URL: https://eraofai.org/ Comments URL: https://news.ycombinator.com/item?id=50861666 Points: 41 # Comments: 15",
+      "title": "Where does P-256 live in a passport?",
+      "description": "Article URL: https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/ Comments URL: https://news.ycombinator.com/item?id=50872367 Points: 19 # Comments: 0",
       "source": "Hacker News",
-      "url": "https://eraofai.org/",
+      "url": "https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/",
       "category": "🤖 TECH & AI",
-      "timeAgo": "5h ago"
+      "timeAgo": "2h ago"
     },
     {
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "description": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+      "description": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "6h ago"
-    },
-    {
-      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
-      "description": "Stat reporters analyzed \"actual realized gains\" of more than 350 CEOs.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+      "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
       "category": "🤖 TECH & AI",
       "timeAgo": "7h ago"
     },
     {
-      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-      "description": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "just now"
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "description": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "8h ago"
     },
     {
-      "title": "Burnham insists 10-year-plan will show he can face up to decisions",
-      "description": "The prime minister is due to set out his long-term vision for the country next week.",
+      "title": "Burnham says plan will address 'social vandalism' of austerity",
+      "description": "Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss",
       "category": "🌎 TOP NEWS",
-      "timeAgo": "just now"
+      "timeAgo": "2h ago"
     },
     {
-      "title": "Burnham releases list of 54 events showing dealings with Manchester City",
-      "description": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\".",
+      "title": "Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700",
+      "description": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
       "category": "🌎 TOP NEWS",
       "timeAgo": "3h ago"
     },
     {
-      "title": "Outdated 'no water' advice for surgery patients scrapped by NHS",
-      "description": "Rather than stopping all fluid intake two hours before surgery, most patients will now be allowed to sip water right up to going under the knife, say new guidelines.",
+      "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+      "description": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "5h ago"
+    },
+    {
+      "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
+      "description": "In the wake of a Friday \"targeted attack\" by a gunman, leaders of a Milwaukee mosque praised the 21-year-old volunteer security guard who they said saved lives by sacrificing himself.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "2h ago"
+    },
+    {
+      "title": "Lacey Turner forced to withdraw from Strictly after injury",
+      "description": "The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "8h ago"
+    },
+    {
+      "title": "How poetry can help you when you have a beauty emergency",
+      "description": "NPR's Felix Contreras speaks with Maggie Smith, co-host of You Could Make This Beautiful from WBUR, a podcast about making life more beautiful through poetry.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency",
       "category": "🌎 TOP NEWS",
       "timeAgo": "6h ago"
     },
     {
-      "title": "What we know about the Milwaukee Islamic center shooting",
-      "description": "At least two people — including the suspected shooter — are dead after a shooting at the Islamic Da'wa Center in Milwaukee, Wisc., according to local law enforcement.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "7h ago"
-    },
-    {
-      "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
-      "description": "Principal Financial Group hasn't revealed the details behind the outage — and that's led to some criticism.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "7h ago"
-    },
-    {
-      "title": "Muslim leaders respond to Milwaukee shooting",
-      "description": "Leaders of the Islamic Society of Milwaukee responded to the deadly shooting outside their mosque.",
+      "title": "French right-wing mayor to hold first major presidential campaign rally",
+      "description": "Cannes Mayor David Lisnard positions himself as an alternative to the far-right Le Pen and the hard-left Melenchon.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_muslim-leaders-respond-to-milwaukee-shooting-111226?traffic_source=rss",
+      "url": "https://www.aljazeera.com/news/2026/12/13/french-right-wing-mayor-to-hold-first-major-presidential-campaign-rally?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "South Africa probing teen’s flight to Hong Kong without documents check",
+      "description": "Authorities say the 16-year-old skipped the check-in and boarding processes for the flight from Johannesburg.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/13/south-africa-probing-teens-flight-to-hong-kong-without-documents-check?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Haiti evacuates thousands from city near capital as forces battle gangs",
+      "description": "The mass exodus begins days after troops from El Salvador landed in Carrefour to oust gangs controlling the city.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss",
       "category": "🌍 WORLD",
       "timeAgo": "1h ago"
     },
     {
-      "title": "Why Israel’s closure of UNRWA schools continues despite UN demands",
-      "description": "A UN resolution demands Israel lift restrictions on UNRWA, but six schools in occupied East Jerusalem remain closed.",
+      "title": "Trump says Milwaukee mosque shooting ‘terrible thing’",
+      "description": "Clash occurs outside Islamic Dawah Center when far-right influencer drives past protesters who denounce fatal attack.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/12/why-israels-closure-of-unrwa-schools-continues-despite-un-demands?traffic_source=rss",
+      "url": "https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing?traffic_source=rss",
       "category": "🌍 WORLD",
       "timeAgo": "1h ago"
     },
     {
-      "title": "US agents search Shen Yun headquarters in New York",
-      "description": "Federal officers raid the Falun Gong-linked dance group in upstate New York, its lawyer says.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/12/us-agents-search-shen-yun-headquarters-in-new-york?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "2h ago"
-    },
-    {
-      "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
-      "description": "US President Donald Trump says Russia has agreed to two holiday ceasefires. Ukraine has backed the proposals.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "2h ago"
-    },
-    {
-      "title": "Senate passes funding bill to avert US government shutdown",
-      "description": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "description": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "2h ago"
-    },
-    {
-      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-      "description": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
       "category": "🌍 WORLD",
       "timeAgo": "5h ago"
     },
     {
-      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-      "description": "“He was with a man in a black suit, asking her to sign a document.”",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
-      "timeAgo": "4h ago"
-    },
-    {
-      "title": "Senate passes funding bill, averting government shutdown with hours to spare",
-      "description": "The government funding bill will extend funding at current levels through March 2027.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-      "category": "📈 MARKETS",
-      "timeAgo": "4h ago"
+      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "description": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "9h ago"
     },
     {
       "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
@@ -173,63 +157,79 @@
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
       "category": "📈 MARKETS",
-      "timeAgo": "4h ago"
+      "timeAgo": "6h ago"
     },
     {
-      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-      "description": "“My wife loves it and calls it her happy place.”",
+      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+      "description": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
       "category": "📈 MARKETS",
-      "timeAgo": "5h ago"
+      "timeAgo": "6h ago"
     },
     {
-      "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
-      "description": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much.",
+      "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
+      "description": "“I finally decided on two separate brokerage accounts.”",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
       "category": "📈 MARKETS",
-      "timeAgo": "5h ago"
+      "timeAgo": "6h ago"
     },
     {
-      "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
-      "description": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
+      "title": "Trump signs funding bill to avoid government shutdown",
+      "description": "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+      "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+      "category": "📈 MARKETS",
+      "timeAgo": "7h ago"
+    },
+    {
+      "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+      "description": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
       "category": "📈 MARKETS",
       "timeAgo": "8h ago"
     },
     {
-      "title": "UMass fires basketball coach Frank Martin after audio leak of alleged tirade against his players",
-      "description": "Martin's career at UMass ends with a 68-66 record",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-basketball/news/umass-fires-frank-martin-after-audio-leak-alleged-tirade/",
-      "category": "🏀 SPORTS",
-      "timeAgo": "2h ago"
+      "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+      "description": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "9h ago"
     },
     {
-      "title": "Army vs. Navy Game 2026 prediction, pick, odds, spread: Black Knights, Midshipmen meet for 127th time",
-      "description": "The greatest rivalry in college football is renewed Saturday on CBS",
+      "title": "UFC 335 -- Charles Oliveira vs. Diego Lopes: Fight card, date, odds and complete guide for Las Vegas",
+      "description": "The BMF title is once again up for grabs this weekend in Las Vegas",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-football/news/army-navy-game-2026-prediction-picks-odds-spread-where-to-watch-live/",
+      "url": "https://www.cbssports.com/ufc/news/ufc-335-fight-card-date-charles-oliveira-diego-lopes-main-event/",
       "category": "🏀 SPORTS",
-      "timeAgo": "4h ago"
+      "timeAgo": "just now"
     },
     {
-      "title": "2026 College football awards winners: Jeremiah Smith takes Maxwell, Biletnikoff; Jake Dickert named top coach",
-      "description": "The major awards in college football for the 2026 season were handed out on Friday night",
+      "title": "UFC 335 results: Alex Pereira scores brutal KO of Sergei Pavlovich to announce himself as title contender",
+      "description": "Pereira's dreams of winning a title in a third weight class are alive after his performance on Saturday",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-football/news/college-football-awards-2026-winners-where-to-watch/",
+      "url": "https://www.cbssports.com/ufc/news/ufc-335-results-alex-pereira-knockout-sergei-pavlovich/",
       "category": "🏀 SPORTS",
-      "timeAgo": "4h ago"
+      "timeAgo": "just now"
     },
     {
-      "title": "WWE Wrestlepalooza 2026 predictions: Match card breakdown with expert picks in Australia",
-      "description": "There are three title matches set for Saturday in Perth, as well as an intriguing tag team match with heated rivals paired together",
+      "title": "Glimpses of old-school UConn return: Colben Landrew wins battle vs. Tyran Stokes as Huskies top No. 5 Kansas",
+      "description": "It was Landrew who came out on top vs. Stokes as No. 20 UConn defeated the Jayhawks",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/wwe/news/wwe-wrestlepalooza-2026-predictions-card-matches/",
+      "url": "https://www.cbssports.com/college-basketball/news/uconn-kansas-recap-colben-landrew-tyran-stokes-bill-self-dan-hurley/",
       "category": "🏀 SPORTS",
-      "timeAgo": "4h ago"
+      "timeAgo": "just now"
+    },
+    {
+      "title": "College basketball, winners and losers: Texas survives OT scare vs. Miami, Louisville falls short vs. Kentucky",
+      "description": "The Longhorns needed OT vs. Miami to remain undefeated on a busy Saturday in college basketball",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/college-basketball/news/ncaa-scores-winners-losers-kentucky-louisville-texas-miami/",
+      "category": "🏀 SPORTS",
+      "timeAgo": "1h ago"
     }
   ]
 }
