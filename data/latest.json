@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-13T05:19:40.613112+00:00",
-  "edition": "#309",
+  "date": "2026-12-14T04:30:46.136008+00:00",
+  "edition": "#310",
   "totalStories": 28,
   "podcast": {
     "show": "The Daily",
@@ -8,148 +8,180 @@
   },
   "stories": [
     {
-      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-      "description": "Article URL: https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md Comments URL: https://news.ycombinator.com/item?id=50872883 Points: 10 # Comments: 0",
+      "title": "Show HN: A robot that physically operate an iPhone",
+      "description": "Article URL: https://github.com/physiclaw/PhysiClaw Comments URL: https://news.ycombinator.com/item?id=50884028 Points: 12 # Comments: 6",
       "source": "Hacker News",
-      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "SSH-only operating system for the Macintosh SE",
-      "description": "Article URL: https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/ Comments URL: https://news.ycombinator.com/item?id=50872481 Points: 11 # Comments: 1",
-      "source": "Hacker News",
-      "url": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
+      "url": "https://github.com/physiclaw/PhysiClaw",
       "category": "🤖 TECH & AI",
       "timeAgo": "2h ago"
     },
     {
-      "title": "Unblockable Communication with Gravity [pdf]",
-      "description": "Article URL: https://arxiv.org/abs/2511.16710 Comments URL: https://news.ycombinator.com/item?id=50872467 Points: 9 # Comments: 4",
+      "title": "Young viewers are losing interest in AI-made content",
+      "description": "Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/ Comments URL: https://news.ycombinator.com/item?id=50883914 Points: 191 # Comments: 175",
       "source": "Hacker News",
-      "url": "https://arxiv.org/abs/2511.16710",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
       "category": "🤖 TECH & AI",
       "timeAgo": "2h ago"
     },
     {
-      "title": "Where does P-256 live in a passport?",
-      "description": "Article URL: https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/ Comments URL: https://news.ycombinator.com/item?id=50872367 Points: 19 # Comments: 0",
+      "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+      "description": "Article URL: https://colo.to/vtv.html Comments URL: https://news.ycombinator.com/item?id=50883499 Points: 49 # Comments: 8",
       "source": "Hacker News",
-      "url": "https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/",
+      "url": "https://colo.to/vtv.html",
       "category": "🤖 TECH & AI",
-      "timeAgo": "2h ago"
+      "timeAgo": "3h ago"
     },
     {
-      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
-      "description": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
+      "title": "Blood: A memory-safe systems language",
+      "description": "Article URL: https://blood-lang.org/ Comments URL: https://news.ycombinator.com/item?id=50883381 Points: 30 # Comments: 21",
+      "source": "Hacker News",
+      "url": "https://blood-lang.org/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "3h ago"
+    },
+    {
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "description": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
       "category": "🤖 TECH & AI",
-      "timeAgo": "7h ago"
+      "timeAgo": "6h ago"
     },
     {
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "description": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "title": "The best apps to make new friends right now",
+      "description": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
       "category": "🤖 TECH & AI",
       "timeAgo": "8h ago"
     },
     {
-      "title": "Burnham says plan will address 'social vandalism' of austerity",
-      "description": "Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece.",
+      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+      "description": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Survivors to address grooming gangs inquiry as public hearings begin",
+      "description": "The national inquiry is beginning a week of hearings - but continues to face scepticism from victims not taking part.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss",
       "category": "🌎 TOP NEWS",
       "timeAgo": "2h ago"
     },
     {
-      "title": "Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700",
-      "description": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+      "title": "MPs urge home secretary to 'urgently review' Prince Harry's family security",
+      "description": "The group argue the Duke of Sussex's protection should be considered as he is \"one of the most recognisable people in the world\".",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cm1j645ed4z0o?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "2h ago"
+    },
+    {
+      "title": "Burnham will call out Putin if he joins G20 via video",
+      "description": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
       "category": "🌎 TOP NEWS",
       "timeAgo": "3h ago"
     },
     {
-      "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
-      "description": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "5h ago"
-    },
-    {
-      "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
-      "description": "In the wake of a Friday \"targeted attack\" by a gunman, leaders of a Milwaukee mosque praised the 21-year-old volunteer security guard who they said saved lives by sacrificing himself.",
+      "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
+      "description": "The tiger killed two people before being brought to the wildlife rescue center, according to Indian officials.",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "2h ago"
-    },
-    {
-      "title": "Lacey Turner forced to withdraw from Strictly after injury",
-      "description": "The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "8h ago"
-    },
-    {
-      "title": "How poetry can help you when you have a beauty emergency",
-      "description": "NPR's Felix Contreras speaks with Maggie Smith, co-host of You Could Make This Beautiful from WBUR, a podcast about making life more beautiful through poetry.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
       "category": "🌎 TOP NEWS",
       "timeAgo": "6h ago"
     },
     {
-      "title": "French right-wing mayor to hold first major presidential campaign rally",
-      "description": "Cannes Mayor David Lisnard positions himself as an alternative to the far-right Le Pen and the hard-left Melenchon.",
+      "title": "New York Archbishop named among Pope Leo's first new cardinals",
+      "description": "Pope Leo XIV said Sunday that seven men will be made cardinals in February, including New York Archbishop Ronald Hicks.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "10h ago"
+    },
+    {
+      "title": "Trump ‘not happy’ with Houthi targeting of Saudi Arabia",
+      "description": "US President Donald Trump said he was ‘not happy’ with Houthi attacks on Saudi Arabia.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/13/french-right-wing-mayor-to-hold-first-major-presidential-campaign-rally?traffic_source=rss",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss",
       "category": "🌍 WORLD",
       "timeAgo": "just now"
     },
     {
-      "title": "South Africa probing teen’s flight to Hong Kong without documents check",
-      "description": "Authorities say the 16-year-old skipped the check-in and boarding processes for the flight from Johannesburg.",
+      "title": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
+      "description": "Opposition says Australia is 'under cyber siege' as data of millions exposed in tsunami of hacks.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/13/south-africa-probing-teens-flight-to-hong-kong-without-documents-check?traffic_source=rss",
+      "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
       "category": "🌍 WORLD",
       "timeAgo": "just now"
     },
     {
-      "title": "Haiti evacuates thousands from city near capital as forces battle gangs",
-      "description": "The mass exodus begins days after troops from El Salvador landed in Carrefour to oust gangs controlling the city.",
+      "title": "Earthquake in northwest China kills at least 39",
+      "description": "State media say the quake struck Gansu province at 5:13am local time, collapsing several homes and buildings.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss",
+      "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
       "category": "🌍 WORLD",
       "timeAgo": "1h ago"
     },
     {
-      "title": "Trump says Milwaukee mosque shooting ‘terrible thing’",
-      "description": "Clash occurs outside Islamic Dawah Center when far-right influencer drives past protesters who denounce fatal attack.",
+      "title": "New dawn for Italian football after under-17 World Cup win",
+      "description": "Italy have won the FIFA under-17 world cup for the very first time beating Spain in the final 3-1.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing?traffic_source=rss",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/new-dawn-for-italian-football-after-under-17-world-cup-win?traffic_source=rss",
       "category": "🌍 WORLD",
       "timeAgo": "1h ago"
     },
     {
-      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-      "description": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+      "description": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
       "category": "🌍 WORLD",
-      "timeAgo": "5h ago"
+      "timeAgo": "7h ago"
     },
     {
-      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-      "description": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
+      "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+      "description": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
       "category": "🌍 WORLD",
       "timeAgo": "9h ago"
+    },
+    {
+      "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+      "description": "Trump's remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+      "category": "📈 MARKETS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+      "description": "India's largest airline IndiGo has canceled hundreds of flights amid a global Microsoft service outage that disrupted its flight operations.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+      "category": "📈 MARKETS",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
+      "description": "Sun PhuQuoc Airways ordered up to 20 Boeing 777-9 jets ahead of the expected signing of a U.S.-Vietnam trade agreement.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
+      "category": "📈 MARKETS",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
+      "description": "In an exclusive interview with CNBC’s Lisa Kim, South Korean President Lee Jae Myung discusses the stock market and efforts to address the “Korea discount.”",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
+      "category": "📈 MARKETS",
+      "timeAgo": "5h ago"
     },
     {
       "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
@@ -157,79 +189,47 @@
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
       "category": "📈 MARKETS",
-      "timeAgo": "6h ago"
+      "timeAgo": "10h ago"
     },
     {
-      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-      "description": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+      "description": "“My wife loves it and calls it her happy place.”",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
       "category": "📈 MARKETS",
-      "timeAgo": "6h ago"
+      "timeAgo": "10h ago"
     },
     {
-      "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
-      "description": "“I finally decided on two separate brokerage accounts.”",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
-      "timeAgo": "6h ago"
-    },
-    {
-      "title": "Trump signs funding bill to avoid government shutdown",
-      "description": "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
-      "category": "📈 MARKETS",
-      "timeAgo": "7h ago"
-    },
-    {
-      "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
-      "description": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
-      "category": "📈 MARKETS",
-      "timeAgo": "8h ago"
-    },
-    {
-      "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-      "description": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
-      "timeAgo": "9h ago"
-    },
-    {
-      "title": "UFC 335 -- Charles Oliveira vs. Diego Lopes: Fight card, date, odds and complete guide for Las Vegas",
-      "description": "The BMF title is once again up for grabs this weekend in Las Vegas",
+      "title": "Justin Herbert's resurgence raises questions about delayed OC change for Chargers",
+      "description": "Justin Herbert delivered his best performance in months with a new play-caller, offering a glimpse of his old self while raising questions about why the Chargers waited so long to make a change",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/ufc/news/ufc-335-fight-card-date-charles-oliveira-diego-lopes-main-event/",
-      "category": "🏀 SPORTS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "UFC 335 results: Alex Pereira scores brutal KO of Sergei Pavlovich to announce himself as title contender",
-      "description": "Pereira's dreams of winning a title in a third weight class are alive after his performance on Saturday",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/ufc/news/ufc-335-results-alex-pereira-knockout-sergei-pavlovich/",
-      "category": "🏀 SPORTS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Glimpses of old-school UConn return: Colben Landrew wins battle vs. Tyran Stokes as Huskies top No. 5 Kansas",
-      "description": "It was Landrew who came out on top vs. Stokes as No. 20 UConn defeated the Jayhawks",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-basketball/news/uconn-kansas-recap-colben-landrew-tyran-stokes-bill-self-dan-hurley/",
-      "category": "🏀 SPORTS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "College basketball, winners and losers: Texas survives OT scare vs. Miami, Louisville falls short vs. Kentucky",
-      "description": "The Longhorns needed OT vs. Miami to remain undefeated on a busy Saturday in college basketball",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-basketball/news/ncaa-scores-winners-losers-kentucky-louisville-texas-miami/",
+      "url": "https://www.cbssports.com/nfl/news/justin-herbert-resurgence-chargers-oc-jim-harbaugh/",
       "category": "🏀 SPORTS",
       "timeAgo": "1h ago"
+    },
+    {
+      "title": "2027 NFL Draft order, full list of first-round picks: Dolphins take lead in Jeremiah Smith sweepstakes",
+      "description": "Miami, the Titans and the Chargers headline the battle for the No. 1 overall pick, while the Jets hold three selections inside the top 12",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-first-round-picks-dolphins-jeremiah-smith-sweepstakes/",
+      "category": "🏀 SPORTS",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Week 14 Fantasy football standouts: Early Week 15 waiver wire adds to boost your rest-of-season rosters",
+      "description": "Justin Herbert looked like his old self in a four-touchdown performance, while Ted Hurst and Tommy Tremble emerged as legitimate multi-touchdown targets just in time for the fantasy playoffs",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/fantasy/football/news/week-14-fantasy-football-standouts-early-week-15-waiver-wire-adds-to-boost-your-rest-of-season-rosters/",
+      "category": "🏀 SPORTS",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "USMNT's future is in good hands with its youth movement, regardless of who becomes head coach",
+      "description": "A youth-focused version of the USMNT closed out 2026 with a 4-0 win over Jamaica on Sunday, a game win which Cavan Sullivan notched his first brace",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/soccer/news/usmnt-youth-movement-cavan-sullivan-julian-hall-2026-jamaica/",
+      "category": "🏀 SPORTS",
+      "timeAgo": "2h ago"
     }
   ]
 }
