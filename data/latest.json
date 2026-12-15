@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-14T04:30:46.136008+00:00",
-  "edition": "#310",
+  "date": "2026-12-15T10:56:39.373001+00:00",
+  "edition": "#311",
   "totalStories": 28,
   "podcast": {
     "show": "The Daily",
@@ -8,204 +8,212 @@
   },
   "stories": [
     {
-      "title": "Show HN: A robot that physically operate an iPhone",
-      "description": "Article URL: https://github.com/physiclaw/PhysiClaw Comments URL: https://news.ycombinator.com/item?id=50884028 Points: 12 # Comments: 6",
+      "title": "Beal's Conjecture Solved [pdf]",
+      "description": "Article URL: https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50902382 Points: 70 # Comments: 49",
       "source": "Hacker News",
-      "url": "https://github.com/physiclaw/PhysiClaw",
+      "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
       "category": "🤖 TECH & AI",
       "timeAgo": "2h ago"
     },
     {
-      "title": "Young viewers are losing interest in AI-made content",
-      "description": "Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/ Comments URL: https://news.ycombinator.com/item?id=50883914 Points: 191 # Comments: 175",
+      "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+      "description": "Article URL: https://taggart-tech.com/edge/ Comments URL: https://news.ycombinator.com/item?id=50899866 Points: 118 # Comments: 50",
       "source": "Hacker News",
-      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "url": "https://taggart-tech.com/edge/",
       "category": "🤖 TECH & AI",
-      "timeAgo": "2h ago"
-    },
-    {
-      "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
-      "description": "Article URL: https://colo.to/vtv.html Comments URL: https://news.ycombinator.com/item?id=50883499 Points: 49 # Comments: 8",
-      "source": "Hacker News",
-      "url": "https://colo.to/vtv.html",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "3h ago"
-    },
-    {
-      "title": "Blood: A memory-safe systems language",
-      "description": "Article URL: https://blood-lang.org/ Comments URL: https://news.ycombinator.com/item?id=50883381 Points: 30 # Comments: 21",
-      "source": "Hacker News",
-      "url": "https://blood-lang.org/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "3h ago"
-    },
-    {
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "description": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "6h ago"
-    },
-    {
-      "title": "The best apps to make new friends right now",
-      "description": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "8h ago"
-    },
-    {
-      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-      "description": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Survivors to address grooming gangs inquiry as public hearings begin",
-      "description": "The national inquiry is beginning a week of hearings - but continues to face scepticism from victims not taking part.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "2h ago"
-    },
-    {
-      "title": "MPs urge home secretary to 'urgently review' Prince Harry's family security",
-      "description": "The group argue the Duke of Sussex's protection should be considered as he is \"one of the most recognisable people in the world\".",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm1j645ed4z0o?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "2h ago"
-    },
-    {
-      "title": "Burnham will call out Putin if he joins G20 via video",
-      "description": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "3h ago"
-    },
-    {
-      "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
-      "description": "The tiger killed two people before being brought to the wildlife rescue center, according to Indian officials.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "6h ago"
-    },
-    {
-      "title": "New York Archbishop named among Pope Leo's first new cardinals",
-      "description": "Pope Leo XIV said Sunday that seven men will be made cardinals in February, including New York Archbishop Ronald Hicks.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "10h ago"
-    },
-    {
-      "title": "Trump ‘not happy’ with Houthi targeting of Saudi Arabia",
-      "description": "US President Donald Trump said he was ‘not happy’ with Houthi attacks on Saudi Arabia.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
-      "description": "Opposition says Australia is 'under cyber siege' as data of millions exposed in tsunami of hacks.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Earthquake in northwest China kills at least 39",
-      "description": "State media say the quake struck Gansu province at 5:13am local time, collapsing several homes and buildings.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "New dawn for Italian football after under-17 World Cup win",
-      "description": "Italy have won the FIFA under-17 world cup for the very first time beating Spain in the final 3-1.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/new-dawn-for-italian-football-after-under-17-world-cup-win?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-      "description": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "7h ago"
-    },
-    {
-      "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
-      "description": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
-      "category": "🌍 WORLD",
       "timeAgo": "9h ago"
     },
     {
-      "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
-      "description": "Trump's remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+      "title": "Haiku Activity and Contract Report, November 2026",
+      "description": "Article URL: https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026 Comments URL: https://news.ycombinator.com/item?id=50899849 Points: 85 # Comments: 35",
+      "source": "Hacker News",
+      "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "9h ago"
+    },
+    {
+      "title": "Brazil's Nubank will provide an MCP server for AI agents",
+      "description": "Article URL: https://nu-mcp.nubank.com.br/?lang=en Comments URL: https://news.ycombinator.com/item?id=50899739 Points: 61 # Comments: 27",
+      "source": "Hacker News",
+      "url": "https://nu-mcp.nubank.com.br/?lang=en",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "9h ago"
+    },
+    {
+      "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+      "description": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "9h ago"
+    },
+    {
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "description": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "10h ago"
+    },
+    {
+      "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+      "description": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+      "description": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "'Pretty brutal' social care system needs radical reform, says Baroness Casey",
+      "description": "The peer's interim independent report for the government reveals devastating failures in England's care system and calls for radical overhaul.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Chris Mason: Burnham and Johnson in row over UK's position on Ukraine",
+      "description": "A two-word phrase is at the heart of the back and forth between the UK's current and former prime minister, writes BBC political editor Chris Mason.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cky86z8jyp3zo?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "5h ago"
+    },
+    {
+      "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+      "description": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
+      "description": "Trump Media, which runs Truth Social, is merging with a nuclear fusion company called TAE Technologies. It's a deal that not many – in Wall Street or in nuclear fusion – seem to understand.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Palestine Action barrister appeals UK contempt of court charges",
+      "description": "Menon is accused of violating a judge’s order when delivering a closing speech on behalf of a Palestine Action client.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/15/palestine-action-barrister-appeals-uk-contempt-of-court-charges?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Imane Khelif vs Elsa Hemat – boxing fight: Start time, venue, gender row",
+      "description": "Algeria's first female boxing gold medallist returns to the ring after two years, looking to make a successful pro debut",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/sports/2026/12/15/imane-khelif-vs-elsa-hemat-boxing-fight-start-time-venue-gender-row?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Photos: Rescue teams race to save trapped coal miners in West Bengal, India",
+      "description": "Poisonous gas and the mine’s depth are hindering efforts to save more than 50 trapped miners at Eastern Coalfields mine.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/gallery/2026/12/15/photos-rescue-teams-race-to-save-trapped-coal-miners-in-west-bengal-india?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Photos: Deadly quake in China leaves thousands homeless in freezing cold",
+      "description": "More than 7,000 people relocated after homes destroyed in Gansu, and many are staying in tents.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/gallery/2026/12/15/photos-deadly-quake-in-china-leaves-thousands-homeless-in-freezing-cold?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+      "description": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "2h ago"
+    },
+    {
+      "title": "Hope and anguish as Indian miners remain trapped since Sunday",
+      "description": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "3h ago"
+    },
+    {
+      "title": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
+      "description": "The final tally of his estate reads much like his investment decisions.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
       "category": "📈 MARKETS",
       "timeAgo": "just now"
     },
     {
-      "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
-      "description": "India's largest airline IndiGo has canceled hundreds of flights amid a global Microsoft service outage that disrupted its flight operations.",
+      "title": "Read the email threatening to end the Lakers' TV deal",
+      "description": "Charter Communications informed the Lakers on Monday that it plans to stop paying the team its annual TV rights fees as soon as Dec. 31.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+      "url": "https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html",
+      "category": "📈 MARKETS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook",
+      "description": "The year hasn’t even ended and the first of the big Wall Street investment banks’ S&P 500 target prices for 2027 are starting to buckle already.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+      "description": "“My career was in finance, so I am savvier than many about money.”",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
+      "description": "CNBC reviewed six oil companies’ replies to a Senate inquiry into Iran war profits. Exxon warned that an excessive windfall tax would raise fuel costs.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html",
+      "category": "📈 MARKETS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
+      "description": "Oracle’s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
       "category": "📈 MARKETS",
       "timeAgo": "1h ago"
     },
     {
-      "title": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
-      "description": "Sun PhuQuoc Airways ordered up to 20 Boeing 777-9 jets ahead of the expected signing of a U.S.-Vietnam trade agreement.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
-      "category": "📈 MARKETS",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
-      "description": "In an exclusive interview with CNBC’s Lisa Kim, South Korean President Lee Jae Myung discusses the stock market and efforts to address the “Korea discount.”",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
-      "category": "📈 MARKETS",
-      "timeAgo": "5h ago"
-    },
-    {
-      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-      "description": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
-      "timeAgo": "10h ago"
-    },
-    {
-      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-      "description": "“My wife loves it and calls it her happy place.”",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
-      "timeAgo": "10h ago"
-    },
-    {
-      "title": "Justin Herbert's resurgence raises questions about delayed OC change for Chargers",
-      "description": "Justin Herbert delivered his best performance in months with a new play-caller, offering a glimpse of his old self while raising questions about why the Chargers waited so long to make a change",
+      "title": "Prisco's NFL Week 15 Power Rankings: Broncos keep winning, control destiny for top seed in AFC",
+      "description": "Pete Prisco shares his Week 15 Power Rankings for the 2026 NFL season, including the Chiefs dropping four spots",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/nfl/news/justin-herbert-resurgence-chargers-oc-jim-harbaugh/",
+      "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/",
       "category": "🏀 SPORTS",
       "timeAgo": "1h ago"
+    },
+    {
+      "title": "NFL playoff picture, standings: 49ers clinch NFC West, clarity arrives in AFC wild card race",
+      "description": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-49ers-nfc-west-afc-nfc-wild-card-race/",
+      "category": "🏀 SPORTS",
+      "timeAgo": "5h ago"
     },
     {
       "title": "2027 NFL Draft order, full list of first-round picks: Dolphins take lead in Jeremiah Smith sweepstakes",
@@ -213,23 +221,15 @@
       "source": "CBS Sports",
       "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-first-round-picks-dolphins-jeremiah-smith-sweepstakes/",
       "category": "🏀 SPORTS",
-      "timeAgo": "1h ago"
+      "timeAgo": "6h ago"
     },
     {
-      "title": "Week 14 Fantasy football standouts: Early Week 15 waiver wire adds to boost your rest-of-season rosters",
-      "description": "Justin Herbert looked like his old self in a four-touchdown performance, while Ted Hurst and Tommy Tremble emerged as legitimate multi-touchdown targets just in time for the fantasy playoffs",
+      "title": "NFL Week 14 grades for every team: Steelers get 'D' in blowout Monday night loss, Browns earn 'A-' for big win",
+      "description": "Based on the early slate's grades, the Cleveland Browns look like they have new life as a frisky wild-card threat.",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/fantasy/football/news/week-14-fantasy-football-standouts-early-week-15-waiver-wire-adds-to-boost-your-rest-of-season-rosters/",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-grades-every-team-browns-colts-new-life-eagles-f-early-slate/",
       "category": "🏀 SPORTS",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "USMNT's future is in good hands with its youth movement, regardless of who becomes head coach",
-      "description": "A youth-focused version of the USMNT closed out 2026 with a 4-0 win over Jamaica on Sunday, a game win which Cavan Sullivan notched his first brace",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/soccer/news/usmnt-youth-movement-cavan-sullivan-julian-hall-2026-jamaica/",
-      "category": "🏀 SPORTS",
-      "timeAgo": "2h ago"
+      "timeAgo": "6h ago"
     }
   ]
 }
