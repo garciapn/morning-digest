@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-16T21:53:01.847488+00:00",
-  "edition": "#313",
+  "date": "2026-12-17T18:34:26.182503+00:00",
+  "edition": "#314",
   "totalStories": 28,
   "podcast": {
     "show": "The Daily",
@@ -8,162 +8,170 @@
   },
   "stories": [
     {
-      "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
-      "description": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027.",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "description": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
       "category": "🤖 TECH & AI",
       "timeAgo": "just now"
     },
     {
-      "title": "They're Made Out of Meat",
-      "description": "Article URL: https://web.mit.edu/people/dpolicar/writing/prose/text/thinkingMeat.html Comments URL: https://news.ycombinator.com/item?id=50926329 Points: 14 # Comments: 1",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "description": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "description": "The same model powering Muse's voice interactions is now available to developers.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "description": "Claude can also now live translate a conversation with another person",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
+      "description": "Is it worth putting some extra power into a standard commuter bike package?",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Mistral 5 Flash",
+      "description": "Article URL: https://docs.mistral.ai/models/mistral-5-flash Comments URL: https://news.ycombinator.com/item?id=50939643 Points: 46 # Comments: 2",
       "source": "Hacker News",
-      "url": "https://web.mit.edu/people/dpolicar/writing/prose/text/thinkingMeat.html",
+      "url": "https://docs.mistral.ai/models/mistral-5-flash",
       "category": "🤖 TECH & AI",
       "timeAgo": "just now"
     },
     {
-      "title": "OpenCode – Degraded Performance",
-      "description": "Article URL: https://opencode.ai/status/ Comments URL: https://news.ycombinator.com/item?id=50926021 Points: 10 # Comments: 4",
-      "source": "Hacker News",
-      "url": "https://opencode.ai/status/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "description": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
-      "description": "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "description": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "New BBC licence fee plan for every household set out by culture secretary",
-      "description": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+      "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+      "description": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-      "description": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
       "category": "🌎 TOP NEWS",
       "timeAgo": "1h ago"
     },
     {
-      "title": "Man who plotted terror attacks jailed for 20 years",
-      "description": "Ilyas Akhtar's preparations had \"reached an advanced stage and were near completion\", a court hears.",
+      "title": "Does Andy Burnham's 10-year plan add up?",
+      "description": "BBC Verify shows the government has laid out how will pay for parts of the plan - but major gaps remain.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg22nvemm7o?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Watch: Key measures in Burnham's 10-year plan",
+      "description": "The BBC's chief political correspondent Henry Zeffman explains what some of the key measures of the 10-year plan are.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cm4gnnk650xgo?at_medium=RSS&at_campaign=rss",
       "category": "🌎 TOP NEWS",
       "timeAgo": "3h ago"
     },
     {
-      "title": "What does the new BBC funding plan mean for you?",
-      "description": "The proposed changes will come into force at the start of 2028, when the BBC's new Royal Charter begins.",
+      "title": "What's in the prime minister's 10-year plan?",
+      "description": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cq33gxxmyev2o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
       "category": "🌎 TOP NEWS",
-      "timeAgo": "5h ago"
+      "timeAgo": "4h ago"
     },
     {
-      "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
-      "description": "Curious what we talked about this year beyond the headlines? Here are eight Morning Edition interviews worth a second listen.",
+      "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+      "description": "Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
+      "description": "A new Census report found the U.S. population grew slightly through the middle of 2026, but the nation also saw the largest number of states losing ground in a single year since World War II.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
       "category": "🌎 TOP NEWS",
       "timeAgo": "1h ago"
     },
     {
-      "title": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
-      "description": "When 26-year-old Carter Nelson's dad saw a problem with the classic 5-gallon bucket, Nelson, an entrepreneur in Minneapolis, got to work. He designed a new one — and now, social media can't get enough.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail",
-      "category": "🌎 TOP NEWS",
+      "title": "Why did Donald Trump veto the Epstein files transparency bill?",
+      "description": "Donald Trump has vetoed a bill that would have forced his administration to release more Jeffrey Epstein files.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold",
+      "description": "Iraq’s prime minister ordered disbandment of Iran-aligned brigades as government tries to centralise control.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+      "description": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
+      "description": "Officials are accused of torture and sexual violence against former President Nicolas Maduro’s political opponents.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+      "description": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "2h ago"
+    },
+    {
+      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+      "description": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "category": "🌍 WORLD",
       "timeAgo": "3h ago"
     },
     {
-      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
-      "description": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Pentagon approves first conscientious objector discharge of the Iran war",
-      "description": "The Center on Conscience and War says it has advised more than 200 service members since Iran war began.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
-      "description": "High court has agreed to hear DOJ bid to scrap $83.3m E Jean Carroll defamation ruling over sexual assault allegations.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
-      "description": "Committee to Protect Journalist says 37 journalists, all of them Palestinians, were in Israeli custody in 2026.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "Alaska says no criminality in same-name US Senate race investigation",
-      "description": "Critics accuse Democrats of recruiting candidate with same name as Republican; officials say no evidence laws broken.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-      "description": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "7h ago"
-    },
-    {
-      "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
-      "description": "The S&P 500 is down around 5% so far this month",
+      "title": "We used AI to plan a trip to Italy on our Social Security budget — and saved hundreds of dollars",
+      "description": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
       "category": "📈 MARKETS",
       "timeAgo": "just now"
     },
     {
-      "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-      "description": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
+      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+      "description": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+      "description": "The company unveiled \"quick write,\" which allows users to talk instead of type into \"almost any app or website\" on a computer, and updates to its voice mode.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+      "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
       "category": "📈 MARKETS",
       "timeAgo": "just now"
     },
@@ -176,58 +184,50 @@
       "timeAgo": "just now"
     },
     {
-      "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
-      "description": "Apple’s stock could stand out in the event of an extreme AI downturn, according to Bernstein, but Seagate shares could also prove resilient.",
+      "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
+      "description": "It’s an early signal that the personalized vaccine may work in other types of cancer besides melanoma.",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
       "category": "📈 MARKETS",
       "timeAgo": "just now"
     },
     {
-      "title": "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year",
-      "description": "\"Jimmy Kimmel Live!\" has been at the center of heightened political scrutiny.",
+      "title": "House votes to override Trump veto of Epstein files bill as DOJ plans to challenge law",
+      "description": "Trump vetoed a bill that would let Epstein survivors sue over withheld records.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html",
+      "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
       "category": "📈 MARKETS",
       "timeAgo": "just now"
     },
     {
-      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-      "description": "“She makes $40,000 a year, and I make close to $150,000.”",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Indiana vs. BYU prediction, pick, odds, spread: Defending champs carry a grievance into CFP opener",
-      "description": "The 2026-27 College Football Playoff kicks off Friday night with an intriguing first-round matchup",
+      "title": "Week 15 NFL score predictions, best picks today: Expert reveals exact scores for each game",
+      "description": "SportsLine expert Eric Cohen reveals his score predictions for every game on the Week 15 NFL schedule",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-football/news/indiana-byu-prediction-picks-cfp-first-round-2026/",
+      "url": "https://www.cbssports.com/betting/news/nfl-score-predictions-picks-bets-today-week-15-2026/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     },
     {
-      "title": "Cardinals exec Ryan Gold expected to be charged with felony related to gambling, per report",
-      "description": "Arizona's director of college scouting is scheduled to plead guilty on Jan. 19 following an NFL investigation into leaked draft picks and prohibited bets",
+      "title": "College Basketball Rankings: Big man Matas Vokietaitis leads Texas to 12-0 mark, top spot in Top 25 & 1",
+      "description": "The Longhorns are building quite the resume with a nation-best four Quad 1 victories, setting up a massive New Year's weekend showdown with Florida",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/nfl/news/suspended-cardinals-executive-ryan-gold-charged-with-felony-gambling/",
+      "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-matas-vokietaitis-texas-12-0-top-25-1/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     },
     {
-      "title": "Lakers vs. Timberwolves prediction, odds, time: 2026 NBA picks for Wednesday, Dec. 16 from advanced model",
-      "description": "SportsLine's model reveals its Los Angeles Lakers vs. Minnesota Timberwolves NBA best bets on Wednesday",
+      "title": "Buccaneers' Bucky Irving says he's 'not a football player no more' in latest Instagram Live",
+      "description": "The Buccaneers running back made his strongest statement yet about his NFL future during an Instagram Live on Thursday",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/betting/news/lakers-timberwolves-prediction-odds-time-2026-nba-picks-best-bets-wednesday-december-16/",
+      "url": "https://www.cbssports.com/nfl/news/buccaneers-bucky-irving-retirement-news-instagram-live-2026/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     },
     {
-      "title": "NBA expected to approve Las Vegas expansion team for $10.5 billion; Seattle process will go into 2027",
-      "description": "Walmart heiress Nancy Walton Laurie and her husband, Bill Laurie, are expected to be formally approved by the board of governors next week",
+      "title": "Indiana vs. BYU odds, prediction, time: 2026 College Football Playoff first-round picks from proven model",
+      "description": "SportsLine's model has locked in its best bets for Indiana Hoosiers vs. BYU Cougars in a CFP first-round matchup on Friday",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-walmart-nancy-walton-laurie-seattle/",
+      "url": "https://www.cbssports.com/betting/news/indiana-byu-odds-prediction-time-2026-college-football-playoff-first-round-picks/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     }
