@@ -1,158 +1,158 @@
 {
-  "date": "2026-12-17T18:34:26.182503+00:00",
-  "edition": "#314",
-  "totalStories": 28,
+  "date": "2026-12-18T18:17:56.922002+00:00",
+  "edition": "#315",
+  "totalStories": 30,
   "podcast": {
     "show": "The Daily",
     "description": "The New York Times' daily news podcast — today's top story in 20 minutes."
   },
   "stories": [
     {
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
-      "description": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Lovable now lets you vibe-code native iOS and Android apps",
-      "description": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Meta’s Muse wants to be the voice of your app",
-      "description": "The same model powering Muse's voice interactions is now available to developers.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Claude will now let you trigger tasks and write emails by voice",
-      "description": "Claude can also now live translate a conversation with another person",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
-      "description": "Is it worth putting some extra power into a standard commuter bike package?",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Mistral 5 Flash",
-      "description": "Article URL: https://docs.mistral.ai/models/mistral-5-flash Comments URL: https://news.ycombinator.com/item?id=50939643 Points: 46 # Comments: 2",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "description": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 8 # Comments: 0",
       "source": "Hacker News",
-      "url": "https://docs.mistral.ai/models/mistral-5-flash",
+      "url": "https://project-elyx.github.io/ATor/",
       "category": "🤖 TECH & AI",
       "timeAgo": "just now"
     },
     {
-      "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
-      "description": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
+      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "description": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+      "description": "Help raise a charity haul that's already near $9,000 in just a few days.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "description": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "An attack with explosive drones in Colombia on Tuesday left more than 50 injured",
+      "description": "Article URL: https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/ Comments URL: https://news.ycombinator.com/item?id=50954298 Points: 32 # Comments: 20",
+      "source": "Hacker News",
+      "url": "https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+      "description": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
+      "description": "Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
       "category": "🌎 TOP NEWS",
       "timeAgo": "1h ago"
     },
     {
-      "title": "Does Andy Burnham's 10-year plan add up?",
-      "description": "BBC Verify shows the government has laid out how will pay for parts of the plan - but major gaps remain.",
+      "title": "Sir Ranulph Fiennes' wife has power of  attorney suspended over 'welfare concerns'",
+      "description": "Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg22nvemm7o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss",
       "category": "🌎 TOP NEWS",
       "timeAgo": "1h ago"
     },
     {
-      "title": "Watch: Key measures in Burnham's 10-year plan",
-      "description": "The BBC's chief political correspondent Henry Zeffman explains what some of the key measures of the 10-year plan are.",
+      "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
+      "description": "The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a \"distraction\".",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cm4gnnk650xgo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
       "category": "🌎 TOP NEWS",
-      "timeAgo": "3h ago"
+      "timeAgo": "2h ago"
     },
     {
-      "title": "What's in the prime minister's 10-year plan?",
-      "description": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "4h ago"
-    },
-    {
-      "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
-      "description": "Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.",
+      "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+      "description": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits.",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
       "category": "🌎 TOP NEWS",
-      "timeAgo": "just now"
+      "timeAgo": "2h ago"
     },
     {
-      "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
-      "description": "A new Census report found the U.S. population grew slightly through the middle of 2026, but the nation also saw the largest number of states losing ground in a single year since World War II.",
+      "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+      "description": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
       "category": "🌎 TOP NEWS",
-      "timeAgo": "1h ago"
+      "timeAgo": "2h ago"
     },
     {
-      "title": "Why did Donald Trump veto the Epstein files transparency bill?",
-      "description": "Donald Trump has vetoed a bill that would have forced his administration to release more Jeffrey Epstein files.",
+      "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
+      "description": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "2h ago"
+    },
+    {
+      "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
+      "description": "A 33-day-old Palestinian baby dies from extreme cold in Gaza.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
       "category": "🌍 WORLD",
       "timeAgo": "just now"
     },
     {
-      "title": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold",
-      "description": "Iraq’s prime minister ordered disbandment of Iran-aligned brigades as government tries to centralise control.",
+      "title": "Belgian forgery investigators seize thousands of artworks",
+      "description": "Investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet and Salvador Dali, among others.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-      "description": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
-      "description": "Officials are accused of torture and sexual violence against former President Nicolas Maduro’s political opponents.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
+      "url": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
       "category": "🌍 WORLD",
       "timeAgo": "1h ago"
     },
     {
-      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-      "description": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+      "title": "Shootout in Glenville: Uncovered",
+      "description": "USA: Cleveland students probe a deadly 1968 shootout, uncover racism and injustice, and become activists for truth.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/featured-documentaries/2026/12/18/shootout-in-glenville-uncovered?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Israel returns Palestinian teenagers’ bodies after months of withholding",
+      "description": "Palestinian families in the occupied West Bank have buried two teenagers after Israel returned their bodies.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "German states back commission to assess possible ban on far-right AfD",
+      "description": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
       "category": "🌍 WORLD",
       "timeAgo": "2h ago"
     },
     {
-      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "description": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
       "category": "🌍 WORLD",
       "timeAgo": "3h ago"
     },
     {
-      "title": "We used AI to plan a trip to Italy on our Social Security budget — and saved hundreds of dollars",
+      "title": "We traveled to Italy on a Social Security budget — and saved hundreds using AI",
       "description": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
@@ -160,18 +160,10 @@
       "timeAgo": "just now"
     },
     {
-      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-      "description": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
-      "description": "The company unveiled \"quick write,\" which allows users to talk instead of type into \"almost any app or website\" on a computer, and updates to its voice mode.",
+      "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+      "description": "The Commerce Department has faced criticism over diversion of Nvidia advance chips to China.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+      "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
       "category": "📈 MARKETS",
       "timeAgo": "just now"
     },
@@ -184,50 +176,74 @@
       "timeAgo": "just now"
     },
     {
-      "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
-      "description": "It’s an early signal that the personalized vaccine may work in other types of cancer besides melanoma.",
+      "title": "Why the classic 60/40 portfolio is still doing its job, even when the market gets messy",
+      "description": "Bonds have shined since the stock market has tumbled from its early October high",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/why-the-classic-60-40-portfolio-is-still-doing-its-job-even-when-the-market-gets-messy-56fd1517?mod=mw_rss_topstories",
       "category": "📈 MARKETS",
       "timeAgo": "just now"
     },
     {
-      "title": "House votes to override Trump veto of Epstein files bill as DOJ plans to challenge law",
-      "description": "Trump vetoed a bill that would let Epstein survivors sue over withheld records.",
+      "title": "Here’s the setup for tech stocks to rally through the end of the year",
+      "description": "Also in Weekend Reads: IRA rules, tumbling bitcoin and gold, and advice from the Moneyist.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+      "description": "The central bank's famous \"dot plot\" faces an uncertain future.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
       "category": "📈 MARKETS",
-      "timeAgo": "just now"
+      "timeAgo": "1h ago"
     },
     {
-      "title": "Week 15 NFL score predictions, best picks today: Expert reveals exact scores for each game",
-      "description": "SportsLine expert Eric Cohen reveals his score predictions for every game on the Week 15 NFL schedule",
+      "title": "Indiana vs. BYU odds, picks, prediction, time: College Football Playoff betting preview for Friday, Dec. 18",
+      "description": "No. 9 Indiana faces No. 8 BYU on Friday in a College Football Playoff matchup",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/betting/news/nfl-score-predictions-picks-bets-today-week-15-2026/",
+      "url": "https://www.cbssports.com/betting/news/indiana-vs-byu-odds-picks-prediction-time-college-football-playoff-betting-preview/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     },
     {
-      "title": "College Basketball Rankings: Big man Matas Vokietaitis leads Texas to 12-0 mark, top spot in Top 25 & 1",
-      "description": "The Longhorns are building quite the resume with a nation-best four Quad 1 victories, setting up a massive New Year's weekend showdown with Florida",
+      "title": "Alabama vs. Cincinnati odds, prediction, time: 2026 Gasparilla Bowl picks from proven model",
+      "description": "SportsLine's model has locked in its best bets for Union Home Mortgage Gasparilla Bowl 2026 featuring the Alabama Crimson Tide vs. Cincinnati Bearcats",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-matas-vokietaitis-texas-12-0-top-25-1/",
+      "url": "https://www.cbssports.com/betting/news/alabama-cincinnati-odds-spread-prediction-time-2026-gasparilla-bowl-picks-best-bets/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     },
     {
-      "title": "Buccaneers' Bucky Irving says he's 'not a football player no more' in latest Instagram Live",
-      "description": "The Buccaneers running back made his strongest statement yet about his NFL future during an Instagram Live on Thursday",
+      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Indiana vs. BYU, College Football Playoff predictions",
+      "description": "New Kalshi users can get a $55 bonus after making $25+ in trades on Friday's top games",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/nfl/news/buccaneers-bucky-irving-retirement-news-instagram-live-2026/",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-indiana-byu-college-football-playoff-predictions/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     },
     {
-      "title": "Indiana vs. BYU odds, prediction, time: 2026 College Football Playoff first-round picks from proven model",
-      "description": "SportsLine's model has locked in its best bets for Indiana Hoosiers vs. BYU Cougars in a CFP first-round matchup on Friday",
+      "title": "Indiana vs. BYU prediction, pick, odds, spread: Reigning champs carry a grievance into CFP opener",
+      "description": "The 2026-27 College Football Playoff kicks off Friday night with an intriguing first-round matchup",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/betting/news/indiana-byu-odds-prediction-time-2026-college-football-playoff-first-round-picks/",
+      "url": "https://www.cbssports.com/college-football/news/indiana-byu-prediction-picks-cfp-first-round-2026/",
+      "category": "🏀 SPORTS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "CFP first-round megapreview: What you need to know for all 4 games",
+      "description": "We cover all the angles for Indiana-BYU, Iowa-Tennessee, Boise State-Texas and Texas Tech-Miami.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50801118/connelly-cfp-first-round-preview",
+      "category": "🏀 SPORTS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Kirk Ferentz gets his moment in the sun",
+      "description": "The coach's long Iowa tenure will see its first playoff Saturday. Through it all, Ferentz has remained the same.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50809981/kirk-ferentz-iowa-hawkeyes-playoff",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     }
