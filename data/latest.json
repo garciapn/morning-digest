@@ -1,249 +1,233 @@
 {
-  "date": "2026-12-19T17:48:01.708097+00:00",
-  "edition": "#316",
-  "totalStories": 30,
+  "date": "2026-12-20T17:53:23.712802+00:00",
+  "edition": "#317",
+  "totalStories": 28,
   "podcast": {
     "show": "The Daily",
     "description": "The New York Times' daily news podcast — today's top story in 20 minutes."
   },
   "stories": [
     {
-      "title": "The best gadgets to make traveling easier this holiday season",
-      "description": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "description": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
       "category": "🤖 TECH & AI",
       "timeAgo": "just now"
     },
     {
-      "title": "Google releases an open-source tool that reduces coding agent token usage",
-      "description": "Article URL: https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner Comments URL: https://news.ycombinator.com/item?id=50967147 Points: 17 # Comments: 3",
+      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+      "description": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "It's already too late",
+      "description": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html Comments URL: https://news.ycombinator.com/item?id=50978627 Points: 266 # Comments: 224",
       "source": "Hacker News",
-      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
       "category": "🤖 TECH & AI",
-      "timeAgo": "just now"
+      "timeAgo": "1h ago"
     },
     {
-      "title": "Low Tech Webring Directory",
-      "description": "Article URL: https://emreed.net/LowTech_Directory Comments URL: https://news.ycombinator.com/item?id=50966622 Points: 31 # Comments: 5",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "description": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "description": "Article URL: https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf Comments URL: https://news.ycombinator.com/item?id=50977830 Points: 26 # Comments: 2",
       "source": "Hacker News",
-      "url": "https://emreed.net/LowTech_Directory",
+      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
       "category": "🤖 TECH & AI",
-      "timeAgo": "1h ago"
+      "timeAgo": "2h ago"
     },
     {
-      "title": "Mitnc – MIT for everyone except Anthropic license",
-      "description": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 450 # Comments: 137",
+      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+      "description": "Article URL: https://github.com/hitxueliang/cancel-without-pain Comments URL: https://news.ycombinator.com/item?id=50977377 Points: 62 # Comments: 4",
       "source": "Hacker News",
-      "url": "https://github.com/the-shop/mitnc",
+      "url": "https://github.com/hitxueliang/cancel-without-pain",
       "category": "🤖 TECH & AI",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
-      "description": "Article URL: https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/ Comments URL: https://news.ycombinator.com/item?id=50966333 Points: 88 # Comments: 23",
-      "source": "Hacker News",
-      "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "Trump aims to cement lax methane rules for oil and gas",
-      "description": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "5h ago"
-    },
-    {
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Glasgow carnival ride accident 'was like watching a car crash'",
-      "description": "Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening injuries in an accident on a ride.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Cambridge chancellor denies misconduct towards students after university investigation",
-      "description": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "2h ago"
-    },
-    {
-      "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
-      "description": "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\".",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "7h ago"
-    },
-    {
-      "title": "As in-laws take their property, these widows have no time to mourn",
-      "description": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "5h ago"
-    },
-    {
-      "title": "High fuel costs are eating into city budgets, which has a domino effect",
-      "description": "Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "6h ago"
-    },
-    {
-      "title": "Gas station explosion injures several and destroys cars in Nigeria",
-      "description": "An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Gaza family mourns mother and daughter killed in Israeli strike",
-      "description": "A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
-      "description": "Saudi-led airstrikes hit sites in Yemen’s capital, Sanaa, including gas facilities, according to Houthi media.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
-      "description": "Protesters gathered at Israel’s London embassy to protest Israel's amended death penalty law.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "description": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "12h ago"
-    },
-    {
-      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-      "description": "“He’s promised to pay me back in full by the end of March.”",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
-      "timeAgo": "2h ago"
-    },
-    {
-      "title": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
-      "description": "78% of Gen Z shoppers want nostalgic, screen-free gifts this holiday. Here’s why we’re returning to retro devices and analog everything.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
-      "timeAgo": "2h ago"
-    },
-    {
-      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-      "description": "“She makes $40,000 a year, and I make close to $150,000.”",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
-      "timeAgo": "2h ago"
-    },
-    {
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "description": "“I cannot get my head around spending.”",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
-      "timeAgo": "2h ago"
-    },
-    {
-      "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
-      "description": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
-      "category": "📈 MARKETS",
       "timeAgo": "3h ago"
     },
     {
-      "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
-      "description": "A recent CNBC survey shows policy gaps between voters who identify with the Democratic Socialists of America and other Democrats.",
+      "title": "Watch: BBC reports from Hezbollah protest in Beirut",
+      "description": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Briefings against King over Lords plan must stop, says No 10",
+      "description": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "William drags Christmas tree as family laugh in festive photos",
+      "description": "The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "4h ago"
+    },
+    {
+      "title": "Trying to reach a goal? Make a breakthrough this year with our newsletter",
+      "description": "Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into a lasting habit.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Senate burns the midnight oil in last gasp of 119th Congress",
+      "description": "The Senate wrapped up work for the year in the early hours of Sunday morning. They approved a federal overhaul for college sports but did not pass an annual defense bill.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "2h ago"
+    },
+    {
+      "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+      "description": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Jordan executes nine convicted of ‘terrorist’ crimes",
+      "description": "Jordan has executed nine people convicted of terrorism-related crimes.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+      "description": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Fourth baby dies from severe cold in Gaza",
+      "description": "NGOs warn that Israel's obstruction of humanitarian aid into Gaza is putting children and families at risk.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "2h ago"
+    },
+    {
+      "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+      "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "6h ago"
+    },
+    {
+      "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+      "description": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "category": "📈 MARKETS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "description": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "description": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+      "description": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "2h ago"
+    },
+    {
+      "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
+      "description": "All investors want for Christmas is to break even in December.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "2h ago"
+    },
+    {
+      "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+      "description": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
       "category": "📈 MARKETS",
       "timeAgo": "4h ago"
     },
     {
-      "title": "Where to watch Texas vs. Boise State: TV channel, streaming, kickoff time, prediction for CFP matchup",
-      "description": "Texas will try to avoid a monumental upset when it hosts a first-round College Football Playoff home game against Boise State",
+      "title": "Cowboys vs. Rams odds, Week 15 NFL predictions: Use best Kalshi promo code CBSSPORTS55 for $55 bonus",
+      "description": "Here's a closer look at the top markets available at Kalshi for Cowboys vs. Rams as part of NFL Week 15 on Sunday",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-football/news/texas-boise-state-where-to-watch-cfp-2026/",
+      "url": "https://www.cbssports.com/prediction/news/cowboys-rams-odds-week-15-nfl-predictions-best-kalshi-promo-code-cbssports55-55-bonus/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     },
     {
-      "title": "Texas vs. Boise State prediction, pick, odds, spread: Longhorns host Broncos in first-round CFP showdown",
-      "description": "(5) Texas is looking for its second trip to the CFP quarterfinals in three years when it hosts (12) Boise State on Saturday",
+      "title": "College Football Playoff schedule: 12-team bracket, scores, games, kickoff times, locations for 2026-27 CFP",
+      "description": "Breaking down the schedule for the 12-team College Football Playoff bracket",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-football/news/texas-boise-state-prediction-picks-odds-cfp-first-round-2026/",
+      "url": "https://www.cbssports.com/college-football/news/college-football-playoff-schedule-scores-2026-27/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     },
     {
-      "title": "Betting promos for Texas Tech-Miami, College Football Playoff: Nearly $4K bonuses at sportsbooks, betting apps",
-      "description": "Best college football betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics and Hard Rock Bet for 2026-27 college football bowl games",
+      "title": "Jets vs. Cardinals odds, picks, prediction, spread: NFL Week 15 betting preview, best bets for Sunday",
+      "description": "Here's everything bettors need to know for Jets vs. Cardinals in NFL Week 15",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/betting/news/betting-promos-texas-tech-miami-college-football-playoff-nearly-4k-bonuses-sportsbooks-betting-apps/",
+      "url": "https://www.cbssports.com/betting/news/jets-cardinals-odds-picks-prediction-spread-nfl-week-15-betting-preview-best-bets-sunday/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     },
     {
-      "title": "Kansas vs. Ohio State prediction, pick, odds, spread: Matchups to know in CBS Sports Classic",
-      "description": "Potential 2027 NBA Draft top pick Tyran Stokes and an experienced Jayhawks squad take center stage at Madison Square Garden against sharpshooting Buckeyes guard John Mobley Jr",
+      "title": "Bengals vs. Panthers odds, picks, prediction, spread: NFL Week 15 betting preview, best bets for Sunday",
+      "description": "Here's everything bettors need to know for Bengals vs. Panthers in NFL Week 15",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-basketball/news/kansas-ohio-state-cbs-sports-classic-prediction-pick-odds-spread/",
-      "category": "🏀 SPORTS",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "Cignetti rues goal-line disaster on opening drive that sank Indiana's CFP hopes",
-      "description": "From the doorstep to disaster, Indiana had the ball at the 1 on its opening drive but surrendered a 100-yard pick-six three plays later in a CFP loss to BYU.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/story/_/id/50824999/indiana-curt-cignetti-rues-goal-line-disaster-cfp-loss-byu",
-      "category": "🏀 SPORTS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Poll: NFL scouts split on Manning as first-rounder if Texas QB opts to go pro",
-      "description": "With a decision about where he will play next year still to be made, NFL scouts are split on whether Texas QB Arch Manning would be a first-round draft pick if he went pro.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/story/_/id/50827420/scouts-split-arch-manning-first-round-nfl-draft-pick",
+      "url": "https://www.cbssports.com/betting/news/bengals-panthers-odds-picks-prediction-spread-nfl-week-15-betting-preview-best-bets-sunday/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     }
