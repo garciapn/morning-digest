@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-21T21:47:15.790398+00:00",
-  "edition": "#318",
+  "date": "2026-12-22T19:58:55.955850+00:00",
+  "edition": "#319",
   "totalStories": 28,
   "podcast": {
     "show": "The Daily",
@@ -8,226 +8,226 @@
   },
   "stories": [
     {
-      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
-      "description": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
-      "description": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "description": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
-      "description": "EV startup Slate Auto has started production of its stripped-down, low-cost electric truck less than two years after it emerged from stealth. The company, which is backed by billionaire Jeff Bezos and other high-profile…",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
-      "description": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
+      "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
+      "description": "Accused ShinyHunters hackers face decades in prison if convicted.",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+      "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
       "category": "🤖 TECH & AI",
       "timeAgo": "just now"
     },
     {
-      "title": "Starship Flight 16",
-      "description": "Article URL: https://www.spacex.com/launches/starship-flight-16 Comments URL: https://news.ycombinator.com/item?id=50997451 Points: 32 # Comments: 4",
+      "title": "Starship Caught",
+      "description": "Article URL: https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt Comments URL: https://news.ycombinator.com/item?id=51012156 Points: 22 # Commen…",
       "source": "Hacker News",
-      "url": "https://www.spacex.com/launches/starship-flight-16",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
       "category": "🤖 TECH & AI",
       "timeAgo": "just now"
     },
     {
-      "title": "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
-      "description": "Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.",
+      "title": "Live-action Legend of Zelda gets first trailer",
+      "description": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Trial finds Wolbachia cuts dengue infections by 69% and chikungunya by 73%",
+      "description": "Article URL: https://www.worldmosquitoprogram.org/news-stories/news/wolbachia-brazil-evita-trial-dengue-chikungunya-results Comments URL: https://news.ycombinator.com/item?id=51011715 Points: 3 # Comments: 0",
+      "source": "Hacker News",
+      "url": "https://www.worldmosquitoprogram.org/news-stories/news/wolbachia-brazil-evita-trial-dengue-chikungunya-results",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Show HN: Lone Lisp, a Freestanding Lisp for Linux",
+      "description": "Now capable of booting as PID 1 and initializing the system! https://github.com/lone-lang/lone/blob/master/documentation/... https://github.com/lone-lang/lone/blob/master/examples/init.... https://github.com/lone-lang/l…",
+      "source": "Hacker News",
+      "url": "https://github.com/lone-lang/lone",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Forgejo repo on Codeberg potentially compromised",
+      "description": "Article URL: https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047 Comments URL: https://news.ycombinator.com/item?id=51011081 Points: 40 # Comments: 19",
+      "source": "Hacker News",
+      "url": "https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Police hunt seventh suspect in Joanne Young case",
+      "description": "Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss",
       "category": "🌎 TOP NEWS",
       "timeAgo": "just now"
     },
     {
-      "title": "Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life",
-      "description": "Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement.",
+      "title": "Six members of Maradona's medical team guilty of contributing to his death",
+      "description": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
       "category": "🌎 TOP NEWS",
       "timeAgo": "2h ago"
     },
     {
-      "title": "'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing",
-      "description": "Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her.",
+      "title": "Man convicted of threatening Andrew Mountbatten-Windsor",
+      "description": "Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cmwyy3znn471o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cw200mzxd5y2o?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "3h ago"
+    },
+    {
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "description": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
       "category": "🌎 TOP NEWS",
       "timeAgo": "4h ago"
     },
     {
-      "title": "2026: The images that stayed with us",
-      "description": "From national headlines to intimate moments of everyday life, NPR member station photojournalists share their most meaningful images of 2026 and the stories behind them.",
+      "title": "CDC releases a measles-response plan, but it's short on specifics",
+      "description": "The CDC's plan focuses on preparedness, vaccination efforts, and tracking outbreaks abroad. It comes a month after the U.S. lost its status as a nation that had eliminated measles transmission.",
       "source": "NPR",
-      "url": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
       "category": "🌎 TOP NEWS",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "The lawsuits are starting. When could we see more Epstein files?",
-      "description": "Congress overrode Trump's veto to enact a second Epstein transparency law. That doesn't necessarily mean the Justice Department will disclose more Epstein files soon.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "PM vows to take action after anonymous briefings against the King",
-      "description": "Over the weekend an unnamed government figure criticised the King for intervening on plans to scrap the House of Lords.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "8h ago"
-    },
-    {
-      "title": "Four people killed in drone attack on Iraq highway",
-      "description": "At least four people were killed in a car explosion on a highway in Al-Batha, southern Iraq.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "British court sentences man to life for raping ex-wife in Pelicot-like case",
-      "description": "Joanne Young chose to waive her anonymity, saying she hoped case would encourage other victims to come forward.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Egyptian music legend Mohamed Mounir dies at 72",
-      "description": "El Malik (The King) and Egyptian music legend Mohamed Mounir has died at the age of 72.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
-      "description": "Authority says citizens' information was protected, just days after a cyberattack on Spain's rail operator.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "Two polar bears killed in Iceland after rare sighting in country",
-      "description": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-      "category": "🌍 WORLD",
       "timeAgo": "2h ago"
     },
     {
-      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-      "description": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-      "category": "🌍 WORLD",
+      "title": "OpenAI agents wrote poetry and organized a 'wedding'",
+      "description": "Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\"",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
+      "category": "🌎 TOP NEWS",
       "timeAgo": "3h ago"
     },
     {
-      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-      "description": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+      "title": "Can the war in Sudan widen into a regional conflict?",
+      "description": "Fighting spreads across the country causing more deaths and displacement.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Jerusalem Daily: French FM visits Gaza crossing",
+      "description": "France’s foreign minister says Gaza’s blockade is lifted, but five babies have died from the cold this winter.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Israeli student says he’d rather be a Nazi than an Arab in school debate",
+      "description": "A video from an Israeli classroom is going viral after students denied Palestinians’ humanity and rights.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "US FCC appeals a court ruling in Disney licence renewal dispute",
+      "description": "The appeal marks the latest jab in a broader battle over press freedom in the US.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "description": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "5h ago"
+    },
+    {
+      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "description": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "7h ago"
+    },
+    {
+      "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+      "description": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
       "category": "📈 MARKETS",
       "timeAgo": "just now"
     },
     {
-      "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
-      "description": "A joint venture between AT&T, Verizon and T-Mobile is linking up with AST SpaceMobile, which acts as a chief rival to SpaceX in the satellite-technology market.",
+      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+      "description": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
       "category": "📈 MARKETS",
       "timeAgo": "just now"
     },
     {
-      "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
-      "description": "The launch of Gemini Agent and new AI models is helping Google flip a sluggish 2026 narrative.",
+      "title": "Social Security could run out of money sooner than expected. Here’s how much your monthly check could get cut.",
+      "description": "Benefits would be cut by 25%, or more than $500 a month, new forecast shows",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories",
       "category": "📈 MARKETS",
       "timeAgo": "just now"
     },
     {
-      "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-      "description": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares.",
+      "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+      "description": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-      "category": "📈 MARKETS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
-      "description": "The new models from the leading AI labs come as Anthropic is facing backlash for new safeguards that it announced last week.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-      "category": "📈 MARKETS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-      "description": "“If they can afford a $1,000 dog, they don’t need my help.”",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+      "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
       "category": "📈 MARKETS",
       "timeAgo": "1h ago"
     },
     {
-      "title": "Chiefs vs. Patriots prediction: Can Mahomes bounce back against Pats team looking for playoff spot??",
-      "description": "Mahomes and the Chiefs' offense have struggled over the last three weeks. Can they get right against the Patriots in time for a playoff push?",
+      "title": "3 undervalued dividend stocks where mergers or spinoffs could pay off for investors",
+      "description": "Thomas Browne of Gabelli tells MarketWatch he often finds value in companies going through transformations.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+      "description": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "When tanking goes wrong: How the Chargers-Dolphins winner could win again at the 2027 NFL Draft",
+      "description": "History is littered with teams that won meaningless games and landed franchise-changing players.",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/nfl/news/chiefs-patriots-preview-prediction-how-to-watch-odds/",
+      "url": "https://www.cbssports.com/nfl/news/when-tanking-goes-wrong-chargers-dolphins-2027-nfl-draft/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     },
     {
-      "title": "Will Howard to make NFL debut, start for Steelers in Week 16 as Mason Rudolph nurses hamstring injury",
-      "description": "Howard's regular season debut will come nearly two full years into his NFL career",
+      "title": "Trotter's Trends: How a college basketball roster budget could look under the Protect College Sports Act",
+      "description": "The dollars and cents behind funding college hoops rosters under the PCSA and how programs could divvy up the money with new financial constraints",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/nfl/news/will-howard-nfl-debut-start-steelers-week-16-mason-rudolph-hamstring-injury/",
+      "url": "https://www.cbssports.com/college-basketball/news/college-basketball-roster-budget-under-pcsa-protect-college-sports-act/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     },
     {
-      "title": "Duke vs. Texas Tech prediction, odds, time: 2026 college basketball picks for Monday, Dec. 21",
-      "description": "SportsLine's model reveals its college basketball picks for Texas Tech vs. Duke matchup on Monday as part of the Prime College Sports Showcase",
+      "title": "Washington vs. Arizona State odds, prediction, time: 2026 Independence Bowl picks from proven model",
+      "description": "SportsLine's model has locked in its best bets for the Radiance Technologies Independence Bowl 2026 featuring the Washington Huskies vs. Arizona State Sun Devils",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/betting/news/duke-texas-tech-prediction-odds-time-2026-college-basketball-picks-best-bets-monday-december-21/",
+      "url": "https://www.cbssports.com/betting/news/washington-arizona-state-odds-prediction-time-2026-independence-bowl-picks-bets/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     },
     {
-      "title": "Bryce Underwood to enter transfer portal: Michigan QB set to test waters with plethora of high-profile options",
-      "description": "Underwood will hit the transfer portal after an underwhelming two seasons in Ann Arbor",
+      "title": "Six medical professionals convicted over Diego Maradona's death",
+      "description": "Maradona died in Nov. 2020 aged 60, days after undergoing surgery to remove a blood clot from his brain",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-football/news/bryce-undserwood-transfer-portal-michigan-qb-landing-spots/",
+      "url": "https://www.cbssports.com/soccer/news/six-medical-professionals-convicted-over-diego-maradona-death-trial-verdict/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     }
