@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22T19:58:55.955850+00:00",
-  "edition": "#319",
+  "date": "2026-12-23T19:40:09.106847+00:00",
+  "edition": "#320",
   "totalStories": 28,
   "podcast": {
     "show": "The Daily",
@@ -8,228 +8,228 @@
   },
   "stories": [
     {
-      "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
-      "description": "Accused ShinyHunters hackers face decades in prison if convicted.",
+      "title": "Tesla delivers its first Cybercab to a private customer",
+      "description": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standard…",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+      "description": "Article URL: https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/ Comments URL: https://news.ycombinator.com/item?id=51027369 Points: 16 # Comments: 4",
+      "source": "Hacker News",
+      "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "One of the most intricate planetary missions ever stung by its own complexity",
+      "description": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
       "category": "🤖 TECH & AI",
       "timeAgo": "just now"
     },
     {
-      "title": "Starship Caught",
-      "description": "Article URL: https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt Comments URL: https://news.ycombinator.com/item?id=51012156 Points: 22 # Commen…",
-      "source": "Hacker News",
-      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "description": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the f…",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "category": "🤖 TECH & AI",
       "timeAgo": "just now"
     },
     {
-      "title": "Live-action Legend of Zelda gets first trailer",
-      "description": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "description": "Without good prompts, AI writes too many words too quickly.",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Trial finds Wolbachia cuts dengue infections by 69% and chikungunya by 73%",
-      "description": "Article URL: https://www.worldmosquitoprogram.org/news-stories/news/wolbachia-brazil-evita-trial-dengue-chikungunya-results Comments URL: https://news.ycombinator.com/item?id=51011715 Points: 3 # Comments: 0",
-      "source": "Hacker News",
-      "url": "https://www.worldmosquitoprogram.org/news-stories/news/wolbachia-brazil-evita-trial-dengue-chikungunya-results",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Show HN: Lone Lisp, a Freestanding Lisp for Linux",
-      "description": "Now capable of booting as PID 1 and initializing the system! https://github.com/lone-lang/lone/blob/master/documentation/... https://github.com/lone-lang/lone/blob/master/examples/init.... https://github.com/lone-lang/l…",
-      "source": "Hacker News",
-      "url": "https://github.com/lone-lang/lone",
+      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
       "category": "🤖 TECH & AI",
       "timeAgo": "1h ago"
     },
     {
-      "title": "Forgejo repo on Codeberg potentially compromised",
-      "description": "Article URL: https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047 Comments URL: https://news.ycombinator.com/item?id=51011081 Points: 40 # Comments: 19",
+      "title": "500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet",
+      "description": "Article URL: https://blog.okturtles.org/2026/12/chelonia-bounty/ Comments URL: https://news.ycombinator.com/item?id=51026753 Points: 31 # Comments: 17",
       "source": "Hacker News",
-      "url": "https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047",
+      "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
       "category": "🤖 TECH & AI",
       "timeAgo": "1h ago"
     },
     {
-      "title": "Police hunt seventh suspect in Joanne Young case",
-      "description": "Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation.",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "description": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "category": "🌎 TOP NEWS",
       "timeAgo": "just now"
     },
     {
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "description": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "description": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "2h ago"
-    },
-    {
-      "title": "Man convicted of threatening Andrew Mountbatten-Windsor",
-      "description": "Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw200mzxd5y2o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
       "category": "🌎 TOP NEWS",
       "timeAgo": "3h ago"
     },
     {
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "description": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+      "title": "'Camera captures a lot if you allow it': Eastwood on being an introvert",
+      "description": "Presenter Michael Parkinson asked Clint Eastwood about his introverted personality in 2003.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o?at_medium=RSS&at_campaign=rss",
       "category": "🌎 TOP NEWS",
       "timeAgo": "4h ago"
     },
     {
-      "title": "CDC releases a measles-response plan, but it's short on specifics",
-      "description": "The CDC's plan focuses on preparedness, vaccination efforts, and tracking outbreaks abroad. It comes a month after the U.S. lost its status as a nation that had eliminated measles transmission.",
+      "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+      "description": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "5h ago"
+    },
+    {
+      "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
+      "description": "Severe weather is complicating holiday travel, with blizzard conditions in the Midwest, a deadly tornado in Texas and heavy rain expected along the East Coast.",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
       "category": "🌎 TOP NEWS",
       "timeAgo": "2h ago"
     },
     {
-      "title": "OpenAI agents wrote poetry and organized a 'wedding'",
-      "description": "Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\"",
+      "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
+      "description": "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit further scrutiny.",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
       "category": "🌎 TOP NEWS",
-      "timeAgo": "3h ago"
+      "timeAgo": "4h ago"
     },
     {
-      "title": "Can the war in Sudan widen into a regional conflict?",
-      "description": "Fighting spreads across the country causing more deaths and displacement.",
+      "title": "Six killed in South Africa by lightning strike during football match",
+      "description": "The tragedy occurred at a sports ground in Raphahlelo village, in Limpopo province, northeast of Johannesburg.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss",
+      "url": "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss",
       "category": "🌍 WORLD",
       "timeAgo": "just now"
     },
     {
-      "title": "Jerusalem Daily: French FM visits Gaza crossing",
-      "description": "France’s foreign minister says Gaza’s blockade is lifted, but five babies have died from the cold this winter.",
+      "title": "The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests",
+      "description": "Palestinian citizens of Israel face racist attacks, threats and intimidation by pro-Netanyahu protesters.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss",
       "category": "🌍 WORLD",
       "timeAgo": "just now"
     },
     {
-      "title": "Israeli student says he’d rather be a Nazi than an Arab in school debate",
-      "description": "A video from an Israeli classroom is going viral after students denied Palestinians’ humanity and rights.",
+      "title": "England’s Ollie Robinson named cricket’s world number one Test bowler",
+      "description": "England seamer Ollie Robinson says his rise to top of Test bowling ranking, replacing Mitchell Starc, is 'surreal'.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss",
+      "url": "https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler?traffic_source=rss",
       "category": "🌍 WORLD",
       "timeAgo": "just now"
     },
     {
-      "title": "US FCC appeals a court ruling in Disney licence renewal dispute",
-      "description": "The appeal marks the latest jab in a broader battle over press freedom in the US.",
+      "title": "World’s richest man Elon Musk increases his wealth by $203bn in 2026",
+      "description": "The SpaceX CEO's net worth now stands at about $930bn as global wealth inequality continues to rise.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss",
+      "url": "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026?traffic_source=rss",
       "category": "🌍 WORLD",
       "timeAgo": "just now"
     },
     {
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "description": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "description": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
       "category": "🌍 WORLD",
-      "timeAgo": "5h ago"
+      "timeAgo": "2h ago"
     },
     {
-      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "description": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "description": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
       "category": "🌍 WORLD",
       "timeAgo": "7h ago"
     },
     {
-      "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-      "description": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said.",
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "description": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+      "description": "“We’re both married, and over the decades we’ve raised children.”",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+      "description": "“Her employer does not offer any retirement plan.”",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+      "description": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
       "category": "📈 MARKETS",
       "timeAgo": "just now"
     },
     {
-      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-      "description": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
+      "title": "Scams are still big business: How to prevent fraud and put a wall around your assets",
+      "description": "Protect yourself — and your family members — and limit any damage.",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/scams-are-still-big-business-how-to-prevent-fraud-and-put-a-wall-around-your-assets-c70cafbb?mod=mw_rss_topstories",
       "category": "📈 MARKETS",
       "timeAgo": "just now"
     },
     {
-      "title": "Social Security could run out of money sooner than expected. Here’s how much your monthly check could get cut.",
-      "description": "Benefits would be cut by 25%, or more than $500 a month, new forecast shows",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-      "description": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January.",
+      "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+      "description": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
+      "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
       "category": "📈 MARKETS",
       "timeAgo": "1h ago"
     },
     {
-      "title": "3 undervalued dividend stocks where mergers or spinoffs could pay off for investors",
-      "description": "Thomas Browne of Gabelli tells MarketWatch he often finds value in companies going through transformations.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
+      "title": "Agent's Take: The Machiavellian approach Lamar Jackson should take on his contract negotiations",
+      "description": "Jackson has almost all of the leverage entering this offseason, and he should use it to his advantage",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/nfl/news/agents-take-lamar-jackson-baltimore-ravens-contract-negotations-2027/",
+      "category": "🏀 SPORTS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Cal QB Jaron-Keawe Sagapolutele to enter transfer portal: Indiana a favorite for top available player",
+      "description": "Sagapolutele, who rose to stardom as a true freshman in 2025, will be one of the top quarterbacks available",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/college-football/news/jaron-keawe-sagapolutele-transfer-portal-cal-qb/",
+      "category": "🏀 SPORTS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Fantasy basketball Week 11 waiver wire targets: Nikola Vucevic and Khaman Maluach offer holiday reinforcements",
+      "description": "Nikola Vucevic and Khaman Maluach offer four-game upside, while Kenrich Williams brings some holiday cheer from deep",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/fantasy/basketball/news/fantasy-basketball-week-11-waiver-wire-targets-nikola-vucevic-offers-holiday-upside/",
+      "category": "🏀 SPORTS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Transfer portal QB rankings: Cal's Jaron-Keawe Sagapolutele surges to No. 1 in 2027 pecking order",
+      "description": "With the portal opening next month, some big names at quarterback are beginning to emerge",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/college-football/news/transfer-portal-qb-rankings-five-star-bryce-underwood/",
+      "category": "🏀 SPORTS",
       "timeAgo": "1h ago"
-    },
-    {
-      "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
-      "description": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "When tanking goes wrong: How the Chargers-Dolphins winner could win again at the 2027 NFL Draft",
-      "description": "History is littered with teams that won meaningless games and landed franchise-changing players.",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/nfl/news/when-tanking-goes-wrong-chargers-dolphins-2027-nfl-draft/",
-      "category": "🏀 SPORTS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Trotter's Trends: How a college basketball roster budget could look under the Protect College Sports Act",
-      "description": "The dollars and cents behind funding college hoops rosters under the PCSA and how programs could divvy up the money with new financial constraints",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-basketball/news/college-basketball-roster-budget-under-pcsa-protect-college-sports-act/",
-      "category": "🏀 SPORTS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Washington vs. Arizona State odds, prediction, time: 2026 Independence Bowl picks from proven model",
-      "description": "SportsLine's model has locked in its best bets for the Radiance Technologies Independence Bowl 2026 featuring the Washington Huskies vs. Arizona State Sun Devils",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/betting/news/washington-arizona-state-odds-prediction-time-2026-independence-bowl-picks-bets/",
-      "category": "🏀 SPORTS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Six medical professionals convicted over Diego Maradona's death",
-      "description": "Maradona died in Nov. 2020 aged 60, days after undergoing surgery to remove a blood clot from his brain",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/soccer/news/six-medical-professionals-convicted-over-diego-maradona-death-trial-verdict/",
-      "category": "🏀 SPORTS",
-      "timeAgo": "just now"
     }
   ]
 }
