@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-24T19:37:50.928520+00:00",
-  "edition": "#321",
+  "date": "2026-12-25T19:24:47.940552+00:00",
+  "edition": "#322",
   "totalStories": 28,
   "podcast": {
     "show": "The Daily",
@@ -8,164 +8,148 @@
   },
   "stories": [
     {
-      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-      "description": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+      "title": "Challenging projects every programmer should try (2019)",
+      "description": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 14 # Comments: 2",
+      "source": "Hacker News",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "LiveWhere: What is it like to live there?",
+      "description": "Article URL: https://livewhere.ilias.in/ Comments URL: https://news.ycombinator.com/item?id=51052117 Points: 4 # Comments: 2",
+      "source": "Hacker News",
+      "url": "https://livewhere.ilias.in/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
+      "description": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 61 # Comments: 6",
+      "source": "Hacker News",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "What Makes a Quantum Programming Language?",
+      "description": "Article URL: https://abhamra.com/blog/what-makes-a-quantum-pl/ Comments URL: https://news.ycombinator.com/item?id=51052017 Points: 11 # Comments: 1",
+      "source": "Hacker News",
+      "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "description": "This holiday season, give the gift of repairability.",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
       "category": "🤖 TECH & AI",
+      "timeAgo": "8h ago"
+    },
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "description": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post abou…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "6h ago"
+    },
+    {
+      "title": "Strictly Come Dancing crowns its Christmas champions",
+      "description": "The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
       "timeAgo": "just now"
     },
     {
-      "title": "An Ode to Header Files",
-      "description": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.com/item?id=51041097 Points: 26 # Comments: 5",
-      "source": "Hacker News",
-      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
-      "description": "Article URL: https://github.com/margelo/nitro-ui Comments URL: https://news.ycombinator.com/item?id=51041036 Points: 16 # Comments: 11",
-      "source": "Hacker News",
-      "url": "https://github.com/margelo/nitro-ui",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "The App Store and the end of software scarcity",
-      "description": "Article URL: https://www.manton.org/2026/12/24/the-app-store-and-the.html Comments URL: https://news.ycombinator.com/item?id=51040683 Points: 30 # Comments: 13",
-      "source": "Hacker News",
-      "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-      "description": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 85 # Comments: 17",
-      "source": "Hacker News",
-      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "2h ago"
-    },
-    {
-      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "description": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "2h ago"
-    },
-    {
-      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-      "description": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+      "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
+      "description": "This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
       "category": "🌎 TOP NEWS",
-      "timeAgo": "2h ago"
+      "timeAgo": "3h ago"
     },
     {
-      "title": "Watch: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-      "description": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
+      "title": "Watch: The King's Christmas message in full",
+      "description": "King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "7h ago"
-    },
-    {
-      "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
-      "description": "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "7h ago"
-    },
-    {
-      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-      "description": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+      "url": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss",
       "category": "🌎 TOP NEWS",
       "timeAgo": "4h ago"
     },
     {
-      "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-      "description": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
+      "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+      "description": "Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend.",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
       "category": "🌎 TOP NEWS",
-      "timeAgo": "8h ago"
+      "timeAgo": "just now"
     },
     {
-      "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-      "description": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
+      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+      "description": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "6h ago"
+    },
+    {
+      "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+      "description": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
       "category": "🌎 TOP NEWS",
-      "timeAgo": "8h ago"
+      "timeAgo": "1h ago"
     },
     {
-      "title": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
-      "description": "Critics say the Trump administration has dropped important standards on how to sift through reports of UFO sightings.",
+      "title": "Israeli strikes leave widespread destruction across Gaza",
+      "description": "Israeli strikes leave widespread destruction across Gaza",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
       "category": "🌍 WORLD",
       "timeAgo": "just now"
     },
     {
-      "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
-      "description": "US, Canadian astronauts are on the first in series of spacewalks to replace a faulty pump on one of two cooling systems.",
+      "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+      "description": "US president touted his administration’s record on crime and deportations while downplaying Republicans’ midterm losses.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
+      "url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
       "category": "🌍 WORLD",
       "timeAgo": "just now"
     },
     {
-      "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
-      "description": "Prime Minister Nawaf Salam calls for stricter action against violent protesters after Christmas tree torched.",
+      "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+      "description": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
       "category": "🌍 WORLD",
       "timeAgo": "just now"
     },
     {
-      "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
-      "description": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.",
+      "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+      "description": "Authorities had previously tightened controls for international media outlets",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
+      "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
       "category": "🌍 WORLD",
       "timeAgo": "1h ago"
     },
     {
-      "title": "Belgium's king uses Christmas message to call for end to political crisis",
-      "description": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "description": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
       "category": "🌍 WORLD",
-      "timeAgo": "2h ago"
+      "timeAgo": "1h ago"
     },
     {
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "description": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+      "title": "China warns of global economic chaos over US chip law",
+      "description": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
       "category": "🌍 WORLD",
-      "timeAgo": "4h ago"
-    },
-    {
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "description": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-      "description": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
-      "timeAgo": "just now"
+      "timeAgo": "5h ago"
     },
     {
       "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
@@ -176,60 +160,76 @@
       "timeAgo": "just now"
     },
     {
-      "title": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond",
-      "description": "The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it.",
+      "title": "Is it fair to ask a family member for a loan right before Christmas?",
+      "description": "“I participate in a 12-step program and enabling is something we don’t do.”",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
       "category": "📈 MARKETS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "description": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "5h ago"
+    },
+    {
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "description": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "category": "📈 MARKETS",
+      "timeAgo": "7h ago"
+    },
+    {
+      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+      "description": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "7h ago"
+    },
+    {
+      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+      "description": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+      "category": "📈 MARKETS",
+      "timeAgo": "19h ago"
+    },
+    {
+      "title": "Is Polymarket Legal in California? December 2026 Status",
+      "description": "Find out if Polymarket is legal in California, how it's regulated, and what you can trade there in 2026.",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/prediction/news/polymarket-california/",
+      "category": "🏀 SPORTS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Rams vs. Seahawks prediction, odds, time: NFL Week 16 Christmas Night picks from proven model",
+      "description": "SportsLine's model reveals its Los Angeles Rams vs. Seattle Seahawks picks for their Christmas Night matchup",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/betting/news/rams-seahawks-prediction-odds-time-nfl-week-16-christmas-day-picks-best-bets/",
+      "category": "🏀 SPORTS",
       "timeAgo": "1h ago"
     },
     {
-      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-      "description": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-      "category": "📈 MARKETS",
-      "timeAgo": "3h ago"
-    },
-    {
-      "title": "Business is booming in the year-round Christmas town",
-      "description": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-      "category": "📈 MARKETS",
-      "timeAgo": "3h ago"
-    },
-    {
-      "title": "Jake Paul vs. Cedric Doumbe odds, picks: Use DraftKings promo code for $150 in bonus bets for Christmas Eve",
-      "description": "Sign up with the latest DraftKings promo code to get bonus bets when you wager on Christmas Eve's Jake Paul vs. Cedric Doumbe bout in Dubai",
+      "title": "College Football Playoff bracket: Futures picks, 2026-27 CFP predictions from proven model",
+      "description": "SportsLine's model has revealed its college football picks for all seven remaining games in the 2026-27 CFP bracket",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/betting/news/jake-paul-cedric-doumbe-odds-picks-use-draftkings-promo-code-150-bonus-bets-christmas-eve/",
+      "url": "https://www.cbssports.com/betting/news/college-football-playoff-bracket-2026-27-futures-odds-picks-predictions/",
       "category": "🏀 SPORTS",
-      "timeAgo": "just now"
+      "timeAgo": "1h ago"
     },
     {
-      "title": "Alex Singleton injury: Broncos LB, NFL's leading tackler out until playoffs after ankle surgery, per report",
-      "description": "Denver will be without one of its defensive leaders for the foreseeable future",
+      "title": "Celtics vs. Heat prediction, odds, time: 2026 Christmas Day NBA picks by proven model",
+      "description": "The SportsLine Projection Model, up nearly $19,000 on top-rated NBA picks since 2018, has locked in its best bets for Miami vs. Boston on Christmas Day",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/nfl/news/alex-singleton-injury-broncos-lb-leading-tackler-out-playoffs-ankle-surgery-report/",
+      "url": "https://www.cbssports.com/betting/news/celtics-heat-prediction-odds-time-2026-christmas-day-nba-picks-bets/",
       "category": "🏀 SPORTS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "NFL Christmas predictions for all 3 games, plus playoff clinching scenarios and Week 16 picks",
-      "description": "Here's everything you need to know about the NFL for Dec. 24",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/nfl/news/nfl-christmas-picks-playoff-clinching-scenarios-week-16-picks/",
-      "category": "🏀 SPORTS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "NFL Christmas predictions for all 3 games, plus playoff clinching scenarios and Week 16 picks",
-      "description": "Here's everything you need to know about the NFL for Dec. 24",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/",
-      "category": "🏀 SPORTS",
-      "timeAgo": "just now"
+      "timeAgo": "1h ago"
     }
   ]
 }
