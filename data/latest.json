@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-28T23:28:49.474180+00:00",
-  "edition": "#325",
+  "date": "2026-12-29T20:55:23.141504+00:00",
+  "edition": "#326",
   "totalStories": 28,
   "podcast": {
     "show": "The Daily",
@@ -8,228 +8,228 @@
   },
   "stories": [
     {
-      "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
-      "description": "Article URL: https://www.petervijeh.com/projects/cuba-strike Comments URL: https://news.ycombinator.com/item?id=51095595 Points: 13 # Comments: 0",
-      "source": "Hacker News",
-      "url": "https://www.petervijeh.com/projects/cuba-strike",
+      "title": "Politics overrules personal experience: partisanship and antidepressants",
+      "description": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
       "category": "🤖 TECH & AI",
       "timeAgo": "just now"
     },
     {
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "description": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "description": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 9 # Comments: 4",
+      "source": "Hacker News",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "description": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
       "category": "🤖 TECH & AI",
       "timeAgo": "just now"
     },
     {
-      "title": "The CIA's Covert Playbook in Cuba: An \"Amtrunk\" Precedent",
-      "description": "Article URL: https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent Comments URL: https://news.ycombinator.com/item?id=51095482 Points: 8 # Comments: 0",
+      "title": "5.4M Solar Panels",
+      "description": "Article URL: https://tech.marksblogg.com/american-solar-farms-v3.html Comments URL: https://news.ycombinator.com/item?id=51109261 Points: 5 # Comments: 2",
       "source": "Hacker News",
-      "url": "https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent",
+      "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
       "category": "🤖 TECH & AI",
-      "timeAgo": "1h ago"
+      "timeAgo": "just now"
     },
     {
-      "title": "The recovery of the Morris Worm's original source code, after 38 years",
-      "description": "Article URL: https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm Comments URL: https://news.ycombinator.com/item?id=51095312 Points: 9 # Comments: 0",
+      "title": "I won Fabraix's (YC S26) $10k red-teaming challenge. I haven't been paid",
+      "description": "Article URL: https://www.lovethatforyou.blog/article/fabraix-10000-is-the-cheap-part Comments URL: https://news.ycombinator.com/item?id=51109140 Points: 26 # Comments: 2",
       "source": "Hacker News",
-      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "url": "https://www.lovethatforyou.blog/article/fabraix-10000-is-the-cheap-part",
       "category": "🤖 TECH & AI",
-      "timeAgo": "1h ago"
+      "timeAgo": "just now"
     },
     {
-      "title": "Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video]",
-      "description": "Article URL: https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer Comments URL: https://news.ycombinator.com/item?id=51095170 Points: 7 # Comment…",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "description": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 53 # Comments: 2",
       "source": "Hacker News",
-      "url": "https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
       "category": "🤖 TECH & AI",
-      "timeAgo": "1h ago"
+      "timeAgo": "just now"
     },
     {
-      "title": "Can a word-guessing game keep AI under control?",
-      "description": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "2h ago"
-    },
-    {
-      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
-      "description": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "description": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
       "category": "🌎 TOP NEWS",
-      "timeAgo": "2h ago"
+      "timeAgo": "just now"
     },
     {
-      "title": "What we know so far about US attack on Cuba",
-      "description": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "description": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
       "category": "🌎 TOP NEWS",
-      "timeAgo": "3h ago"
+      "timeAgo": "4h ago"
     },
     {
-      "title": "'It's bombs, not thunder': Cubans at home and abroad react",
-      "description": "The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.",
+      "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
+      "description": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss",
       "category": "🌎 TOP NEWS",
-      "timeAgo": "3h ago"
+      "timeAgo": "4h ago"
     },
     {
-      "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
-      "description": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
+      "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+      "description": "The prime minister says the UK government has not seen evidence that would justify the US's military action.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
       "category": "🌎 TOP NEWS",
-      "timeAgo": "3h ago"
+      "timeAgo": "5h ago"
     },
     {
-      "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
-      "description": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to br…",
+      "title": "Spacewalk to replace faulty pump on ISS successful",
+      "description": "Astronauts Joshua Kutryk and Anil Menon have completed a spacewalk — their third in the last week — to repair a cooling system that failed last week on the International Space Station.",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
       "category": "🌎 TOP NEWS",
       "timeAgo": "just now"
     },
     {
-      "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
-      "description": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level.",
+      "title": "8,000-year-old cave art under threat from mining boom in Turkey",
+      "description": "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings — and villagers' health — at risk",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
       "category": "🌎 TOP NEWS",
-      "timeAgo": "3h ago"
+      "timeAgo": "just now"
     },
     {
-      "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
-      "description": "A wave of recent attacks in Nigeria's Zamfara State has killed dozens of people.",
+      "title": "Why has Trump attacked Cuba now?",
+      "description": "Western allies say the US strike violates international law.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
       "category": "🌍 WORLD",
       "timeAgo": "just now"
     },
     {
-      "title": "Why did Trump strike Cuba now?",
-      "description": "The Trump administration's latest move builds on an ongoing US campaign against Havana.",
+      "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
+      "description": "Programme increases price from $350,000 to $500,000 and adds new requirements around residency in the country.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
+      "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
       "category": "🌍 WORLD",
       "timeAgo": "just now"
     },
     {
-      "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
-      "description": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.",
+      "title": "‘Hands off Cuba’: Protests continue over US air strikes",
+      "description": "From Japan to Canada, protesters have rallied against US air strikes on Cuba.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
       "category": "🌍 WORLD",
-      "timeAgo": "1h ago"
+      "timeAgo": "just now"
     },
     {
-      "title": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
-      "description": "Trump invokes Monroe Doctrine, asserts regional dominance and defends Cuba strikes as necessary for homeland security.",
+      "title": "MSF suspends South Sudan clinics after staff attacks",
+      "description": "MSF suspends operations at two clinics in South Sudan after staff faced armed threats and harassment.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss",
+      "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
       "category": "🌍 WORLD",
-      "timeAgo": "1h ago"
+      "timeAgo": "just now"
     },
     {
-      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-      "description": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+      "title": "One dead and five injured after California Sikh temple shooting",
+      "description": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
       "category": "🌍 WORLD",
-      "timeAgo": "12h ago"
+      "timeAgo": "6h ago"
     },
     {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "description": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "title": "US strike on Havana in maps and images",
+      "description": "Satellite images showed at least one building had been almost entirely destroyed.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
       "category": "🌍 WORLD",
-      "timeAgo": "14h ago"
+      "timeAgo": "7h ago"
     },
     {
-      "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-      "description": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "description": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-      "category": "📈 MARKETS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
-      "description": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
       "category": "📈 MARKETS",
       "timeAgo": "1h ago"
     },
     {
-      "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
-      "description": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert i…",
+      "title": "Dow and S&P 500 are on track for their first ‘death crosses’ since April 2025",
+      "description": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+      "description": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+      "description": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+      "category": "📈 MARKETS",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+      "description": "After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
       "category": "📈 MARKETS",
       "timeAgo": "2h ago"
     },
     {
-      "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
-      "description": "Nearly all Gulf Coast energy exports must squeeze past Cuba to reach global markets — any disruption could cause a supply glut",
+      "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
+      "description": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
       "category": "📈 MARKETS",
       "timeAgo": "2h ago"
     },
     {
-      "title": "The housing market is still struggling, but prices keep rising. Here's why",
-      "description": "Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
-      "category": "📈 MARKETS",
-      "timeAgo": "3h ago"
-    },
-    {
-      "title": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
-      "description": "When picking dividend stocks, look beyond simply the yield",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
-      "timeAgo": "3h ago"
-    },
-    {
-      "title": "Dolphins' Malik Willis will reportedly undergo core muscle surgery as Miami closes in on No. 1 draft pick",
-      "description": "Willis struggled in 2026 while battling his core muscle injury and a lack of talent around him in Miami",
+      "title": "HQ PM Newsletter 12/29/2026",
+      "description": "What to watch Tuesday: Houston-Oregon in Alamo Bowl, more best bets",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/nfl/news/dolphins-malik-willis-core-muscle-surgery-miami-closes-in-on-no-1-draft-pick/",
+      "url": "https://www.cbssports.com/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     },
     {
-      "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
-      "description": "The full schedule for the 2026-27 college football bowl season",
+      "title": "Kalshi cricket 2026: How to trade on cricket prediction markets",
+      "description": "You can use Kalshi prediction markets to trade event contracts during cricket matches",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
+      "url": "https://www.cbssports.com/prediction/news/kalshi-cricket/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     },
     {
-      "title": "USC's star freshman EDGE Luke Wafle plans to enter transfer portal, per report",
-      "description": "Wafle would be one of the most coveted players in the portal when it opens on Jan. 4",
+      "title": "Today's top games to watch, best bets, odds: Heat vs. Mavericks, Alamo Bowl and more",
+      "description": "Find best bets and props for the biggest games in sports on Tuesday from the SportsLine Projection Model and top CBS Sports experts",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-football/news/usc-luke-wafle-transfer/",
+      "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-heat-vs-mavericks-alamo-bowl-and-more/",
       "category": "🏀 SPORTS",
-      "timeAgo": "1h ago"
+      "timeAgo": "just now"
     },
     {
-      "title": "2027 NFL Draft order after Week 16: Dolphins' loss all but assures them of top overall pick",
-      "description": "Titans climb back into No. 2 spot; Jets currently have two picks in the top 8",
+      "title": "Oklahoma State vs. Clemson odds, prediction, time: 2026 Pop-Tarts Bowl picks from proven model",
+      "description": "SportsLine's model has locked in best bets for the Pop-Tarts Bowl 2026 on Tuesday between the Oklahoma State Cowboys and Clemson Tigers",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-after-week-16-dolphins-top-overall-pick/",
+      "url": "https://www.cbssports.com/betting/news/oklahoma-state-clemson-odds-prediction-time-2026-pop-tarts-bowl-picks-best-bets/",
       "category": "🏀 SPORTS",
-      "timeAgo": "1h ago"
+      "timeAgo": "just now"
     }
   ]
 }
