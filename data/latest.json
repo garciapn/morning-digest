@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-29T20:55:23.141504+00:00",
-  "edition": "#326",
+  "date": "2026-12-30T23:12:03.369271+00:00",
+  "edition": "#327",
   "totalStories": 28,
   "podcast": {
     "show": "The Daily",
@@ -8,226 +8,226 @@
   },
   "stories": [
     {
-      "title": "Politics overrules personal experience: partisanship and antidepressants",
-      "description": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "description": "Article URL: https://csrc.nist.gov/projects/crypto-transitions Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 7 # Comments: 0",
+      "source": "Hacker News",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Running Windows NT on a PlayStation 2",
+      "description": "Article URL: https://rgsilva.com/blog/ps2-nt/ Comments URL: https://news.ycombinator.com/item?id=51125610 Points: 3 # Comments: 0",
+      "source": "Hacker News",
+      "url": "https://rgsilva.com/blog/ps2-nt/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
+      "description": "Article URL: https://arxiv.org/abs/2612.40127 Comments URL: https://news.ycombinator.com/item?id=51125566 Points: 4 # Comments: 1",
+      "source": "Hacker News",
+      "url": "https://arxiv.org/abs/2612.40127",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "description": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/ Comments URL: https://news.ycombinator.com/item?id=511…",
+      "source": "Hacker News",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+      "description": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+      "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
       "category": "🤖 TECH & AI",
-      "timeAgo": "just now"
+      "timeAgo": "2h ago"
     },
     {
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "description": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 9 # Comments: 4",
-      "source": "Hacker News",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "title": "The Trump Administration doesn't have a science policy; it has four",
+      "description": "The administration's approach to science is even more confused than it needs to be.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
       "category": "🤖 TECH & AI",
-      "timeAgo": "just now"
+      "timeAgo": "2h ago"
     },
     {
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "description": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "5.4M Solar Panels",
-      "description": "Article URL: https://tech.marksblogg.com/american-solar-farms-v3.html Comments URL: https://news.ycombinator.com/item?id=51109261 Points: 5 # Comments: 2",
-      "source": "Hacker News",
-      "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "I won Fabraix's (YC S26) $10k red-teaming challenge. I haven't been paid",
-      "description": "Article URL: https://www.lovethatforyou.blog/article/fabraix-10000-is-the-cheap-part Comments URL: https://news.ycombinator.com/item?id=51109140 Points: 26 # Comments: 2",
-      "source": "Hacker News",
-      "url": "https://www.lovethatforyou.blog/article/fabraix-10000-is-the-cheap-part",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "description": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 53 # Comments: 2",
-      "source": "Hacker News",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "description": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+      "title": "Mums who pushed for online safety changes get New Year Honours",
+      "description": "Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
       "category": "🌎 TOP NEWS",
       "timeAgo": "just now"
     },
     {
-      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-      "description": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+      "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
+      "description": "Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "description": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "2h ago"
+    },
+    {
+      "title": "Watch: Ukrainians hope for respite as two-day ceasefire begins",
+      "description": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
       "category": "🌎 TOP NEWS",
       "timeAgo": "4h ago"
     },
     {
-      "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
-      "description": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss",
+      "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+      "description": "A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
       "category": "🌎 TOP NEWS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "California will ring in the New Year with heavy rain and snow",
+      "description": "A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "3h ago"
+    },
+    {
+      "title": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
+      "description": "Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings' dismissal late in the first half.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "How are Cubans reacting to the US attack on Havana?",
+      "description": "Cuban leaders rally against US attacks, call for unity as uncertainty lingers over capital.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
+      "description": "Sudan's foreign minister has accused Ethiopia of allowing its territory to be used for attacks.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+      "description": "The Democrat's appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "2h ago"
+    },
+    {
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "description": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+      "category": "🌍 WORLD",
       "timeAgo": "4h ago"
     },
     {
-      "title": "UK 'can't support' US strikes on Cuba, says Burnham",
-      "description": "The prime minister says the UK government has not seen evidence that would justify the US's military action.",
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "description": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "5h ago"
-    },
-    {
-      "title": "Spacewalk to replace faulty pump on ISS successful",
-      "description": "Astronauts Joshua Kutryk and Anil Menon have completed a spacewalk — their third in the last week — to repair a cooling system that failed last week on the International Space Station.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "8,000-year-old cave art under threat from mining boom in Turkey",
-      "description": "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings — and villagers' health — at risk",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Why has Trump attacked Cuba now?",
-      "description": "Western allies say the US strike violates international law.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
-      "description": "Programme increases price from $350,000 to $500,000 and adds new requirements around residency in the country.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "‘Hands off Cuba’: Protests continue over US air strikes",
-      "description": "From Japan to Canada, protesters have rallied against US air strikes on Cuba.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "MSF suspends South Sudan clinics after staff attacks",
-      "description": "MSF suspends operations at two clinics in South Sudan after staff faced armed threats and harassment.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "One dead and five injured after California Sikh temple shooting",
-      "description": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
       "category": "🌍 WORLD",
       "timeAgo": "6h ago"
     },
     {
-      "title": "US strike on Havana in maps and images",
-      "description": "Satellite images showed at least one building had been almost entirely destroyed.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "7h ago"
-    },
-    {
-      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-      "description": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-      "category": "📈 MARKETS",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "Dow and S&P 500 are on track for their first ‘death crosses’ since April 2025",
-      "description": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
+      "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
+      "description": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
       "category": "📈 MARKETS",
-      "timeAgo": "1h ago"
+      "timeAgo": "just now"
     },
     {
-      "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-      "description": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
+      "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
+      "description": "Surprisingly, the stock market became more overvalued this year despite posting a decent gain",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-      "description": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
-      "category": "📈 MARKETS",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
-      "description": "After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
       "category": "📈 MARKETS",
       "timeAgo": "2h ago"
     },
     {
-      "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
-      "description": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death",
+      "title": "‘I have no financial safety net’: I’m 66, rely on Social Security and have just $500 in savings. What hope do I have?",
+      "description": "“Sometimes I wonder whether wealthier Americans should trade places with people like me.”",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/i-have-no-financial-safety-net-im-66-rely-on-social-security-and-have-500-in-savings-what-politician-speaks-for-me-be2126cb?mod=mw_rss_topstories",
       "category": "📈 MARKETS",
       "timeAgo": "2h ago"
     },
     {
-      "title": "HQ PM Newsletter 12/29/2026",
-      "description": "What to watch Tuesday: Houston-Oregon in Alamo Bowl, more best bets",
+      "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
+      "description": "Annualized revenue run-rate for Palantir’s Mavin AI battlefield-management system has crossed $1 billion, and will likely reach $2 billion next year, says William Blair’s Louie DiPalma.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "3h ago"
+    },
+    {
+      "title": "Prediction market traders are split on rate outlook for 2027",
+      "description": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+      "category": "📈 MARKETS",
+      "timeAgo": "3h ago"
+    },
+    {
+      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+      "description": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+      "category": "📈 MARKETS",
+      "timeAgo": "3h ago"
+    },
+    {
+      "title": "College Football Playoff schedule: Bracket, scores, games, times, locations for 2026-27 CFP quarterfinals",
+      "description": "Breaking down the schedule for the 12-team College Football Playoff bracket",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/",
+      "url": "https://www.cbssports.com/college-football/news/college-football-playoff-schedule-quarterfinals-scores-results-2026-27/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     },
     {
-      "title": "Kalshi cricket 2026: How to trade on cricket prediction markets",
-      "description": "You can use Kalshi prediction markets to trade event contracts during cricket matches",
+      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 in bonus bets for Utah vs. Miami, College Football Playoff",
+      "description": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for Utah vs. Miami College Football Playoff quarterfinal betting in the Fiesta Bowl on Wednesday",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/prediction/news/kalshi-cricket/",
+      "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-utah-vs-miami-college-football-playoff/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     },
     {
-      "title": "Today's top games to watch, best bets, odds: Heat vs. Mavericks, Alamo Bowl and more",
-      "description": "Find best bets and props for the biggest games in sports on Tuesday from the SportsLine Projection Model and top CBS Sports experts",
+      "title": "Florida vs. Nebraska odds, prediction, time: 2026 ReliaQuest Bowl picks from advanced model",
+      "description": "SportsLine's model has locked in its best bets for the ReliaQuest Bowl 2026 featuring the Florida Gators vs. Nebraska Cornhuskers on New Year's Eve",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-heat-vs-mavericks-alamo-bowl-and-more/",
+      "url": "https://www.cbssports.com/betting/news/florida-nebraska-odds-prediction-time-2026-reliaquest-bowl-picks/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     },
     {
-      "title": "Oklahoma State vs. Clemson odds, prediction, time: 2026 Pop-Tarts Bowl picks from proven model",
-      "description": "SportsLine's model has locked in best bets for the Pop-Tarts Bowl 2026 on Tuesday between the Oklahoma State Cowboys and Clemson Tigers",
+      "title": "Utah vs. Miami odds, time: 2026 College Football Playoff picks, Fiesta Bowl prediction by proven model",
+      "description": "SportsLine's model has locked in its Fiesta Bowl best bets for the Miami Hurricanes vs. Utah Utes in Wednesday's CFP Quarterfinal matchup",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/betting/news/oklahoma-state-clemson-odds-prediction-time-2026-pop-tarts-bowl-picks-best-bets/",
+      "url": "https://www.cbssports.com/betting/news/utah-miami-prediction-odds-time-2026-college-football-playoff-picks-fiesta-bowl-best-bets/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     }
