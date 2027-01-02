@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-01T20:58:14.890714+00:00",
-  "edition": "#329",
+  "date": "2027-01-02T19:01:21.430949+00:00",
+  "edition": "#330",
   "totalStories": 28,
   "podcast": {
     "show": "The Daily",
@@ -8,226 +8,226 @@
   },
   "stories": [
     {
-      "title": "Fifty EPUB files of materials entering public domain incl. 1931 Joy of Cooking",
-      "description": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 10 # Comments: 2",
-      "source": "Hacker News",
-      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Fil-C's Legacy Capability Models",
-      "description": "Article URL: https://fil-c.org/legacy_capability_models Comments URL: https://news.ycombinator.com/item?id=51151467 Points: 20 # Comments: 1",
-      "source": "Hacker News",
-      "url": "https://fil-c.org/legacy_capability_models",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
-      "description": "I run a small checkout platform. Businesses use it to sell tickets, memberships and products. Every store on our platform has their own subdomain. On January 1 at 16:58 UTC, Cloudflare, our registrar, put our domain on…",
-      "source": "Hacker News",
-      "url": "https://news.ycombinator.com/item?id=51150910",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
-      "description": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "1h ago"
-    },
-    {
-      "title": "Tell HN: Travis CI shutting down by July 2027",
-      "description": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our…",
-      "source": "Hacker News",
-      "url": "https://news.ycombinator.com/item?id=51150413",
-      "category": "🤖 TECH & AI",
-      "timeAgo": "2h ago"
-    },
-    {
-      "title": "How to regain control of your feed if you’re sticking with social media",
-      "description": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "title": "Xbox CEO says 2027 will be a year when ‘gaming advances superintelligence’",
+      "description": "Asha Sharma is still bullish on AI.",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "url": "https://techcrunch.com/2027/01/02/xbox-ceo-says-2027-will-be-a-year-when-gaming-advances-superintelligence/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "A bad week for Anthropic and privacy",
+      "description": "Oops.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "ElbowsApp: Built for the Canada. Nothing is encrypted and nothing is deleted",
+      "description": "Article URL: https://elbowsapp.ca/ Comments URL: https://news.ycombinator.com/item?id=51162751 Points: 38 # Comments: 6",
+      "source": "Hacker News",
+      "url": "https://elbowsapp.ca/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "'Dracula,' 'Frankenstein,' and More Classics Enter the Public Domain in 2027",
+      "description": "Article URL: https://www.polygon.com/public-domain-list-2027/ Comments URL: https://news.ycombinator.com/item?id=51162146 Points: 130 # Comments: 36",
+      "source": "Hacker News",
+      "url": "https://www.polygon.com/public-domain-list-2027/",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Tell HN: Going back to hand coding feels great in 2027",
+      "description": "Tell HN: Going back to hand coding feels great in 2027 I had longer break Christmas break in 2026 and for last three weeks and I've spent some time updating my side projects, implementing some stuff for my smart home in…",
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51162049",
       "category": "🤖 TECH & AI",
       "timeAgo": "2h ago"
     },
     {
-      "title": "Storm Eric brings snow and ice for parts of the UK",
-      "description": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
+      "title": "Secret Messages in the New York Times",
+      "description": "Article URL: https://glthr.com/secret-messages-in-the-new-york-times Comments URL: https://news.ycombinator.com/item?id=51161788 Points: 104 # Comments: 23",
+      "source": "Hacker News",
+      "url": "https://glthr.com/secret-messages-in-the-new-york-times",
+      "category": "🤖 TECH & AI",
+      "timeAgo": "2h ago"
+    },
+    {
+      "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+      "description": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
       "category": "🌎 TOP NEWS",
       "timeAgo": "1h ago"
     },
     {
-      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
-      "description": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "title": "Military action not the answer when dealing with Iran, Burnham tells BBC",
+      "description": "The prime minister says he told Trump a \"stronger response in terms of economic pressure\" is the right way to go.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/ck0557qgqrppo?at_medium=RSS&at_campaign=rss",
       "category": "🌎 TOP NEWS",
-      "timeAgo": "2h ago"
+      "timeAgo": "1h ago"
     },
     {
-      "title": "Inside the Havana shipyard targeted by US strikes",
-      "description": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "description": "US President Donald Trump accuses Tehran of assassination plots, and of developing chemical and biological weapons.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Middle East conflict likely to renew pressure on energy prices",
+      "description": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Mohamed El-Erian says.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "'Whole Earth Catalog' co-creator and tech visionary Stewart Brand dies at 88",
+      "description": "Brand helped shape the hippie movement and went on to inspire generations of technologists and thinkers, including Steve Jobs.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2027/01/02/nx-s1-5506165/stewart-brand-obituary-whole-earth-catalog",
+      "category": "🌎 TOP NEWS",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Photos: See the aftermath of U.S.-Israel strikes",
+      "description": "The Israeli military says it targeted Iranian Supreme Leader Mojtaba Khamenei in a strike in his home city of Mashhad.",
+      "source": "NPR",
+      "url": "https://www.npr.org/sections/the-picture-show/2027/01/02/nx-s1-6099738/photos-see-the-aftermath-of-u-s-israel-strikes",
       "category": "🌎 TOP NEWS",
       "timeAgo": "3h ago"
     },
     {
-      "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
-      "description": "Downpours flooded streets and caused mudslides across southern California. Meanwhile, so much blinding snow fell in the mountains that it was being measured by the feet rather than inches.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "3h ago"
-    },
-    {
-      "title": "Energy bills rise for millions as price cap jumps by 26%",
-      "description": "Regulator Ofgem's new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on variable tariffs in England, Scotland and Wales.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "10h ago"
-    },
-    {
-      "title": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
-      "description": "A year ago, the Kennedy Center was still hosting some performances. As the year closes out, the main building sits dark with no renovation date on the horizon.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
-      "category": "🌎 TOP NEWS",
-      "timeAgo": "6h ago"
-    },
-    {
-      "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
-      "description": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon.",
+      "title": "Mojtaba Khamenei: Iran’s supreme leader Trump claims ‘killed’ by US, Israel",
+      "description": "Iran has yet to confirm the death of Iran's supreme leader after US President Donald Trump said he was killed in strike.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+      "url": "https://www.aljazeera.com/news/2027/1/2/mojtaba-khamenei-irans-supreme-leader-trump-claims-killed-by-us-israel?traffic_source=rss",
       "category": "🌍 WORLD",
       "timeAgo": "just now"
     },
     {
-      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-      "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Thousands take part in Dutch new year dive into sea",
-      "description": "More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition.",
+      "title": "Trump claims Iran’s Supreme Leader Mojtaba Khamenei killed in strikes",
+      "description": "Iran has not confirmed the death.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
-      "description": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
-      "category": "🌍 WORLD",
-      "timeAgo": "just now"
-    },
-    {
-      "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-      "description": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
+      "url": "https://www.aljazeera.com/news/2027/1/2/trump-claims-irans-supreme-leader-mojtaba-khamenei-killed-in-strikes?traffic_source=rss",
       "category": "🌍 WORLD",
       "timeAgo": "1h ago"
     },
     {
-      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-      "description": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "title": "What the new Congress means for Donald Trump",
+      "description": "Al Jazeera’s Ahmed Ghoneim explains how the new US Congress could reshape Donald Trump’s final two years in office.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/what-the-new-congress-means-for-donald-trump?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Trump’s strategy for the third phase of the Iran war",
+      "description": "The US president knows he has to finish the job in Iran, and Democrats may find it hard to stop him.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/opinions/2027/1/2/trumps-strategy-for-the-third-phase-of-the-iran-war?traffic_source=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+      "description": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
       "category": "🌍 WORLD",
       "timeAgo": "3h ago"
     },
     {
-      "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
-      "description": "“After we married, we both started saving for retirement.”",
+      "title": "Rose Bowl halted for first time as tornado and heavy rain slam LA",
+      "description": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "category": "🌍 WORLD",
+      "timeAgo": "21h ago"
+    },
+    {
+      "title": "Medicare says it’s ‘crushing’ waste, fraud and abuse with AI-backed prior authorizations",
+      "description": "Critics are raising concerns about denials of care and lack of information about appeals.",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/medicare-says-its-crushing-waste-fraud-and-abuse-with-ai-backed-prior-authorizations-2d4da186?mod=mw_rss_topstories",
       "category": "📈 MARKETS",
       "timeAgo": "just now"
     },
     {
-      "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
-      "description": "January can be a good time for investors to get healthy discounts on quality stocks",
+      "title": "Oil briefly touches $100 in weekend trading as Iran threatens Gulf oil terminals",
+      "description": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
+      "description": "Author of “The Shift Playbook” and others who have made the switch share their advice on this big move.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "just now"
+    },
+    {
+      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "description": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "category": "📈 MARKETS",
+      "timeAgo": "1h ago"
+    },
+    {
+      "title": "Iran war will continue until U.S. has ‘total victory,’ Trump says",
+      "description": "\"We will keep going until all military objectives are completed,\" Trump said at a press conference at his Florida home Mar-a-Lago.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html",
       "category": "📈 MARKETS",
       "timeAgo": "2h ago"
     },
     {
-      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-      "description": "“She had unmonitored access to their entire estate but denied taking anything.”",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "title": "Berkshire beats S&P 500 in 2026 by biggest margin in four years",
+      "description": "In Greg Abel's first year as CEO, Berkshire Hathaway's Class A shares outperformed the S&P 500 index, with dividends included, by 9.1 percentage points.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html",
       "category": "📈 MARKETS",
       "timeAgo": "2h ago"
     },
     {
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "description": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "category": "📈 MARKETS",
-      "timeAgo": "3h ago"
-    },
-    {
-      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
-      "description": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
-      "category": "📈 MARKETS",
-      "timeAgo": "3h ago"
-    },
-    {
-      "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
-      "description": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
-      "category": "📈 MARKETS",
-      "timeAgo": "12h ago"
-    },
-    {
-      "title": "College Football Playoff schedule: Bracket, scores, games, times, locations for 2026-27 CFP quarterfinals",
-      "description": "Breaking down the schedule for the 12-team College Football Playoff bracket",
+      "title": "Week 17 NFL picks, best bets from proven model: This 5-leg parlay returns nearly 35-1",
+      "description": "After 10,000 simulations, SportsLine's model reveals its top Week 17 NFL parlay",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-football/news/college-football-playoff-schedule-quarterfinals-scores-results-2026-27/",
+      "url": "https://www.cbssports.com/betting/news/nfl-parlay-picks-predictions-best-bets-today-week-17-2026/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     },
     {
-      "title": "2026 College Football Playoff bracket: Schedule for field with scores, dates, kickoff times in quarterfinals",
-      "description": "How the 11 games of the 12-team College Football Playoff are set up as the postseason begins",
+      "title": "Texas vs. Wake Forest odds, spread, time: 2027 CFP predictions, Rose Bowl picks by expert on 9-0 run",
+      "description": "Matt Severance is on a perfect 9-0 run on Texas picks and has locked in his 2027 Rose Bowl prediction for Wake Forest vs. Texas in the CFP Quarterfinals on Saturday, Jan. 2",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-quarterfinal-scores-2026-27/",
+      "url": "https://www.cbssports.com/betting/news/texas-wake-forest-odds-picks-saturday-game-time-2027-rose-bowl-college-football-playoff-quarterfinal-predictions-bets/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     },
     {
-      "title": "What's next for Iowa? Hawkeyes return key stars, but may face tougher path to CFP in 2027",
-      "description": "The Hawkeyes gave Notre Dame all it could handle in the CFP quarterfinals and will get a number of key players back, but a challenging 2027 schedule awaits",
+      "title": "LSU QB Sam Leavitt to enter transfer portal: Tennessee emerges as favorite to land Tigers signal-caller",
+      "description": "After one season in Baton Rouge, Leavitt is once again going to be on the move ... and it appears he'll be staying in the SEC",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-football/news/iowa-whats-next-college-football-playoff-loss-notre-dame/",
+      "url": "https://www.cbssports.com/college-football/news/sam-leavitt-transfer-portal-lsu-tennessee-favorite/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     },
     {
-      "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
-      "description": "The full schedule for the 2026-27 college football bowl season",
+      "title": "Wake Forest vs. Texas odds, time: 2027 College Football Playoff picks, Rose Bowl prediction from proven model",
+      "description": "SportsLine's model has locked in its Rose Bowl best bets for the Texas Longhorns vs. Wake Forest Demon Deacons matchup on Saturday, Jan. 2, at 4 p.m. ET",
       "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
+      "url": "https://www.cbssports.com/betting/news/wake-forest-texas-prediction-odds-time-2027-college-football-playoff-quarterfinal-rose-bowl-picks-best-bets/",
       "category": "🏀 SPORTS",
       "timeAgo": "just now"
     }
